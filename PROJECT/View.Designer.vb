@@ -65,6 +65,8 @@ Partial Class View
         Label33 = New Label()
         PictureBox1 = New PictureBox()
         PictureBox2 = New PictureBox()
+        create = New Button()
+        update = New Button()
         groupbox1.SuspendLayout()
         GroupBox2.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
@@ -600,12 +602,34 @@ Partial Class View
         PictureBox2.TabIndex = 50
         PictureBox2.TabStop = False
         ' 
+        ' create
+        ' 
+        create.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        create.Location = New Point(39, 662)
+        create.Name = "create"
+        create.Size = New Size(335, 63)
+        create.TabIndex = 51
+        create.Text = "CREATE"
+        create.UseVisualStyleBackColor = True
+        ' 
+        ' update
+        ' 
+        update.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        update.Location = New Point(39, 746)
+        update.Name = "update"
+        update.Size = New Size(335, 63)
+        update.TabIndex = 52
+        update.Text = "UPDATE"
+        update.UseVisualStyleBackColor = True
+        ' 
         ' View
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
         ClientSize = New Size(2379, 1366)
+        Controls.Add(update)
+        Controls.Add(create)
         Controls.Add(PictureBox2)
         Controls.Add(PictureBox1)
         Controls.Add(GroupBox2)
@@ -666,4 +690,6 @@ Partial Class View
     Friend WithEvents Label33 As Label
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents PictureBox2 As PictureBox
+    Friend WithEvents create As Button
+    Friend WithEvents update As Button
 End Class

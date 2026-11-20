@@ -5,7 +5,7 @@
         Dim pword As String = "2"
 
         If txtusername.Text = uname And txtpassword.Text = pword Then
-            Form2.Show()
+            View.Show()
             Me.Hide()
 
             txtusername.Clear()
