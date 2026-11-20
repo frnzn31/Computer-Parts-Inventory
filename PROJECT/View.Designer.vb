@@ -28,37 +28,37 @@ Partial Class View
         Label14 = New Label()
         Label16 = New Label()
         groupbox1 = New GroupBox()
-        Label19 = New Label()
-        Label20 = New Label()
-        Label21 = New Label()
-        Label22 = New Label()
-        Label23 = New Label()
-        Label24 = New Label()
+        lblRamQty4 = New Label()
+        lblRAM4 = New Label()
+        lblRamQty2 = New Label()
+        lblRamQty3 = New Label()
+        lblRAM2 = New Label()
+        lblRAM1 = New Label()
         Label25 = New Label()
-        Label26 = New Label()
+        lblRAM3 = New Label()
         Label27 = New Label()
         lblRamQty1 = New Label()
-        Label12 = New Label()
+        lblStorageQty4 = New Label()
         lblMotherboard = New Label()
         lblCPU = New Label()
         lblGPU = New Label()
         lblPSU = New Label()
-        Label15 = New Label()
+        lblStorage4 = New Label()
         lblChassis = New Label()
         Label9 = New Label()
-        Label10 = New Label()
-        Label17 = New Label()
-        Label11 = New Label()
-        Label7 = New Label()
+        lblStorageQty2 = New Label()
+        lblStorageQty3 = New Label()
+        lblStorage2 = New Label()
+        lblStorage1 = New Label()
         Label3 = New Label()
-        Label18 = New Label()
+        lblStorage3 = New Label()
         Label1 = New Label()
-        Label8 = New Label()
+        lblStorageQty1 = New Label()
         Button3 = New Button()
         GroupBox2 = New GroupBox()
-        Label31 = New Label()
-        Label30 = New Label()
-        Label29 = New Label()
+        lblMouse = New Label()
+        lblKeyboard = New Label()
+        lblMonitor = New Label()
         Label6 = New Label()
         Label4 = New Label()
         Label5 = New Label()
@@ -132,36 +132,36 @@ Partial Class View
         ' 
         ' groupbox1
         ' 
-        groupbox1.Controls.Add(Label19)
-        groupbox1.Controls.Add(Label20)
-        groupbox1.Controls.Add(Label21)
-        groupbox1.Controls.Add(Label22)
-        groupbox1.Controls.Add(Label23)
-        groupbox1.Controls.Add(Label24)
+        groupbox1.Controls.Add(lblRamQty4)
+        groupbox1.Controls.Add(lblRAM4)
+        groupbox1.Controls.Add(lblRamQty2)
+        groupbox1.Controls.Add(lblRamQty3)
+        groupbox1.Controls.Add(lblRAM2)
+        groupbox1.Controls.Add(lblRAM1)
         groupbox1.Controls.Add(Label25)
-        groupbox1.Controls.Add(Label26)
+        groupbox1.Controls.Add(lblRAM3)
         groupbox1.Controls.Add(Label27)
         groupbox1.Controls.Add(lblRamQty1)
-        groupbox1.Controls.Add(Label12)
+        groupbox1.Controls.Add(lblStorageQty4)
         groupbox1.Controls.Add(lblMotherboard)
         groupbox1.Controls.Add(lblCPU)
         groupbox1.Controls.Add(lblGPU)
         groupbox1.Controls.Add(lblPSU)
-        groupbox1.Controls.Add(Label15)
+        groupbox1.Controls.Add(lblStorage4)
         groupbox1.Controls.Add(lblChassis)
         groupbox1.Controls.Add(Label9)
-        groupbox1.Controls.Add(Label10)
+        groupbox1.Controls.Add(lblStorageQty2)
         groupbox1.Controls.Add(Label16)
         groupbox1.Controls.Add(Label14)
-        groupbox1.Controls.Add(Label17)
+        groupbox1.Controls.Add(lblStorageQty3)
         groupbox1.Controls.Add(Label2)
-        groupbox1.Controls.Add(Label11)
+        groupbox1.Controls.Add(lblStorage2)
         groupbox1.Controls.Add(Label13)
-        groupbox1.Controls.Add(Label7)
+        groupbox1.Controls.Add(lblStorage1)
         groupbox1.Controls.Add(Label3)
-        groupbox1.Controls.Add(Label18)
+        groupbox1.Controls.Add(lblStorage3)
         groupbox1.Controls.Add(Label1)
-        groupbox1.Controls.Add(Label8)
+        groupbox1.Controls.Add(lblStorageQty1)
         groupbox1.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         groupbox1.ForeColor = Color.WhiteSmoke
         groupbox1.Location = New Point(486, 24)
@@ -171,71 +171,71 @@ Partial Class View
         groupbox1.TabStop = False
         groupbox1.Text = "SYSTEM UNIT"
         ' 
-        ' Label19
+        ' lblRamQty4
         ' 
-        Label19.BackColor = Color.WhiteSmoke
-        Label19.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label19.ForeColor = Color.Black
-        Label19.Location = New Point(1369, 631)
-        Label19.Name = "Label19"
-        Label19.Size = New Size(269, 54)
-        Label19.TabIndex = 119
-        Label19.TextAlign = ContentAlignment.MiddleLeft
+        lblRamQty4.BackColor = Color.WhiteSmoke
+        lblRamQty4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamQty4.ForeColor = Color.Black
+        lblRamQty4.Location = New Point(1369, 631)
+        lblRamQty4.Name = "lblRamQty4"
+        lblRamQty4.Size = New Size(269, 54)
+        lblRamQty4.TabIndex = 119
+        lblRamQty4.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label20
+        ' lblRAM4
         ' 
-        Label20.BackColor = Color.WhiteSmoke
-        Label20.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label20.ForeColor = Color.Black
-        Label20.Location = New Point(794, 631)
-        Label20.Name = "Label20"
-        Label20.Size = New Size(569, 54)
-        Label20.TabIndex = 118
-        Label20.TextAlign = ContentAlignment.MiddleLeft
+        lblRAM4.BackColor = Color.WhiteSmoke
+        lblRAM4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblRAM4.ForeColor = Color.Black
+        lblRAM4.Location = New Point(794, 631)
+        lblRAM4.Name = "lblRAM4"
+        lblRAM4.Size = New Size(569, 54)
+        lblRAM4.TabIndex = 118
+        lblRAM4.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label21
+        ' lblRamQty2
         ' 
-        Label21.BackColor = Color.WhiteSmoke
-        Label21.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label21.ForeColor = Color.Black
-        Label21.Location = New Point(1369, 504)
-        Label21.Name = "Label21"
-        Label21.Size = New Size(269, 54)
-        Label21.TabIndex = 115
-        Label21.TextAlign = ContentAlignment.MiddleLeft
+        lblRamQty2.BackColor = Color.WhiteSmoke
+        lblRamQty2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamQty2.ForeColor = Color.Black
+        lblRamQty2.Location = New Point(1369, 504)
+        lblRamQty2.Name = "lblRamQty2"
+        lblRamQty2.Size = New Size(269, 54)
+        lblRamQty2.TabIndex = 115
+        lblRamQty2.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label22
+        ' lblRamQty3
         ' 
-        Label22.BackColor = Color.WhiteSmoke
-        Label22.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label22.ForeColor = Color.Black
-        Label22.Location = New Point(1369, 568)
-        Label22.Name = "Label22"
-        Label22.Size = New Size(269, 54)
-        Label22.TabIndex = 117
-        Label22.TextAlign = ContentAlignment.MiddleLeft
+        lblRamQty3.BackColor = Color.WhiteSmoke
+        lblRamQty3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamQty3.ForeColor = Color.Black
+        lblRamQty3.Location = New Point(1369, 568)
+        lblRamQty3.Name = "lblRamQty3"
+        lblRamQty3.Size = New Size(269, 54)
+        lblRamQty3.TabIndex = 117
+        lblRamQty3.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label23
+        ' lblRAM2
         ' 
-        Label23.BackColor = Color.WhiteSmoke
-        Label23.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label23.ForeColor = Color.Black
-        Label23.Location = New Point(794, 504)
-        Label23.Name = "Label23"
-        Label23.Size = New Size(569, 54)
-        Label23.TabIndex = 114
-        Label23.TextAlign = ContentAlignment.MiddleLeft
+        lblRAM2.BackColor = Color.WhiteSmoke
+        lblRAM2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblRAM2.ForeColor = Color.Black
+        lblRAM2.Location = New Point(794, 504)
+        lblRAM2.Name = "lblRAM2"
+        lblRAM2.Size = New Size(569, 54)
+        lblRAM2.TabIndex = 114
+        lblRAM2.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label24
+        ' lblRAM1
         ' 
-        Label24.BackColor = Color.WhiteSmoke
-        Label24.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label24.ForeColor = Color.Black
-        Label24.Location = New Point(794, 440)
-        Label24.Name = "Label24"
-        Label24.Size = New Size(569, 54)
-        Label24.TabIndex = 112
-        Label24.TextAlign = ContentAlignment.MiddleLeft
+        lblRAM1.BackColor = Color.WhiteSmoke
+        lblRAM1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblRAM1.ForeColor = Color.Black
+        lblRAM1.Location = New Point(794, 440)
+        lblRAM1.Name = "lblRAM1"
+        lblRAM1.Size = New Size(569, 54)
+        lblRAM1.TabIndex = 112
+        lblRAM1.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label25
         ' 
@@ -248,16 +248,16 @@ Partial Class View
         Label25.Text = "QUANTITY"
         Label25.TextAlign = ContentAlignment.BottomLeft
         ' 
-        ' Label26
+        ' lblRAM3
         ' 
-        Label26.BackColor = Color.WhiteSmoke
-        Label26.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label26.ForeColor = Color.Black
-        Label26.Location = New Point(794, 568)
-        Label26.Name = "Label26"
-        Label26.Size = New Size(569, 54)
-        Label26.TabIndex = 116
-        Label26.TextAlign = ContentAlignment.MiddleLeft
+        lblRAM3.BackColor = Color.WhiteSmoke
+        lblRAM3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblRAM3.ForeColor = Color.Black
+        lblRAM3.Location = New Point(794, 568)
+        lblRAM3.Name = "lblRAM3"
+        lblRAM3.Size = New Size(569, 54)
+        lblRAM3.TabIndex = 116
+        lblRAM3.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label27
         ' 
@@ -281,16 +281,16 @@ Partial Class View
         lblRamQty1.TabIndex = 113
         lblRamQty1.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label12
+        ' lblStorageQty4
         ' 
-        Label12.BackColor = Color.WhiteSmoke
-        Label12.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label12.ForeColor = Color.Black
-        Label12.Location = New Point(1369, 316)
-        Label12.Name = "Label12"
-        Label12.Size = New Size(269, 54)
-        Label12.TabIndex = 109
-        Label12.TextAlign = ContentAlignment.MiddleLeft
+        lblStorageQty4.BackColor = Color.WhiteSmoke
+        lblStorageQty4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageQty4.ForeColor = Color.Black
+        lblStorageQty4.Location = New Point(1369, 316)
+        lblStorageQty4.Name = "lblStorageQty4"
+        lblStorageQty4.Size = New Size(269, 54)
+        lblStorageQty4.TabIndex = 109
+        lblStorageQty4.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblMotherboard
         ' 
@@ -336,16 +336,16 @@ Partial Class View
         lblPSU.TabIndex = 98
         lblPSU.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label15
+        ' lblStorage4
         ' 
-        Label15.BackColor = Color.WhiteSmoke
-        Label15.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label15.ForeColor = Color.Black
-        Label15.Location = New Point(794, 316)
-        Label15.Name = "Label15"
-        Label15.Size = New Size(569, 54)
-        Label15.TabIndex = 108
-        Label15.TextAlign = ContentAlignment.MiddleLeft
+        lblStorage4.BackColor = Color.WhiteSmoke
+        lblStorage4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorage4.ForeColor = Color.Black
+        lblStorage4.Location = New Point(794, 316)
+        lblStorage4.Name = "lblStorage4"
+        lblStorage4.Size = New Size(569, 54)
+        lblStorage4.TabIndex = 108
+        lblStorage4.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblChassis
         ' 
@@ -369,49 +369,49 @@ Partial Class View
         Label9.Text = "CHASSIS"
         Label9.TextAlign = ContentAlignment.BottomLeft
         ' 
-        ' Label10
+        ' lblStorageQty2
         ' 
-        Label10.BackColor = Color.WhiteSmoke
-        Label10.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label10.ForeColor = Color.Black
-        Label10.Location = New Point(1369, 189)
-        Label10.Name = "Label10"
-        Label10.Size = New Size(269, 54)
-        Label10.TabIndex = 105
-        Label10.TextAlign = ContentAlignment.MiddleLeft
+        lblStorageQty2.BackColor = Color.WhiteSmoke
+        lblStorageQty2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageQty2.ForeColor = Color.Black
+        lblStorageQty2.Location = New Point(1369, 189)
+        lblStorageQty2.Name = "lblStorageQty2"
+        lblStorageQty2.Size = New Size(269, 54)
+        lblStorageQty2.TabIndex = 105
+        lblStorageQty2.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label17
+        ' lblStorageQty3
         ' 
-        Label17.BackColor = Color.WhiteSmoke
-        Label17.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label17.ForeColor = Color.Black
-        Label17.Location = New Point(1369, 253)
-        Label17.Name = "Label17"
-        Label17.Size = New Size(269, 54)
-        Label17.TabIndex = 107
-        Label17.TextAlign = ContentAlignment.MiddleLeft
+        lblStorageQty3.BackColor = Color.WhiteSmoke
+        lblStorageQty3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageQty3.ForeColor = Color.Black
+        lblStorageQty3.Location = New Point(1369, 253)
+        lblStorageQty3.Name = "lblStorageQty3"
+        lblStorageQty3.Size = New Size(269, 54)
+        lblStorageQty3.TabIndex = 107
+        lblStorageQty3.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label11
+        ' lblStorage2
         ' 
-        Label11.BackColor = Color.WhiteSmoke
-        Label11.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label11.ForeColor = Color.Black
-        Label11.Location = New Point(794, 189)
-        Label11.Name = "Label11"
-        Label11.Size = New Size(569, 54)
-        Label11.TabIndex = 104
-        Label11.TextAlign = ContentAlignment.MiddleLeft
+        lblStorage2.BackColor = Color.WhiteSmoke
+        lblStorage2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorage2.ForeColor = Color.Black
+        lblStorage2.Location = New Point(794, 189)
+        lblStorage2.Name = "lblStorage2"
+        lblStorage2.Size = New Size(569, 54)
+        lblStorage2.TabIndex = 104
+        lblStorage2.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label7
+        ' lblStorage1
         ' 
-        Label7.BackColor = Color.WhiteSmoke
-        Label7.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label7.ForeColor = Color.Black
-        Label7.Location = New Point(794, 125)
-        Label7.Name = "Label7"
-        Label7.Size = New Size(569, 54)
-        Label7.TabIndex = 102
-        Label7.TextAlign = ContentAlignment.MiddleLeft
+        lblStorage1.BackColor = Color.WhiteSmoke
+        lblStorage1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorage1.ForeColor = Color.Black
+        lblStorage1.Location = New Point(794, 125)
+        lblStorage1.Name = "lblStorage1"
+        lblStorage1.Size = New Size(569, 54)
+        lblStorage1.TabIndex = 102
+        lblStorage1.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label3
         ' 
@@ -424,16 +424,16 @@ Partial Class View
         Label3.Text = "QUANTITY"
         Label3.TextAlign = ContentAlignment.BottomLeft
         ' 
-        ' Label18
+        ' lblStorage3
         ' 
-        Label18.BackColor = Color.WhiteSmoke
-        Label18.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label18.ForeColor = Color.Black
-        Label18.Location = New Point(794, 253)
-        Label18.Name = "Label18"
-        Label18.Size = New Size(569, 54)
-        Label18.TabIndex = 106
-        Label18.TextAlign = ContentAlignment.MiddleLeft
+        lblStorage3.BackColor = Color.WhiteSmoke
+        lblStorage3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorage3.ForeColor = Color.Black
+        lblStorage3.Location = New Point(794, 253)
+        lblStorage3.Name = "lblStorage3"
+        lblStorage3.Size = New Size(569, 54)
+        lblStorage3.TabIndex = 106
+        lblStorage3.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label1
         ' 
@@ -446,16 +446,16 @@ Partial Class View
         Label1.Text = "STORAGE"
         Label1.TextAlign = ContentAlignment.BottomLeft
         ' 
-        ' Label8
+        ' lblStorageQty1
         ' 
-        Label8.BackColor = Color.WhiteSmoke
-        Label8.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label8.ForeColor = Color.Black
-        Label8.Location = New Point(1369, 125)
-        Label8.Name = "Label8"
-        Label8.Size = New Size(269, 54)
-        Label8.TabIndex = 103
-        Label8.TextAlign = ContentAlignment.MiddleLeft
+        lblStorageQty1.BackColor = Color.WhiteSmoke
+        lblStorageQty1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageQty1.ForeColor = Color.Black
+        lblStorageQty1.Location = New Point(1369, 125)
+        lblStorageQty1.Name = "lblStorageQty1"
+        lblStorageQty1.Size = New Size(269, 54)
+        lblStorageQty1.TabIndex = 103
+        lblStorageQty1.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Button3
         ' 
@@ -469,59 +469,59 @@ Partial Class View
         ' 
         ' GroupBox2
         ' 
-        GroupBox2.Controls.Add(Label31)
-        GroupBox2.Controls.Add(Label30)
-        GroupBox2.Controls.Add(Label29)
+        GroupBox2.Controls.Add(lblMouse)
+        GroupBox2.Controls.Add(lblKeyboard)
+        GroupBox2.Controls.Add(lblMonitor)
         GroupBox2.Controls.Add(Label6)
         GroupBox2.Controls.Add(Label4)
         GroupBox2.Controls.Add(Label5)
         GroupBox2.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         GroupBox2.ForeColor = Color.WhiteSmoke
-        GroupBox2.Location = New Point(486, 782)
+        GroupBox2.Location = New Point(486, 772)
         GroupBox2.Name = "GroupBox2"
-        GroupBox2.Size = New Size(819, 449)
+        GroupBox2.Size = New Size(793, 449)
         GroupBox2.TabIndex = 48
         GroupBox2.TabStop = False
         GroupBox2.Text = "PHERIPHERIALS"
         ' 
-        ' Label31
+        ' lblMouse
         ' 
-        Label31.BackColor = Color.WhiteSmoke
-        Label31.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label31.ForeColor = Color.Black
-        Label31.Location = New Point(40, 369)
-        Label31.Name = "Label31"
-        Label31.Size = New Size(744, 54)
-        Label31.TabIndex = 122
-        Label31.TextAlign = ContentAlignment.MiddleLeft
+        lblMouse.BackColor = Color.WhiteSmoke
+        lblMouse.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblMouse.ForeColor = Color.Black
+        lblMouse.Location = New Point(16, 365)
+        lblMouse.Name = "lblMouse"
+        lblMouse.Size = New Size(744, 54)
+        lblMouse.TabIndex = 122
+        lblMouse.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label30
+        ' lblKeyboard
         ' 
-        Label30.BackColor = Color.WhiteSmoke
-        Label30.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label30.ForeColor = Color.Black
-        Label30.Location = New Point(40, 246)
-        Label30.Name = "Label30"
-        Label30.Size = New Size(744, 54)
-        Label30.TabIndex = 121
-        Label30.TextAlign = ContentAlignment.MiddleLeft
+        lblKeyboard.BackColor = Color.WhiteSmoke
+        lblKeyboard.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblKeyboard.ForeColor = Color.Black
+        lblKeyboard.Location = New Point(16, 242)
+        lblKeyboard.Name = "lblKeyboard"
+        lblKeyboard.Size = New Size(744, 54)
+        lblKeyboard.TabIndex = 121
+        lblKeyboard.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label29
+        ' lblMonitor
         ' 
-        Label29.BackColor = Color.WhiteSmoke
-        Label29.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label29.ForeColor = Color.Black
-        Label29.Location = New Point(40, 123)
-        Label29.Name = "Label29"
-        Label29.Size = New Size(744, 54)
-        Label29.TabIndex = 120
-        Label29.TextAlign = ContentAlignment.MiddleLeft
+        lblMonitor.BackColor = Color.WhiteSmoke
+        lblMonitor.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblMonitor.ForeColor = Color.Black
+        lblMonitor.Location = New Point(16, 119)
+        lblMonitor.Name = "lblMonitor"
+        lblMonitor.Size = New Size(744, 54)
+        lblMonitor.TabIndex = 120
+        lblMonitor.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label6
         ' 
         Label6.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label6.ForeColor = Color.WhiteSmoke
-        Label6.Location = New Point(40, 177)
+        Label6.Location = New Point(16, 173)
         Label6.Name = "Label6"
         Label6.Size = New Size(744, 69)
         Label6.TabIndex = 91
@@ -532,7 +532,7 @@ Partial Class View
         ' 
         Label4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label4.ForeColor = Color.WhiteSmoke
-        Label4.Location = New Point(40, 300)
+        Label4.Location = New Point(16, 296)
         Label4.Name = "Label4"
         Label4.Size = New Size(744, 69)
         Label4.TabIndex = 94
@@ -543,7 +543,7 @@ Partial Class View
         ' 
         Label5.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label5.ForeColor = Color.WhiteSmoke
-        Label5.Location = New Point(40, 54)
+        Label5.Location = New Point(16, 50)
         Label5.Name = "Label5"
         Label5.Size = New Size(744, 69)
         Label5.TabIndex = 92
@@ -642,25 +642,25 @@ Partial Class View
     Friend WithEvents lblCPU As Label
     Friend WithEvents lblGPU As Label
     Friend WithEvents lblPSU As Label
-    Friend WithEvents Label19 As Label
-    Friend WithEvents Label20 As Label
-    Friend WithEvents Label21 As Label
-    Friend WithEvents Label22 As Label
-    Friend WithEvents Label23 As Label
-    Friend WithEvents Label24 As Label
+    Friend WithEvents lblRamQty4 As Label
+    Friend WithEvents lblRAM4 As Label
+    Friend WithEvents lblRamQty2 As Label
+    Friend WithEvents lblRamQty3 As Label
+    Friend WithEvents lblRAM2 As Label
+    Friend WithEvents lblRAM1 As Label
     Friend WithEvents Label25 As Label
-    Friend WithEvents Label26 As Label
+    Friend WithEvents lblRAM3 As Label
     Friend WithEvents Label27 As Label
     Friend WithEvents lblRamQty1 As Label
-    Friend WithEvents Label12 As Label
-    Friend WithEvents Label15 As Label
-    Friend WithEvents Label10 As Label
-    Friend WithEvents Label17 As Label
-    Friend WithEvents Label11 As Label
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label18 As Label
-    Friend WithEvents Label8 As Label
-    Friend WithEvents Label31 As Label
-    Friend WithEvents Label30 As Label
-    Friend WithEvents Label29 As Label
+    Friend WithEvents lblStorageQty4 As Label
+    Friend WithEvents lblStorage4 As Label
+    Friend WithEvents lblStorageQty2 As Label
+    Friend WithEvents lblStorageQty3 As Label
+    Friend WithEvents lblStorage2 As Label
+    Friend WithEvents lblStorage1 As Label
+    Friend WithEvents lblStorage3 As Label
+    Friend WithEvents lblStorageQty1 As Label
+    Friend WithEvents lblMouse As Label
+    Friend WithEvents lblKeyboard As Label
+    Friend WithEvents lblMonitor As Label
 End Class

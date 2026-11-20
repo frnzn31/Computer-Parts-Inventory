@@ -16,7 +16,15 @@
         Infoupdate.txtPSU.Text = lblPSU.Text
         Infoupdate.txtChassis.Text = lblChassis.Text
 
+
+
+
+
+
+
         Infoupdate.cmbRamQty1.Text = lblRamQty1.Text
+
+
 
         Infoupdate.Show()
         Me.Hide()
