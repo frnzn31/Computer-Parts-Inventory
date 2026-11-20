@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\PROJECT.vbproj",
+      "projectUniqueName": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts\\PROJECT\\PROJECT.vbproj",
       "projectName": "PROJECT",
-      "projectPath": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\PROJECT.vbproj",
+      "projectPath": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts\\PROJECT\\PROJECT.vbproj",
       "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\obj\\",
+      "outputPath": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts\\PROJECT\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
