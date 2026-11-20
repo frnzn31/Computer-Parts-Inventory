@@ -37,23 +37,23 @@ Partial Class Infoupdate
         TextBox12 = New TextBox()
         TextBox14 = New TextBox()
         TextBox13 = New TextBox()
-        TextBox5 = New TextBox()
+        lblMotherboard = New TextBox()
         TextBox11 = New TextBox()
         TextBox10 = New TextBox()
         TextBox15 = New TextBox()
         TextBox9 = New TextBox()
-        TextBox4 = New TextBox()
+        lblCPU = New TextBox()
         TextBox8 = New TextBox()
         TextBox16 = New TextBox()
         TextBox7 = New TextBox()
-        TextBox3 = New TextBox()
+        lblGPU = New TextBox()
         TextBox6 = New TextBox()
         TextBox17 = New TextBox()
-        TextBox2 = New TextBox()
+        lblPSU = New TextBox()
         TextBox18 = New TextBox()
         Label9 = New Label()
         TextBox19 = New TextBox()
-        TextBox1 = New TextBox()
+        lblChassis = New TextBox()
         TextBox20 = New TextBox()
         TextBox21 = New TextBox()
         Label1 = New Label()
@@ -191,23 +191,23 @@ Partial Class Infoupdate
         groupbox1.Controls.Add(TextBox12)
         groupbox1.Controls.Add(TextBox14)
         groupbox1.Controls.Add(TextBox13)
-        groupbox1.Controls.Add(TextBox5)
+        groupbox1.Controls.Add(lblMotherboard)
         groupbox1.Controls.Add(TextBox11)
         groupbox1.Controls.Add(TextBox10)
         groupbox1.Controls.Add(TextBox15)
         groupbox1.Controls.Add(TextBox9)
-        groupbox1.Controls.Add(TextBox4)
+        groupbox1.Controls.Add(lblCPU)
         groupbox1.Controls.Add(TextBox8)
         groupbox1.Controls.Add(TextBox16)
         groupbox1.Controls.Add(TextBox7)
-        groupbox1.Controls.Add(TextBox3)
+        groupbox1.Controls.Add(lblGPU)
         groupbox1.Controls.Add(TextBox6)
         groupbox1.Controls.Add(TextBox17)
-        groupbox1.Controls.Add(TextBox2)
+        groupbox1.Controls.Add(lblPSU)
         groupbox1.Controls.Add(TextBox18)
         groupbox1.Controls.Add(Label9)
         groupbox1.Controls.Add(TextBox19)
-        groupbox1.Controls.Add(TextBox1)
+        groupbox1.Controls.Add(lblChassis)
         groupbox1.Controls.Add(TextBox20)
         groupbox1.Controls.Add(TextBox21)
         groupbox1.Controls.Add(Label1)
@@ -251,13 +251,13 @@ Partial Class Infoupdate
         TextBox13.Size = New Size(269, 54)
         TextBox13.TabIndex = 79
         ' 
-        ' TextBox5
+        ' lblMotherboard
         ' 
-        TextBox5.Location = New Point(16, 122)
-        TextBox5.Multiline = True
-        TextBox5.Name = "TextBox5"
-        TextBox5.Size = New Size(744, 54)
-        TextBox5.TabIndex = 72
+        lblMotherboard.Location = New Point(16, 122)
+        lblMotherboard.Multiline = True
+        lblMotherboard.Name = "lblMotherboard"
+        lblMotherboard.Size = New Size(744, 54)
+        lblMotherboard.TabIndex = 72
         ' 
         ' TextBox11
         ' 
@@ -291,13 +291,13 @@ Partial Class Infoupdate
         TextBox9.Size = New Size(569, 54)
         TextBox9.TabIndex = 76
         ' 
-        ' TextBox4
+        ' lblCPU
         ' 
-        TextBox4.Location = New Point(16, 245)
-        TextBox4.Multiline = True
-        TextBox4.Name = "TextBox4"
-        TextBox4.Size = New Size(744, 54)
-        TextBox4.TabIndex = 71
+        lblCPU.Location = New Point(16, 245)
+        lblCPU.Multiline = True
+        lblCPU.Name = "lblCPU"
+        lblCPU.Size = New Size(744, 54)
+        lblCPU.TabIndex = 71
         ' 
         ' TextBox8
         ' 
@@ -323,13 +323,13 @@ Partial Class Infoupdate
         TextBox7.Size = New Size(569, 54)
         TextBox7.TabIndex = 74
         ' 
-        ' TextBox3
+        ' lblGPU
         ' 
-        TextBox3.Location = New Point(16, 368)
-        TextBox3.Multiline = True
-        TextBox3.Name = "TextBox3"
-        TextBox3.Size = New Size(744, 54)
-        TextBox3.TabIndex = 70
+        lblGPU.Location = New Point(16, 368)
+        lblGPU.Multiline = True
+        lblGPU.Name = "lblGPU"
+        lblGPU.Size = New Size(744, 54)
+        lblGPU.TabIndex = 70
         ' 
         ' TextBox6
         ' 
@@ -347,13 +347,13 @@ Partial Class Infoupdate
         TextBox17.Size = New Size(269, 54)
         TextBox17.TabIndex = 87
         ' 
-        ' TextBox2
+        ' lblPSU
         ' 
-        TextBox2.Location = New Point(16, 491)
-        TextBox2.Multiline = True
-        TextBox2.Name = "TextBox2"
-        TextBox2.Size = New Size(744, 54)
-        TextBox2.TabIndex = 69
+        lblPSU.Location = New Point(16, 491)
+        lblPSU.Multiline = True
+        lblPSU.Name = "lblPSU"
+        lblPSU.Size = New Size(744, 54)
+        lblPSU.TabIndex = 69
         ' 
         ' TextBox18
         ' 
@@ -382,13 +382,13 @@ Partial Class Infoupdate
         TextBox19.Size = New Size(569, 54)
         TextBox19.TabIndex = 85
         ' 
-        ' TextBox1
+        ' lblChassis
         ' 
-        TextBox1.Location = New Point(16, 620)
-        TextBox1.Multiline = True
-        TextBox1.Name = "TextBox1"
-        TextBox1.Size = New Size(744, 54)
-        TextBox1.TabIndex = 53
+        lblChassis.Location = New Point(16, 620)
+        lblChassis.Multiline = True
+        lblChassis.Name = "lblChassis"
+        lblChassis.Size = New Size(744, 54)
+        lblChassis.TabIndex = 53
         ' 
         ' TextBox20
         ' 
@@ -548,23 +548,23 @@ Partial Class Infoupdate
     Friend WithEvents TextBox12 As TextBox
     Friend WithEvents TextBox14 As TextBox
     Friend WithEvents TextBox13 As TextBox
-    Friend WithEvents TextBox5 As TextBox
+    Friend WithEvents lblMotherboard As TextBox
     Friend WithEvents TextBox11 As TextBox
     Friend WithEvents TextBox10 As TextBox
     Friend WithEvents TextBox15 As TextBox
     Friend WithEvents TextBox9 As TextBox
-    Friend WithEvents TextBox4 As TextBox
+    Friend WithEvents lblCPU As TextBox
     Friend WithEvents TextBox8 As TextBox
     Friend WithEvents TextBox16 As TextBox
     Friend WithEvents TextBox7 As TextBox
-    Friend WithEvents TextBox3 As TextBox
+    Friend WithEvents lblGPU As TextBox
     Friend WithEvents TextBox6 As TextBox
     Friend WithEvents TextBox17 As TextBox
-    Friend WithEvents TextBox2 As TextBox
+    Friend WithEvents lblPSU As TextBox
     Friend WithEvents TextBox18 As TextBox
     Friend WithEvents Label9 As Label
     Friend WithEvents TextBox19 As TextBox
-    Friend WithEvents TextBox1 As TextBox
+    Friend WithEvents lblChassis As TextBox
     Friend WithEvents TextBox20 As TextBox
     Friend WithEvents TextBox21 As TextBox
     Friend WithEvents Label1 As Label

@@ -12,4 +12,9 @@
         Infoupdate.Show()
         Hide()
     End Sub
+
+    Private Sub btcreate_Click(sender As Object, e As EventArgs) Handles btcreate.Click
+        Infocreate.Show()
+        Hide()
+    End Sub
 End Class
