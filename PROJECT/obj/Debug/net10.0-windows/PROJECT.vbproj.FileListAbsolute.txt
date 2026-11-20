@@ -20,15 +20,4 @@ C:\Users\Rodel\source\repos\PROJECT\obj\Debug\net10.0-windows\PROJECT.Form2.reso
 C:\Users\Rodel\source\repos\PROJECT\bin\Debug\net10.0-windows\MySql.Data.dll
 C:\Users\Rodel\source\repos\PROJECT\bin\Debug\net10.0-windows\MySql.Data.xml
 C:\Users\Rodel\source\repos\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.AssemblyReference.cache
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.Form1.resources
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.Form2.resources
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.Resources.resources
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.GenerateResource.cache
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.AssemblyInfoInputs.cache
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.AssemblyInfo.vb
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.CoreCompileInputs.cache
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.sourcelink.json
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.dll
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\refint\PROJECT.dll
-C:\Users\ASUS\Documents\Github\Computer-Parts\PROJECT\obj\Debug\net10.0-windows\PROJECT.pdb
+C:\Users\Rodel\source\repos\PROJECT\obj\Debug\net10.0-windows\PROJECT.View.resources
