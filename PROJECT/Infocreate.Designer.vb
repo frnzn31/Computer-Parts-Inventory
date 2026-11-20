@@ -34,7 +34,7 @@ Partial Class Infocreate
         TextBox24 = New TextBox()
         Button3 = New Button()
         groupbox1 = New GroupBox()
-        ComboBox2 = New ComboBox()
+        cmbRamQty1 = New ComboBox()
         TextBox14 = New TextBox()
         txtMotherboard = New TextBox()
         TextBox15 = New TextBox()
@@ -62,9 +62,6 @@ Partial Class Infocreate
         Label2 = New Label()
         Label13 = New Label()
         ComboBox1 = New ComboBox()
-        ComboBox3 = New ComboBox()
-        ComboBox4 = New ComboBox()
-        ComboBox5 = New ComboBox()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         GroupBox2.SuspendLayout()
@@ -188,10 +185,7 @@ Partial Class Infocreate
         ' 
         ' groupbox1
         ' 
-        groupbox1.Controls.Add(ComboBox5)
-        groupbox1.Controls.Add(ComboBox4)
-        groupbox1.Controls.Add(ComboBox3)
-        groupbox1.Controls.Add(ComboBox2)
+        groupbox1.Controls.Add(cmbRamQty1)
         groupbox1.Controls.Add(TextBox14)
         groupbox1.Controls.Add(txtMotherboard)
         groupbox1.Controls.Add(TextBox15)
@@ -227,19 +221,19 @@ Partial Class Infocreate
         groupbox1.TabStop = False
         groupbox1.Text = "SYSTEM UNIT"
         ' 
-        ' ComboBox2
+        ' cmbRamQty1
         ' 
-        ComboBox2.DropDownStyle = ComboBoxStyle.DropDownList
-        ComboBox2.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        ComboBox2.FormattingEnabled = True
-        ComboBox2.IntegralHeight = False
-        ComboBox2.ItemHeight = 46
-        ComboBox2.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
-        ComboBox2.Location = New Point(1387, 444)
-        ComboBox2.MaxDropDownItems = 4
-        ComboBox2.Name = "ComboBox2"
-        ComboBox2.Size = New Size(269, 54)
-        ComboBox2.TabIndex = 68
+        cmbRamQty1.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamQty1.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbRamQty1.FormattingEnabled = True
+        cmbRamQty1.IntegralHeight = False
+        cmbRamQty1.ItemHeight = 46
+        cmbRamQty1.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
+        cmbRamQty1.Location = New Point(1387, 444)
+        cmbRamQty1.MaxDropDownItems = 4
+        cmbRamQty1.Name = "cmbRamQty1"
+        cmbRamQty1.Size = New Size(269, 54)
+        cmbRamQty1.TabIndex = 68
         ' 
         ' TextBox14
         ' 
@@ -490,48 +484,6 @@ Partial Class Infocreate
         ComboBox1.Size = New Size(309, 114)
         ComboBox1.TabIndex = 61
         ' 
-        ' ComboBox3
-        ' 
-        ComboBox3.DropDownStyle = ComboBoxStyle.DropDownList
-        ComboBox3.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        ComboBox3.FormattingEnabled = True
-        ComboBox3.IntegralHeight = False
-        ComboBox3.ItemHeight = 46
-        ComboBox3.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
-        ComboBox3.Location = New Point(1387, 504)
-        ComboBox3.MaxDropDownItems = 4
-        ComboBox3.Name = "ComboBox3"
-        ComboBox3.Size = New Size(269, 54)
-        ComboBox3.TabIndex = 91
-        ' 
-        ' ComboBox4
-        ' 
-        ComboBox4.DropDownStyle = ComboBoxStyle.DropDownList
-        ComboBox4.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        ComboBox4.FormattingEnabled = True
-        ComboBox4.IntegralHeight = False
-        ComboBox4.ItemHeight = 46
-        ComboBox4.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
-        ComboBox4.Location = New Point(1387, 563)
-        ComboBox4.MaxDropDownItems = 4
-        ComboBox4.Name = "ComboBox4"
-        ComboBox4.Size = New Size(269, 54)
-        ComboBox4.TabIndex = 92
-        ' 
-        ' ComboBox5
-        ' 
-        ComboBox5.DropDownStyle = ComboBoxStyle.DropDownList
-        ComboBox5.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        ComboBox5.FormattingEnabled = True
-        ComboBox5.IntegralHeight = False
-        ComboBox5.ItemHeight = 46
-        ComboBox5.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
-        ComboBox5.Location = New Point(1387, 624)
-        ComboBox5.MaxDropDownItems = 4
-        ComboBox5.Name = "ComboBox5"
-        ComboBox5.Size = New Size(269, 54)
-        ComboBox5.TabIndex = 93
-        ' 
         ' Infocreate
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
@@ -595,8 +547,5 @@ Partial Class Infocreate
     Friend WithEvents Label2 As Label
     Friend WithEvents Label13 As Label
     Friend WithEvents ComboBox1 As ComboBox
-    Friend WithEvents ComboBox2 As ComboBox
-    Friend WithEvents ComboBox5 As ComboBox
-    Friend WithEvents ComboBox4 As ComboBox
-    Friend WithEvents ComboBox3 As ComboBox
+    Friend WithEvents cmbRamQty1 As ComboBox
 End Class

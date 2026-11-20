@@ -1,7 +1,7 @@
 ﻿Public Class Infocreate
     Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
         View.Show()
-        Hide()
+        Me.Hide()
     End Sub
 
     Private Sub btnew_Click(sender As Object, e As EventArgs) Handles btnew.Click
@@ -11,9 +11,17 @@
         View.lblPSU.Text = txtPSU.Text
         View.lblChassis.Text = txtChassis.Text
 
+        View.lblRamQty1.Text = cmbRamQty1.Text
+
+
+        txtMotherboard.Clear()
+        txtCPU.Clear()
+        txtGPU.Clear()
+        txtGPU.Clear()
+        txtChassis.Clear()
 
 
         View.Show()
-        Me.Close()
+        Me.Hide()
     End Sub
 End Class

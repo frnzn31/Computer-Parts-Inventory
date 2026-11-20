@@ -37,7 +37,7 @@ Partial Class View
         Label25 = New Label()
         Label26 = New Label()
         Label27 = New Label()
-        Label28 = New Label()
+        lblRamQty1 = New Label()
         Label12 = New Label()
         lblMotherboard = New Label()
         lblCPU = New Label()
@@ -141,7 +141,7 @@ Partial Class View
         groupbox1.Controls.Add(Label25)
         groupbox1.Controls.Add(Label26)
         groupbox1.Controls.Add(Label27)
-        groupbox1.Controls.Add(Label28)
+        groupbox1.Controls.Add(lblRamQty1)
         groupbox1.Controls.Add(Label12)
         groupbox1.Controls.Add(lblMotherboard)
         groupbox1.Controls.Add(lblCPU)
@@ -174,7 +174,6 @@ Partial Class View
         ' Label19
         ' 
         Label19.BackColor = Color.WhiteSmoke
-        Label19.Enabled = False
         Label19.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label19.ForeColor = Color.Black
         Label19.Location = New Point(1369, 631)
@@ -186,7 +185,6 @@ Partial Class View
         ' Label20
         ' 
         Label20.BackColor = Color.WhiteSmoke
-        Label20.Enabled = False
         Label20.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label20.ForeColor = Color.Black
         Label20.Location = New Point(794, 631)
@@ -198,7 +196,6 @@ Partial Class View
         ' Label21
         ' 
         Label21.BackColor = Color.WhiteSmoke
-        Label21.Enabled = False
         Label21.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label21.ForeColor = Color.Black
         Label21.Location = New Point(1369, 504)
@@ -210,7 +207,6 @@ Partial Class View
         ' Label22
         ' 
         Label22.BackColor = Color.WhiteSmoke
-        Label22.Enabled = False
         Label22.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label22.ForeColor = Color.Black
         Label22.Location = New Point(1369, 568)
@@ -222,7 +218,6 @@ Partial Class View
         ' Label23
         ' 
         Label23.BackColor = Color.WhiteSmoke
-        Label23.Enabled = False
         Label23.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label23.ForeColor = Color.Black
         Label23.Location = New Point(794, 504)
@@ -234,7 +229,6 @@ Partial Class View
         ' Label24
         ' 
         Label24.BackColor = Color.WhiteSmoke
-        Label24.Enabled = False
         Label24.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label24.ForeColor = Color.Black
         Label24.Location = New Point(794, 440)
@@ -257,7 +251,6 @@ Partial Class View
         ' Label26
         ' 
         Label26.BackColor = Color.WhiteSmoke
-        Label26.Enabled = False
         Label26.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label26.ForeColor = Color.Black
         Label26.Location = New Point(794, 568)
@@ -277,22 +270,20 @@ Partial Class View
         Label27.Text = "RAM"
         Label27.TextAlign = ContentAlignment.BottomLeft
         ' 
-        ' Label28
+        ' lblRamQty1
         ' 
-        Label28.BackColor = Color.WhiteSmoke
-        Label28.Enabled = False
-        Label28.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label28.ForeColor = Color.Black
-        Label28.Location = New Point(1369, 440)
-        Label28.Name = "Label28"
-        Label28.Size = New Size(269, 54)
-        Label28.TabIndex = 113
-        Label28.TextAlign = ContentAlignment.MiddleLeft
+        lblRamQty1.BackColor = Color.WhiteSmoke
+        lblRamQty1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamQty1.ForeColor = Color.Black
+        lblRamQty1.Location = New Point(1369, 440)
+        lblRamQty1.Name = "lblRamQty1"
+        lblRamQty1.Size = New Size(269, 54)
+        lblRamQty1.TabIndex = 113
+        lblRamQty1.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label12
         ' 
         Label12.BackColor = Color.WhiteSmoke
-        Label12.Enabled = False
         Label12.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label12.ForeColor = Color.Black
         Label12.Location = New Point(1369, 316)
@@ -348,7 +339,6 @@ Partial Class View
         ' Label15
         ' 
         Label15.BackColor = Color.WhiteSmoke
-        Label15.Enabled = False
         Label15.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label15.ForeColor = Color.Black
         Label15.Location = New Point(794, 316)
@@ -382,7 +372,6 @@ Partial Class View
         ' Label10
         ' 
         Label10.BackColor = Color.WhiteSmoke
-        Label10.Enabled = False
         Label10.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label10.ForeColor = Color.Black
         Label10.Location = New Point(1369, 189)
@@ -394,7 +383,6 @@ Partial Class View
         ' Label17
         ' 
         Label17.BackColor = Color.WhiteSmoke
-        Label17.Enabled = False
         Label17.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label17.ForeColor = Color.Black
         Label17.Location = New Point(1369, 253)
@@ -406,7 +394,6 @@ Partial Class View
         ' Label11
         ' 
         Label11.BackColor = Color.WhiteSmoke
-        Label11.Enabled = False
         Label11.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label11.ForeColor = Color.Black
         Label11.Location = New Point(794, 189)
@@ -418,7 +405,6 @@ Partial Class View
         ' Label7
         ' 
         Label7.BackColor = Color.WhiteSmoke
-        Label7.Enabled = False
         Label7.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label7.ForeColor = Color.Black
         Label7.Location = New Point(794, 125)
@@ -441,7 +427,6 @@ Partial Class View
         ' Label18
         ' 
         Label18.BackColor = Color.WhiteSmoke
-        Label18.Enabled = False
         Label18.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label18.ForeColor = Color.Black
         Label18.Location = New Point(794, 253)
@@ -464,7 +449,6 @@ Partial Class View
         ' Label8
         ' 
         Label8.BackColor = Color.WhiteSmoke
-        Label8.Enabled = False
         Label8.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label8.ForeColor = Color.Black
         Label8.Location = New Point(1369, 125)
@@ -503,7 +487,6 @@ Partial Class View
         ' Label31
         ' 
         Label31.BackColor = Color.WhiteSmoke
-        Label31.Enabled = False
         Label31.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label31.ForeColor = Color.Black
         Label31.Location = New Point(40, 369)
@@ -515,7 +498,6 @@ Partial Class View
         ' Label30
         ' 
         Label30.BackColor = Color.WhiteSmoke
-        Label30.Enabled = False
         Label30.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label30.ForeColor = Color.Black
         Label30.Location = New Point(40, 246)
@@ -527,7 +509,6 @@ Partial Class View
         ' Label29
         ' 
         Label29.BackColor = Color.WhiteSmoke
-        Label29.Enabled = False
         Label29.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label29.ForeColor = Color.Black
         Label29.Location = New Point(40, 123)
@@ -670,7 +651,7 @@ Partial Class View
     Friend WithEvents Label25 As Label
     Friend WithEvents Label26 As Label
     Friend WithEvents Label27 As Label
-    Friend WithEvents Label28 As Label
+    Friend WithEvents lblRamQty1 As Label
     Friend WithEvents Label12 As Label
     Friend WithEvents Label15 As Label
     Friend WithEvents Label10 As Label
