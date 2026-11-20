@@ -22,13 +22,7 @@ Partial Class View
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        ListBox1 = New ListBox()
         ComboBox1 = New ComboBox()
-        Label7 = New Label()
-        Label6 = New Label()
-        Label5 = New Label()
-        Label4 = New Label()
-        Label3 = New Label()
         Label2 = New Label()
         Label12 = New Label()
         Label13 = New Label()
@@ -36,24 +30,6 @@ Partial Class View
         Label16 = New Label()
         groupbox1 = New GroupBox()
         Label9 = New Label()
-        Label10 = New Label()
-        Label22 = New Label()
-        Label23 = New Label()
-        Label24 = New Label()
-        Label25 = New Label()
-        Label26 = New Label()
-        Label27 = New Label()
-        Label28 = New Label()
-        Label29 = New Label()
-        Label30 = New Label()
-        Label31 = New Label()
-        Label1 = New Label()
-        Label8 = New Label()
-        Label15 = New Label()
-        Label17 = New Label()
-        Label21 = New Label()
-        Label18 = New Label()
-        Label20 = New Label()
         Label19 = New Label()
         Button3 = New Button()
         GroupBox2 = New GroupBox()
@@ -67,91 +43,48 @@ Partial Class View
         PictureBox2 = New PictureBox()
         btcreate = New Button()
         btupdate = New Button()
+        TextBox1 = New TextBox()
+        TextBox2 = New TextBox()
+        TextBox3 = New TextBox()
+        TextBox4 = New TextBox()
+        TextBox5 = New TextBox()
+        TextBox6 = New TextBox()
+        TextBox7 = New TextBox()
+        TextBox8 = New TextBox()
+        TextBox9 = New TextBox()
+        TextBox10 = New TextBox()
+        TextBox11 = New TextBox()
+        TextBox12 = New TextBox()
+        TextBox13 = New TextBox()
+        TextBox14 = New TextBox()
+        TextBox15 = New TextBox()
+        TextBox16 = New TextBox()
+        TextBox17 = New TextBox()
+        TextBox18 = New TextBox()
+        TextBox19 = New TextBox()
+        TextBox20 = New TextBox()
+        TextBox21 = New TextBox()
+        Label1 = New Label()
+        Label3 = New Label()
         groupbox1.SuspendLayout()
         GroupBox2.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
-        ' ListBox1
-        ' 
-        ListBox1.Font = New Font("Segoe UI", 40F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        ListBox1.FormattingEnabled = True
-        ListBox1.Items.AddRange(New Object() {"PC 1", "PC 2", "PC 3", "PC 4", "PC 5 ", "PC 6", "PC 7", "PC 8", "PC 9", "PC 10 ", "PC 11", "PC 12", "PC 13", "PC 14", "PC 15 "})
-        ListBox1.Location = New Point(65, 288)
-        ListBox1.Name = "ListBox1"
-        ListBox1.Size = New Size(259, 110)
-        ListBox1.TabIndex = 37
-        ' 
         ' ComboBox1
         ' 
-        ComboBox1.Font = New Font("Segoe UI", 40F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        ComboBox1.DropDownStyle = ComboBoxStyle.DropDownList
+        ComboBox1.Font = New Font("Segoe UI", 40F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         ComboBox1.FormattingEnabled = True
+        ComboBox1.IntegralHeight = False
+        ComboBox1.ItemHeight = 106
         ComboBox1.Items.AddRange(New Object() {"PC 1", "PC 2", "PC 3", "PC 4", "PC 5 ", "PC 6", "PC 7", "PC 8", "PC 9", "PC 10 ", "PC 11", "PC 12", "PC 13", "PC 14", "PC 15 "})
-        ComboBox1.Location = New Point(65, 419)
+        ComboBox1.Location = New Point(49, 296)
+        ComboBox1.MaxDropDownItems = 4
         ComboBox1.Name = "ComboBox1"
-        ComboBox1.Size = New Size(259, 114)
+        ComboBox1.Size = New Size(309, 114)
         ComboBox1.TabIndex = 36
-        ' 
-        ' Label7
-        ' 
-        Label7.BackColor = Color.WhiteSmoke
-        Label7.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label7.ForeColor = Color.Black
-        Label7.Location = New Point(16, 494)
-        Label7.Name = "Label7"
-        Label7.Size = New Size(744, 54)
-        Label7.TabIndex = 31
-        Label7.Text = "PSU"
-        Label7.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label6
-        ' 
-        Label6.BackColor = Color.WhiteSmoke
-        Label6.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label6.ForeColor = Color.Black
-        Label6.Location = New Point(16, 371)
-        Label6.Name = "Label6"
-        Label6.Size = New Size(744, 54)
-        Label6.TabIndex = 30
-        Label6.Text = "GPU"
-        Label6.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label5
-        ' 
-        Label5.BackColor = Color.WhiteSmoke
-        Label5.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label5.ForeColor = Color.Black
-        Label5.Location = New Point(930, 443)
-        Label5.Name = "Label5"
-        Label5.Size = New Size(569, 54)
-        Label5.TabIndex = 29
-        Label5.Text = "RAM"
-        Label5.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label4
-        ' 
-        Label4.BackColor = Color.WhiteSmoke
-        Label4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label4.ForeColor = Color.Black
-        Label4.Location = New Point(16, 248)
-        Label4.Name = "Label4"
-        Label4.Size = New Size(744, 54)
-        Label4.TabIndex = 28
-        Label4.Text = "CPU"
-        Label4.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label3
-        ' 
-        Label3.BackColor = Color.WhiteSmoke
-        Label3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label3.ForeColor = Color.Black
-        Label3.Location = New Point(16, 125)
-        Label3.Name = "Label3"
-        Label3.Size = New Size(744, 54)
-        Label3.TabIndex = 27
-        Label3.Text = "MOTHER BOARD"
-        Label3.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label2
         ' 
@@ -168,7 +101,7 @@ Partial Class View
         ' 
         Label12.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label12.ForeColor = Color.WhiteSmoke
-        Label12.Location = New Point(930, 374)
+        Label12.Location = New Point(812, 372)
         Label12.Name = "Label12"
         Label12.Size = New Size(569, 69)
         Label12.TabIndex = 41
@@ -210,36 +143,36 @@ Partial Class View
         ' 
         ' groupbox1
         ' 
+        groupbox1.Controls.Add(TextBox12)
+        groupbox1.Controls.Add(TextBox14)
+        groupbox1.Controls.Add(TextBox13)
+        groupbox1.Controls.Add(TextBox5)
+        groupbox1.Controls.Add(TextBox11)
+        groupbox1.Controls.Add(TextBox10)
+        groupbox1.Controls.Add(TextBox15)
+        groupbox1.Controls.Add(TextBox9)
+        groupbox1.Controls.Add(TextBox4)
+        groupbox1.Controls.Add(TextBox8)
+        groupbox1.Controls.Add(TextBox16)
+        groupbox1.Controls.Add(TextBox7)
+        groupbox1.Controls.Add(TextBox3)
+        groupbox1.Controls.Add(TextBox6)
+        groupbox1.Controls.Add(TextBox17)
+        groupbox1.Controls.Add(TextBox2)
+        groupbox1.Controls.Add(TextBox18)
         groupbox1.Controls.Add(Label9)
-        groupbox1.Controls.Add(Label10)
-        groupbox1.Controls.Add(Label22)
-        groupbox1.Controls.Add(Label3)
-        groupbox1.Controls.Add(Label23)
-        groupbox1.Controls.Add(Label16)
-        groupbox1.Controls.Add(Label24)
-        groupbox1.Controls.Add(Label4)
-        groupbox1.Controls.Add(Label25)
-        groupbox1.Controls.Add(Label14)
-        groupbox1.Controls.Add(Label26)
-        groupbox1.Controls.Add(Label2)
-        groupbox1.Controls.Add(Label27)
-        groupbox1.Controls.Add(Label13)
-        groupbox1.Controls.Add(Label28)
-        groupbox1.Controls.Add(Label6)
-        groupbox1.Controls.Add(Label29)
-        groupbox1.Controls.Add(Label7)
-        groupbox1.Controls.Add(Label30)
-        groupbox1.Controls.Add(Label31)
-        groupbox1.Controls.Add(Label12)
+        groupbox1.Controls.Add(TextBox19)
+        groupbox1.Controls.Add(TextBox1)
+        groupbox1.Controls.Add(TextBox20)
+        groupbox1.Controls.Add(TextBox21)
         groupbox1.Controls.Add(Label1)
-        groupbox1.Controls.Add(Label5)
-        groupbox1.Controls.Add(Label8)
-        groupbox1.Controls.Add(Label15)
-        groupbox1.Controls.Add(Label17)
-        groupbox1.Controls.Add(Label21)
-        groupbox1.Controls.Add(Label18)
-        groupbox1.Controls.Add(Label20)
+        groupbox1.Controls.Add(Label12)
+        groupbox1.Controls.Add(Label3)
         groupbox1.Controls.Add(Label19)
+        groupbox1.Controls.Add(Label16)
+        groupbox1.Controls.Add(Label14)
+        groupbox1.Controls.Add(Label2)
+        groupbox1.Controls.Add(Label13)
         groupbox1.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         groupbox1.ForeColor = Color.WhiteSmoke
         groupbox1.Location = New Point(486, 24)
@@ -260,225 +193,11 @@ Partial Class View
         Label9.Text = "CHASSIS"
         Label9.TextAlign = ContentAlignment.BottomLeft
         ' 
-        ' Label10
-        ' 
-        Label10.BackColor = Color.WhiteSmoke
-        Label10.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label10.ForeColor = Color.Black
-        Label10.Location = New Point(16, 617)
-        Label10.Name = "Label10"
-        Label10.Size = New Size(744, 54)
-        Label10.TabIndex = 67
-        Label10.Text = "CHASSIS"
-        Label10.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label22
-        ' 
-        Label22.BackColor = Color.WhiteSmoke
-        Label22.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label22.ForeColor = Color.Black
-        Label22.Location = New Point(1505, 320)
-        Label22.Name = "Label22"
-        Label22.Size = New Size(269, 54)
-        Label22.TabIndex = 66
-        Label22.Text = "STORAGE"
-        Label22.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label23
-        ' 
-        Label23.BackColor = Color.WhiteSmoke
-        Label23.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label23.ForeColor = Color.Black
-        Label23.Location = New Point(1505, 255)
-        Label23.Name = "Label23"
-        Label23.Size = New Size(269, 54)
-        Label23.TabIndex = 65
-        Label23.Text = "STORAGE"
-        Label23.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label24
-        ' 
-        Label24.BackColor = Color.WhiteSmoke
-        Label24.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label24.ForeColor = Color.Black
-        Label24.Location = New Point(1505, 190)
-        Label24.Name = "Label24"
-        Label24.Size = New Size(269, 54)
-        Label24.TabIndex = 64
-        Label24.Text = "STORAGE"
-        Label24.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label25
-        ' 
-        Label25.BackColor = Color.WhiteSmoke
-        Label25.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label25.ForeColor = Color.Black
-        Label25.Location = New Point(1505, 125)
-        Label25.Name = "Label25"
-        Label25.Size = New Size(269, 54)
-        Label25.TabIndex = 62
-        Label25.Text = "STORAGE"
-        Label25.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label26
-        ' 
-        Label26.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label26.ForeColor = Color.WhiteSmoke
-        Label26.Location = New Point(1505, 56)
-        Label26.Name = "Label26"
-        Label26.Size = New Size(226, 69)
-        Label26.TabIndex = 63
-        Label26.Text = "QUANTITY"
-        Label26.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' Label27
-        ' 
-        Label27.BackColor = Color.WhiteSmoke
-        Label27.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label27.ForeColor = Color.Black
-        Label27.Location = New Point(930, 320)
-        Label27.Name = "Label27"
-        Label27.Size = New Size(569, 54)
-        Label27.TabIndex = 61
-        Label27.Text = "STORAGE"
-        Label27.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label28
-        ' 
-        Label28.BackColor = Color.WhiteSmoke
-        Label28.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label28.ForeColor = Color.Black
-        Label28.Location = New Point(930, 255)
-        Label28.Name = "Label28"
-        Label28.Size = New Size(569, 54)
-        Label28.TabIndex = 60
-        Label28.Text = "STORAGE"
-        Label28.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label29
-        ' 
-        Label29.BackColor = Color.WhiteSmoke
-        Label29.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label29.ForeColor = Color.Black
-        Label29.Location = New Point(930, 190)
-        Label29.Name = "Label29"
-        Label29.Size = New Size(569, 54)
-        Label29.TabIndex = 59
-        Label29.Text = "STORAGE"
-        Label29.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label30
-        ' 
-        Label30.BackColor = Color.WhiteSmoke
-        Label30.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label30.ForeColor = Color.Black
-        Label30.Location = New Point(930, 125)
-        Label30.Name = "Label30"
-        Label30.Size = New Size(569, 54)
-        Label30.TabIndex = 57
-        Label30.Text = "STORAGE"
-        Label30.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label31
-        ' 
-        Label31.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label31.ForeColor = Color.WhiteSmoke
-        Label31.Location = New Point(930, 56)
-        Label31.Name = "Label31"
-        Label31.Size = New Size(569, 69)
-        Label31.TabIndex = 58
-        Label31.Text = "STORAGE"
-        Label31.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' Label1
-        ' 
-        Label1.BackColor = Color.WhiteSmoke
-        Label1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label1.ForeColor = Color.Black
-        Label1.Location = New Point(1505, 638)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(269, 54)
-        Label1.TabIndex = 56
-        Label1.Text = "RAM"
-        Label1.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label8
-        ' 
-        Label8.BackColor = Color.WhiteSmoke
-        Label8.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label8.ForeColor = Color.Black
-        Label8.Location = New Point(1505, 573)
-        Label8.Name = "Label8"
-        Label8.Size = New Size(269, 54)
-        Label8.TabIndex = 55
-        Label8.Text = "RAM"
-        Label8.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label15
-        ' 
-        Label15.BackColor = Color.WhiteSmoke
-        Label15.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label15.ForeColor = Color.Black
-        Label15.Location = New Point(930, 508)
-        Label15.Name = "Label15"
-        Label15.Size = New Size(569, 54)
-        Label15.TabIndex = 47
-        Label15.Text = "RAM"
-        Label15.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label17
-        ' 
-        Label17.BackColor = Color.WhiteSmoke
-        Label17.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label17.ForeColor = Color.Black
-        Label17.Location = New Point(1505, 508)
-        Label17.Name = "Label17"
-        Label17.Size = New Size(269, 54)
-        Label17.TabIndex = 54
-        Label17.Text = "RAM"
-        Label17.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label21
-        ' 
-        Label21.BackColor = Color.WhiteSmoke
-        Label21.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label21.ForeColor = Color.Black
-        Label21.Location = New Point(930, 573)
-        Label21.Name = "Label21"
-        Label21.Size = New Size(569, 54)
-        Label21.TabIndex = 50
-        Label21.Text = "RAM"
-        Label21.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label18
-        ' 
-        Label18.BackColor = Color.WhiteSmoke
-        Label18.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label18.ForeColor = Color.Black
-        Label18.Location = New Point(1505, 443)
-        Label18.Name = "Label18"
-        Label18.Size = New Size(269, 54)
-        Label18.TabIndex = 52
-        Label18.Text = "RAM"
-        Label18.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label20
-        ' 
-        Label20.BackColor = Color.WhiteSmoke
-        Label20.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label20.ForeColor = Color.Black
-        Label20.Location = New Point(930, 638)
-        Label20.Name = "Label20"
-        Label20.Size = New Size(569, 54)
-        Label20.TabIndex = 51
-        Label20.Text = "RAM"
-        Label20.TextAlign = ContentAlignment.MiddleLeft
-        ' 
         ' Label19
         ' 
         Label19.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label19.ForeColor = Color.WhiteSmoke
-        Label19.Location = New Point(1505, 374)
+        Label19.Location = New Point(1387, 372)
         Label19.Name = "Label19"
         Label19.Size = New Size(226, 69)
         Label19.TabIndex = 53
@@ -507,7 +226,7 @@ Partial Class View
         GroupBox2.ForeColor = Color.WhiteSmoke
         GroupBox2.Location = New Point(486, 782)
         GroupBox2.Name = "GroupBox2"
-        GroupBox2.Size = New Size(1018, 449)
+        GroupBox2.Size = New Size(819, 449)
         GroupBox2.TabIndex = 48
         GroupBox2.TabStop = False
         GroupBox2.Text = "PHERIPHERIALS"
@@ -622,6 +341,238 @@ Partial Class View
         btupdate.Text = "UPDATE"
         btupdate.UseVisualStyleBackColor = True
         ' 
+        ' TextBox1
+        ' 
+        TextBox1.Enabled = False
+        TextBox1.Location = New Point(16, 620)
+        TextBox1.Multiline = True
+        TextBox1.Name = "TextBox1"
+        TextBox1.ReadOnly = True
+        TextBox1.Size = New Size(744, 54)
+        TextBox1.TabIndex = 53
+        ' 
+        ' TextBox2
+        ' 
+        TextBox2.Enabled = False
+        TextBox2.Location = New Point(16, 491)
+        TextBox2.Multiline = True
+        TextBox2.Name = "TextBox2"
+        TextBox2.ReadOnly = True
+        TextBox2.Size = New Size(744, 54)
+        TextBox2.TabIndex = 69
+        ' 
+        ' TextBox3
+        ' 
+        TextBox3.Enabled = False
+        TextBox3.Location = New Point(16, 368)
+        TextBox3.Multiline = True
+        TextBox3.Name = "TextBox3"
+        TextBox3.ReadOnly = True
+        TextBox3.Size = New Size(744, 54)
+        TextBox3.TabIndex = 70
+        ' 
+        ' TextBox4
+        ' 
+        TextBox4.Enabled = False
+        TextBox4.Location = New Point(16, 245)
+        TextBox4.Multiline = True
+        TextBox4.Name = "TextBox4"
+        TextBox4.ReadOnly = True
+        TextBox4.Size = New Size(744, 54)
+        TextBox4.TabIndex = 71
+        ' 
+        ' TextBox5
+        ' 
+        TextBox5.Enabled = False
+        TextBox5.Location = New Point(16, 122)
+        TextBox5.Multiline = True
+        TextBox5.Name = "TextBox5"
+        TextBox5.ReadOnly = True
+        TextBox5.Size = New Size(744, 54)
+        TextBox5.TabIndex = 72
+        ' 
+        ' TextBox6
+        ' 
+        TextBox6.Enabled = False
+        TextBox6.Location = New Point(812, 444)
+        TextBox6.Multiline = True
+        TextBox6.Name = "TextBox6"
+        TextBox6.ReadOnly = True
+        TextBox6.Size = New Size(569, 54)
+        TextBox6.TabIndex = 73
+        ' 
+        ' TextBox7
+        ' 
+        TextBox7.Enabled = False
+        TextBox7.Location = New Point(812, 504)
+        TextBox7.Multiline = True
+        TextBox7.Name = "TextBox7"
+        TextBox7.ReadOnly = True
+        TextBox7.Size = New Size(569, 54)
+        TextBox7.TabIndex = 74
+        ' 
+        ' TextBox8
+        ' 
+        TextBox8.Enabled = False
+        TextBox8.Location = New Point(812, 564)
+        TextBox8.Multiline = True
+        TextBox8.Name = "TextBox8"
+        TextBox8.ReadOnly = True
+        TextBox8.Size = New Size(569, 54)
+        TextBox8.TabIndex = 75
+        ' 
+        ' TextBox9
+        ' 
+        TextBox9.Enabled = False
+        TextBox9.Location = New Point(812, 624)
+        TextBox9.Multiline = True
+        TextBox9.Name = "TextBox9"
+        TextBox9.ReadOnly = True
+        TextBox9.Size = New Size(569, 54)
+        TextBox9.TabIndex = 76
+        ' 
+        ' TextBox10
+        ' 
+        TextBox10.Enabled = False
+        TextBox10.Location = New Point(1387, 444)
+        TextBox10.Multiline = True
+        TextBox10.Name = "TextBox10"
+        TextBox10.ReadOnly = True
+        TextBox10.Size = New Size(269, 54)
+        TextBox10.TabIndex = 77
+        ' 
+        ' TextBox11
+        ' 
+        TextBox11.Enabled = False
+        TextBox11.Location = New Point(1387, 504)
+        TextBox11.Multiline = True
+        TextBox11.Name = "TextBox11"
+        TextBox11.ReadOnly = True
+        TextBox11.Size = New Size(269, 54)
+        TextBox11.TabIndex = 78
+        ' 
+        ' TextBox12
+        ' 
+        TextBox12.Enabled = False
+        TextBox12.Location = New Point(1387, 624)
+        TextBox12.Multiline = True
+        TextBox12.Name = "TextBox12"
+        TextBox12.ReadOnly = True
+        TextBox12.Size = New Size(269, 54)
+        TextBox12.TabIndex = 80
+        ' 
+        ' TextBox13
+        ' 
+        TextBox13.Enabled = False
+        TextBox13.Location = New Point(1387, 564)
+        TextBox13.Multiline = True
+        TextBox13.Name = "TextBox13"
+        TextBox13.ReadOnly = True
+        TextBox13.Size = New Size(269, 54)
+        TextBox13.TabIndex = 79
+        ' 
+        ' TextBox14
+        ' 
+        TextBox14.Enabled = False
+        TextBox14.Location = New Point(1387, 302)
+        TextBox14.Multiline = True
+        TextBox14.Name = "TextBox14"
+        TextBox14.ReadOnly = True
+        TextBox14.Size = New Size(269, 54)
+        TextBox14.TabIndex = 90
+        ' 
+        ' TextBox15
+        ' 
+        TextBox15.Enabled = False
+        TextBox15.Location = New Point(1387, 242)
+        TextBox15.Multiline = True
+        TextBox15.Name = "TextBox15"
+        TextBox15.ReadOnly = True
+        TextBox15.Size = New Size(269, 54)
+        TextBox15.TabIndex = 89
+        ' 
+        ' TextBox16
+        ' 
+        TextBox16.Enabled = False
+        TextBox16.Location = New Point(1387, 182)
+        TextBox16.Multiline = True
+        TextBox16.Name = "TextBox16"
+        TextBox16.ReadOnly = True
+        TextBox16.Size = New Size(269, 54)
+        TextBox16.TabIndex = 88
+        ' 
+        ' TextBox17
+        ' 
+        TextBox17.Enabled = False
+        TextBox17.Location = New Point(1387, 122)
+        TextBox17.Multiline = True
+        TextBox17.Name = "TextBox17"
+        TextBox17.ReadOnly = True
+        TextBox17.Size = New Size(269, 54)
+        TextBox17.TabIndex = 87
+        ' 
+        ' TextBox18
+        ' 
+        TextBox18.Enabled = False
+        TextBox18.Location = New Point(812, 302)
+        TextBox18.Multiline = True
+        TextBox18.Name = "TextBox18"
+        TextBox18.ReadOnly = True
+        TextBox18.Size = New Size(569, 54)
+        TextBox18.TabIndex = 86
+        ' 
+        ' TextBox19
+        ' 
+        TextBox19.Enabled = False
+        TextBox19.Location = New Point(812, 242)
+        TextBox19.Multiline = True
+        TextBox19.Name = "TextBox19"
+        TextBox19.ReadOnly = True
+        TextBox19.Size = New Size(569, 54)
+        TextBox19.TabIndex = 85
+        ' 
+        ' TextBox20
+        ' 
+        TextBox20.Enabled = False
+        TextBox20.Location = New Point(812, 182)
+        TextBox20.Multiline = True
+        TextBox20.Name = "TextBox20"
+        TextBox20.ReadOnly = True
+        TextBox20.Size = New Size(569, 54)
+        TextBox20.TabIndex = 84
+        ' 
+        ' TextBox21
+        ' 
+        TextBox21.Enabled = False
+        TextBox21.Location = New Point(812, 122)
+        TextBox21.Multiline = True
+        TextBox21.Name = "TextBox21"
+        TextBox21.ReadOnly = True
+        TextBox21.Size = New Size(569, 54)
+        TextBox21.TabIndex = 83
+        ' 
+        ' Label1
+        ' 
+        Label1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label1.ForeColor = Color.WhiteSmoke
+        Label1.Location = New Point(812, 50)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(569, 69)
+        Label1.TabIndex = 81
+        Label1.Text = "STORAGE"
+        Label1.TextAlign = ContentAlignment.BottomLeft
+        ' 
+        ' Label3
+        ' 
+        Label3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label3.ForeColor = Color.WhiteSmoke
+        Label3.Location = New Point(1387, 50)
+        Label3.Name = "Label3"
+        Label3.Size = New Size(226, 69)
+        Label3.TabIndex = 82
+        Label3.Text = "QUANTITY"
+        Label3.TextAlign = ContentAlignment.BottomLeft
+        ' 
         ' View
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
@@ -635,52 +586,27 @@ Partial Class View
         Controls.Add(GroupBox2)
         Controls.Add(Button3)
         Controls.Add(groupbox1)
-        Controls.Add(ListBox1)
         Controls.Add(ComboBox1)
         Name = "View"
         StartPosition = FormStartPosition.CenterScreen
         Text = "View"
         groupbox1.ResumeLayout(False)
+        groupbox1.PerformLayout()
         GroupBox2.ResumeLayout(False)
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
     End Sub
-
-    Friend WithEvents ListBox1 As ListBox
     Friend WithEvents ComboBox1 As ComboBox
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label6 As Label
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label3 As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents Label12 As Label
     Friend WithEvents Label13 As Label
     Friend WithEvents Label14 As Label
     Friend WithEvents Label16 As Label
     Friend WithEvents groupbox1 As GroupBox
-    Friend WithEvents Label15 As Label
-    Friend WithEvents Label20 As Label
-    Friend WithEvents Label21 As Label
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label8 As Label
-    Friend WithEvents Label17 As Label
-    Friend WithEvents Label18 As Label
     Friend WithEvents Label19 As Label
-    Friend WithEvents Label22 As Label
-    Friend WithEvents Label23 As Label
-    Friend WithEvents Label24 As Label
-    Friend WithEvents Label25 As Label
-    Friend WithEvents Label26 As Label
-    Friend WithEvents Label27 As Label
-    Friend WithEvents Label28 As Label
-    Friend WithEvents Label29 As Label
-    Friend WithEvents Label30 As Label
-    Friend WithEvents Label31 As Label
     Friend WithEvents Button3 As Button
     Friend WithEvents Label9 As Label
-    Friend WithEvents Label10 As Label
     Friend WithEvents GroupBox2 As GroupBox
     Friend WithEvents Label11 As Label
     Friend WithEvents Label35 As Label
@@ -692,4 +618,27 @@ Partial Class View
     Friend WithEvents PictureBox2 As PictureBox
     Friend WithEvents btcreate As Button
     Friend WithEvents btupdate As Button
+    Friend WithEvents TextBox1 As TextBox
+    Friend WithEvents TextBox12 As TextBox
+    Friend WithEvents TextBox14 As TextBox
+    Friend WithEvents TextBox13 As TextBox
+    Friend WithEvents TextBox5 As TextBox
+    Friend WithEvents TextBox11 As TextBox
+    Friend WithEvents TextBox10 As TextBox
+    Friend WithEvents TextBox15 As TextBox
+    Friend WithEvents TextBox9 As TextBox
+    Friend WithEvents TextBox4 As TextBox
+    Friend WithEvents TextBox8 As TextBox
+    Friend WithEvents TextBox16 As TextBox
+    Friend WithEvents TextBox7 As TextBox
+    Friend WithEvents TextBox3 As TextBox
+    Friend WithEvents TextBox6 As TextBox
+    Friend WithEvents TextBox17 As TextBox
+    Friend WithEvents TextBox2 As TextBox
+    Friend WithEvents TextBox18 As TextBox
+    Friend WithEvents TextBox19 As TextBox
+    Friend WithEvents TextBox20 As TextBox
+    Friend WithEvents TextBox21 As TextBox
+    Friend WithEvents Label1 As Label
+    Friend WithEvents Label3 As Label
 End Class
