@@ -34,34 +34,37 @@ Partial Class Infoupdate
         TextBox24 = New TextBox()
         Button3 = New Button()
         groupbox1 = New GroupBox()
-        cmbRamQty1 = New ComboBox()
-        TextBox14 = New TextBox()
-        txtMotherboard = New TextBox()
-        TextBox15 = New TextBox()
-        TextBox9 = New TextBox()
-        txtCPU = New TextBox()
-        TextBox8 = New TextBox()
-        TextBox16 = New TextBox()
-        TextBox7 = New TextBox()
-        txtGPU = New TextBox()
-        TextBox6 = New TextBox()
-        TextBox17 = New TextBox()
-        txtPSU = New TextBox()
-        TextBox18 = New TextBox()
-        Label9 = New Label()
-        TextBox19 = New TextBox()
-        txtChassis = New TextBox()
-        TextBox20 = New TextBox()
-        TextBox21 = New TextBox()
         Label1 = New Label()
         Label12 = New Label()
         Label3 = New Label()
         Label19 = New Label()
+        txtMotherboard = New TextBox()
+        txtCPU = New TextBox()
+        txtGPU = New TextBox()
+        txtPSU = New TextBox()
+        Label9 = New Label()
+        txtChassis = New TextBox()
         Label16 = New Label()
         Label14 = New Label()
         Label2 = New Label()
         Label13 = New Label()
         ComboBox1 = New ComboBox()
+        cmbStorageQty4 = New ComboBox()
+        cmbStorageQty3 = New ComboBox()
+        cmbStorageQty2 = New ComboBox()
+        cmbStorageQty1 = New ComboBox()
+        txtStorage1 = New TextBox()
+        txtStorage4 = New TextBox()
+        txtStorage2 = New TextBox()
+        txtStorage3 = New TextBox()
+        cmbRamQty4 = New ComboBox()
+        cmbRamQty3 = New ComboBox()
+        cmbRamQty2 = New ComboBox()
+        cmbRamQty1 = New ComboBox()
+        txtRAM1 = New TextBox()
+        txtRAM4 = New TextBox()
+        txtRAM2 = New TextBox()
+        txtRAM3 = New TextBox()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         GroupBox2.SuspendLayout()
@@ -109,7 +112,7 @@ Partial Class Infoupdate
         GroupBox2.Controls.Add(TextBox24)
         GroupBox2.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         GroupBox2.ForeColor = Color.WhiteSmoke
-        GroupBox2.Location = New Point(481, 800)
+        GroupBox2.Location = New Point(481, 844)
         GroupBox2.Name = "GroupBox2"
         GroupBox2.Size = New Size(819, 449)
         GroupBox2.TabIndex = 56
@@ -185,29 +188,32 @@ Partial Class Infoupdate
         ' 
         ' groupbox1
         ' 
+        groupbox1.Controls.Add(cmbRamQty4)
+        groupbox1.Controls.Add(cmbStorageQty4)
+        groupbox1.Controls.Add(cmbRamQty3)
+        groupbox1.Controls.Add(cmbStorageQty3)
+        groupbox1.Controls.Add(cmbRamQty2)
+        groupbox1.Controls.Add(cmbStorageQty2)
         groupbox1.Controls.Add(cmbRamQty1)
-        groupbox1.Controls.Add(TextBox14)
-        groupbox1.Controls.Add(txtMotherboard)
-        groupbox1.Controls.Add(TextBox15)
-        groupbox1.Controls.Add(TextBox9)
-        groupbox1.Controls.Add(txtCPU)
-        groupbox1.Controls.Add(TextBox8)
-        groupbox1.Controls.Add(TextBox16)
-        groupbox1.Controls.Add(TextBox7)
-        groupbox1.Controls.Add(txtGPU)
-        groupbox1.Controls.Add(TextBox6)
-        groupbox1.Controls.Add(TextBox17)
-        groupbox1.Controls.Add(txtPSU)
-        groupbox1.Controls.Add(TextBox18)
-        groupbox1.Controls.Add(Label9)
-        groupbox1.Controls.Add(TextBox19)
-        groupbox1.Controls.Add(txtChassis)
-        groupbox1.Controls.Add(TextBox20)
-        groupbox1.Controls.Add(TextBox21)
+        groupbox1.Controls.Add(cmbStorageQty1)
+        groupbox1.Controls.Add(txtRAM1)
+        groupbox1.Controls.Add(txtRAM4)
+        groupbox1.Controls.Add(txtStorage1)
+        groupbox1.Controls.Add(txtRAM2)
+        groupbox1.Controls.Add(txtStorage4)
+        groupbox1.Controls.Add(txtRAM3)
+        groupbox1.Controls.Add(txtStorage2)
+        groupbox1.Controls.Add(txtStorage3)
         groupbox1.Controls.Add(Label1)
         groupbox1.Controls.Add(Label12)
         groupbox1.Controls.Add(Label3)
         groupbox1.Controls.Add(Label19)
+        groupbox1.Controls.Add(txtMotherboard)
+        groupbox1.Controls.Add(txtCPU)
+        groupbox1.Controls.Add(txtGPU)
+        groupbox1.Controls.Add(txtPSU)
+        groupbox1.Controls.Add(Label9)
+        groupbox1.Controls.Add(txtChassis)
         groupbox1.Controls.Add(Label16)
         groupbox1.Controls.Add(Label14)
         groupbox1.Controls.Add(Label2)
@@ -216,32 +222,54 @@ Partial Class Infoupdate
         groupbox1.ForeColor = Color.WhiteSmoke
         groupbox1.Location = New Point(481, 42)
         groupbox1.Name = "groupbox1"
-        groupbox1.Size = New Size(1709, 730)
+        groupbox1.Size = New Size(1709, 778)
         groupbox1.TabIndex = 54
         groupbox1.TabStop = False
         groupbox1.Text = "SYSTEM UNIT"
         ' 
-        ' cmbRamQty1
+        ' Label1
         ' 
-        cmbRamQty1.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbRamQty1.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        cmbRamQty1.FormattingEnabled = True
-        cmbRamQty1.IntegralHeight = False
-        cmbRamQty1.ItemHeight = 46
-        cmbRamQty1.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
-        cmbRamQty1.Location = New Point(1387, 444)
-        cmbRamQty1.MaxDropDownItems = 4
-        cmbRamQty1.Name = "cmbRamQty1"
-        cmbRamQty1.Size = New Size(269, 54)
-        cmbRamQty1.TabIndex = 69
+        Label1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label1.ForeColor = Color.WhiteSmoke
+        Label1.Location = New Point(808, 56)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(569, 69)
+        Label1.TabIndex = 108
+        Label1.Text = "STORAGE"
+        Label1.TextAlign = ContentAlignment.BottomLeft
         ' 
-        ' TextBox14
+        ' Label12
         ' 
-        TextBox14.Location = New Point(1387, 302)
-        TextBox14.Multiline = True
-        TextBox14.Name = "TextBox14"
-        TextBox14.Size = New Size(269, 54)
-        TextBox14.TabIndex = 90
+        Label12.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label12.ForeColor = Color.WhiteSmoke
+        Label12.Location = New Point(808, 406)
+        Label12.Name = "Label12"
+        Label12.Size = New Size(569, 69)
+        Label12.TabIndex = 106
+        Label12.Text = "RAM"
+        Label12.TextAlign = ContentAlignment.BottomLeft
+        ' 
+        ' Label3
+        ' 
+        Label3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label3.ForeColor = Color.WhiteSmoke
+        Label3.Location = New Point(1383, 56)
+        Label3.Name = "Label3"
+        Label3.Size = New Size(226, 69)
+        Label3.TabIndex = 109
+        Label3.Text = "QUANTITY"
+        Label3.TextAlign = ContentAlignment.BottomLeft
+        ' 
+        ' Label19
+        ' 
+        Label19.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label19.ForeColor = Color.WhiteSmoke
+        Label19.Location = New Point(1383, 406)
+        Label19.Name = "Label19"
+        Label19.Size = New Size(226, 69)
+        Label19.TabIndex = 107
+        Label19.Text = "QUANTITY"
+        Label19.TextAlign = ContentAlignment.BottomLeft
         ' 
         ' txtMotherboard
         ' 
@@ -251,22 +279,6 @@ Partial Class Infoupdate
         txtMotherboard.Size = New Size(744, 54)
         txtMotherboard.TabIndex = 72
         ' 
-        ' TextBox15
-        ' 
-        TextBox15.Location = New Point(1387, 242)
-        TextBox15.Multiline = True
-        TextBox15.Name = "TextBox15"
-        TextBox15.Size = New Size(269, 54)
-        TextBox15.TabIndex = 89
-        ' 
-        ' TextBox9
-        ' 
-        TextBox9.Location = New Point(812, 624)
-        TextBox9.Multiline = True
-        TextBox9.Name = "TextBox9"
-        TextBox9.Size = New Size(569, 54)
-        TextBox9.TabIndex = 76
-        ' 
         ' txtCPU
         ' 
         txtCPU.Location = New Point(16, 245)
@@ -274,30 +286,6 @@ Partial Class Infoupdate
         txtCPU.Name = "txtCPU"
         txtCPU.Size = New Size(744, 54)
         txtCPU.TabIndex = 71
-        ' 
-        ' TextBox8
-        ' 
-        TextBox8.Location = New Point(812, 564)
-        TextBox8.Multiline = True
-        TextBox8.Name = "TextBox8"
-        TextBox8.Size = New Size(569, 54)
-        TextBox8.TabIndex = 75
-        ' 
-        ' TextBox16
-        ' 
-        TextBox16.Location = New Point(1387, 182)
-        TextBox16.Multiline = True
-        TextBox16.Name = "TextBox16"
-        TextBox16.Size = New Size(269, 54)
-        TextBox16.TabIndex = 88
-        ' 
-        ' TextBox7
-        ' 
-        TextBox7.Location = New Point(812, 504)
-        TextBox7.Multiline = True
-        TextBox7.Name = "TextBox7"
-        TextBox7.Size = New Size(569, 54)
-        TextBox7.TabIndex = 74
         ' 
         ' txtGPU
         ' 
@@ -307,22 +295,6 @@ Partial Class Infoupdate
         txtGPU.Size = New Size(744, 54)
         txtGPU.TabIndex = 70
         ' 
-        ' TextBox6
-        ' 
-        TextBox6.Location = New Point(812, 444)
-        TextBox6.Multiline = True
-        TextBox6.Name = "TextBox6"
-        TextBox6.Size = New Size(569, 54)
-        TextBox6.TabIndex = 73
-        ' 
-        ' TextBox17
-        ' 
-        TextBox17.Location = New Point(1387, 122)
-        TextBox17.Multiline = True
-        TextBox17.Name = "TextBox17"
-        TextBox17.Size = New Size(269, 54)
-        TextBox17.TabIndex = 87
-        ' 
         ' txtPSU
         ' 
         txtPSU.Location = New Point(16, 491)
@@ -330,14 +302,6 @@ Partial Class Infoupdate
         txtPSU.Name = "txtPSU"
         txtPSU.Size = New Size(744, 54)
         txtPSU.TabIndex = 69
-        ' 
-        ' TextBox18
-        ' 
-        TextBox18.Location = New Point(812, 302)
-        TextBox18.Multiline = True
-        TextBox18.Name = "TextBox18"
-        TextBox18.Size = New Size(569, 54)
-        TextBox18.TabIndex = 86
         ' 
         ' Label9
         ' 
@@ -350,14 +314,6 @@ Partial Class Infoupdate
         Label9.Text = "CHASSIS"
         Label9.TextAlign = ContentAlignment.BottomLeft
         ' 
-        ' TextBox19
-        ' 
-        TextBox19.Location = New Point(812, 242)
-        TextBox19.Multiline = True
-        TextBox19.Name = "TextBox19"
-        TextBox19.Size = New Size(569, 54)
-        TextBox19.TabIndex = 85
-        ' 
         ' txtChassis
         ' 
         txtChassis.Location = New Point(16, 620)
@@ -365,66 +321,6 @@ Partial Class Infoupdate
         txtChassis.Name = "txtChassis"
         txtChassis.Size = New Size(744, 54)
         txtChassis.TabIndex = 53
-        ' 
-        ' TextBox20
-        ' 
-        TextBox20.Location = New Point(812, 182)
-        TextBox20.Multiline = True
-        TextBox20.Name = "TextBox20"
-        TextBox20.Size = New Size(569, 54)
-        TextBox20.TabIndex = 84
-        ' 
-        ' TextBox21
-        ' 
-        TextBox21.Location = New Point(812, 122)
-        TextBox21.Multiline = True
-        TextBox21.Name = "TextBox21"
-        TextBox21.Size = New Size(569, 54)
-        TextBox21.TabIndex = 83
-        ' 
-        ' Label1
-        ' 
-        Label1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label1.ForeColor = Color.WhiteSmoke
-        Label1.Location = New Point(812, 50)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(569, 69)
-        Label1.TabIndex = 81
-        Label1.Text = "STORAGE"
-        Label1.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' Label12
-        ' 
-        Label12.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label12.ForeColor = Color.WhiteSmoke
-        Label12.Location = New Point(812, 372)
-        Label12.Name = "Label12"
-        Label12.Size = New Size(569, 69)
-        Label12.TabIndex = 41
-        Label12.Text = "RAM"
-        Label12.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' Label3
-        ' 
-        Label3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label3.ForeColor = Color.WhiteSmoke
-        Label3.Location = New Point(1387, 50)
-        Label3.Name = "Label3"
-        Label3.Size = New Size(226, 69)
-        Label3.TabIndex = 82
-        Label3.Text = "QUANTITY"
-        Label3.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' Label19
-        ' 
-        Label19.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label19.ForeColor = Color.WhiteSmoke
-        Label19.Location = New Point(1387, 372)
-        Label19.Name = "Label19"
-        Label19.Size = New Size(226, 69)
-        Label19.TabIndex = 53
-        Label19.Text = "QUANTITY"
-        Label19.TextAlign = ContentAlignment.BottomLeft
         ' 
         ' Label16
         ' 
@@ -484,6 +380,190 @@ Partial Class Infoupdate
         ComboBox1.Size = New Size(309, 114)
         ComboBox1.TabIndex = 53
         ' 
+        ' cmbStorageQty4
+        ' 
+        cmbStorageQty4.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageQty4.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbStorageQty4.FormattingEnabled = True
+        cmbStorageQty4.IntegralHeight = False
+        cmbStorageQty4.ItemHeight = 46
+        cmbStorageQty4.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
+        cmbStorageQty4.Location = New Point(1383, 338)
+        cmbStorageQty4.MaxDropDownItems = 4
+        cmbStorageQty4.Name = "cmbStorageQty4"
+        cmbStorageQty4.Size = New Size(269, 54)
+        cmbStorageQty4.TabIndex = 133
+        ' 
+        ' cmbStorageQty3
+        ' 
+        cmbStorageQty3.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageQty3.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbStorageQty3.FormattingEnabled = True
+        cmbStorageQty3.IntegralHeight = False
+        cmbStorageQty3.ItemHeight = 46
+        cmbStorageQty3.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
+        cmbStorageQty3.Location = New Point(1383, 266)
+        cmbStorageQty3.MaxDropDownItems = 4
+        cmbStorageQty3.Name = "cmbStorageQty3"
+        cmbStorageQty3.Size = New Size(269, 54)
+        cmbStorageQty3.TabIndex = 132
+        ' 
+        ' cmbStorageQty2
+        ' 
+        cmbStorageQty2.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageQty2.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbStorageQty2.FormattingEnabled = True
+        cmbStorageQty2.IntegralHeight = False
+        cmbStorageQty2.ItemHeight = 46
+        cmbStorageQty2.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
+        cmbStorageQty2.Location = New Point(1383, 194)
+        cmbStorageQty2.MaxDropDownItems = 4
+        cmbStorageQty2.Name = "cmbStorageQty2"
+        cmbStorageQty2.Size = New Size(269, 54)
+        cmbStorageQty2.TabIndex = 131
+        ' 
+        ' cmbStorageQty1
+        ' 
+        cmbStorageQty1.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageQty1.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbStorageQty1.FormattingEnabled = True
+        cmbStorageQty1.IntegralHeight = False
+        cmbStorageQty1.ItemHeight = 46
+        cmbStorageQty1.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
+        cmbStorageQty1.Location = New Point(1383, 122)
+        cmbStorageQty1.MaxDropDownItems = 4
+        cmbStorageQty1.Name = "cmbStorageQty1"
+        cmbStorageQty1.Size = New Size(269, 54)
+        cmbStorageQty1.TabIndex = 130
+        ' 
+        ' txtStorage1
+        ' 
+        txtStorage1.Font = New Font("Segoe UI", 20F)
+        txtStorage1.Location = New Point(808, 122)
+        txtStorage1.Multiline = True
+        txtStorage1.Name = "txtStorage1"
+        txtStorage1.Size = New Size(569, 63)
+        txtStorage1.TabIndex = 126
+        ' 
+        ' txtStorage4
+        ' 
+        txtStorage4.Font = New Font("Segoe UI", 20F)
+        txtStorage4.Location = New Point(808, 338)
+        txtStorage4.Multiline = True
+        txtStorage4.Name = "txtStorage4"
+        txtStorage4.Size = New Size(569, 63)
+        txtStorage4.TabIndex = 129
+        ' 
+        ' txtStorage2
+        ' 
+        txtStorage2.Font = New Font("Segoe UI", 20F)
+        txtStorage2.Location = New Point(808, 194)
+        txtStorage2.Multiline = True
+        txtStorage2.Name = "txtStorage2"
+        txtStorage2.Size = New Size(569, 63)
+        txtStorage2.TabIndex = 127
+        ' 
+        ' txtStorage3
+        ' 
+        txtStorage3.Font = New Font("Segoe UI", 20F)
+        txtStorage3.Location = New Point(808, 266)
+        txtStorage3.Multiline = True
+        txtStorage3.Name = "txtStorage3"
+        txtStorage3.Size = New Size(569, 63)
+        txtStorage3.TabIndex = 128
+        ' 
+        ' cmbRamQty4
+        ' 
+        cmbRamQty4.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamQty4.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbRamQty4.FormattingEnabled = True
+        cmbRamQty4.IntegralHeight = False
+        cmbRamQty4.ItemHeight = 46
+        cmbRamQty4.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
+        cmbRamQty4.Location = New Point(1383, 694)
+        cmbRamQty4.MaxDropDownItems = 4
+        cmbRamQty4.Name = "cmbRamQty4"
+        cmbRamQty4.Size = New Size(269, 54)
+        cmbRamQty4.TabIndex = 113
+        ' 
+        ' cmbRamQty3
+        ' 
+        cmbRamQty3.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamQty3.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbRamQty3.FormattingEnabled = True
+        cmbRamQty3.IntegralHeight = False
+        cmbRamQty3.ItemHeight = 46
+        cmbRamQty3.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
+        cmbRamQty3.Location = New Point(1383, 622)
+        cmbRamQty3.MaxDropDownItems = 4
+        cmbRamQty3.Name = "cmbRamQty3"
+        cmbRamQty3.Size = New Size(269, 54)
+        cmbRamQty3.TabIndex = 112
+        ' 
+        ' cmbRamQty2
+        ' 
+        cmbRamQty2.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamQty2.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbRamQty2.FormattingEnabled = True
+        cmbRamQty2.IntegralHeight = False
+        cmbRamQty2.ItemHeight = 46
+        cmbRamQty2.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
+        cmbRamQty2.Location = New Point(1383, 550)
+        cmbRamQty2.MaxDropDownItems = 4
+        cmbRamQty2.Name = "cmbRamQty2"
+        cmbRamQty2.Size = New Size(269, 54)
+        cmbRamQty2.TabIndex = 111
+        ' 
+        ' cmbRamQty1
+        ' 
+        cmbRamQty1.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamQty1.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbRamQty1.FormattingEnabled = True
+        cmbRamQty1.IntegralHeight = False
+        cmbRamQty1.ItemHeight = 46
+        cmbRamQty1.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
+        cmbRamQty1.Location = New Point(1383, 478)
+        cmbRamQty1.MaxDropDownItems = 4
+        cmbRamQty1.Name = "cmbRamQty1"
+        cmbRamQty1.Size = New Size(269, 54)
+        cmbRamQty1.TabIndex = 110
+        ' 
+        ' txtRAM1
+        ' 
+        txtRAM1.Font = New Font("Segoe UI", 20F)
+        txtRAM1.Location = New Point(808, 478)
+        txtRAM1.Multiline = True
+        txtRAM1.Name = "txtRAM1"
+        txtRAM1.Size = New Size(569, 63)
+        txtRAM1.TabIndex = 106
+        ' 
+        ' txtRAM4
+        ' 
+        txtRAM4.Font = New Font("Segoe UI", 20F)
+        txtRAM4.Location = New Point(808, 694)
+        txtRAM4.Multiline = True
+        txtRAM4.Name = "txtRAM4"
+        txtRAM4.Size = New Size(569, 63)
+        txtRAM4.TabIndex = 109
+        ' 
+        ' txtRAM2
+        ' 
+        txtRAM2.Font = New Font("Segoe UI", 20F)
+        txtRAM2.Location = New Point(808, 550)
+        txtRAM2.Multiline = True
+        txtRAM2.Name = "txtRAM2"
+        txtRAM2.Size = New Size(569, 63)
+        txtRAM2.TabIndex = 107
+        ' 
+        ' txtRAM3
+        ' 
+        txtRAM3.Font = New Font("Segoe UI", 20F)
+        txtRAM3.Location = New Point(808, 622)
+        txtRAM3.Multiline = True
+        txtRAM3.Name = "txtRAM3"
+        txtRAM3.Size = New Size(569, 63)
+        txtRAM3.TabIndex = 108
+        ' 
         ' Infoupdate
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
@@ -521,32 +601,35 @@ Partial Class Infoupdate
     Friend WithEvents TextBox24 As TextBox
     Friend WithEvents Button3 As Button
     Friend WithEvents groupbox1 As GroupBox
-    Friend WithEvents TextBox14 As TextBox
     Friend WithEvents txtMotherboard As TextBox
-    Friend WithEvents TextBox15 As TextBox
-    Friend WithEvents TextBox9 As TextBox
     Friend WithEvents txtCPU As TextBox
-    Friend WithEvents TextBox8 As TextBox
-    Friend WithEvents TextBox16 As TextBox
-    Friend WithEvents TextBox7 As TextBox
     Friend WithEvents txtGPU As TextBox
-    Friend WithEvents TextBox6 As TextBox
-    Friend WithEvents TextBox17 As TextBox
     Friend WithEvents txtPSU As TextBox
-    Friend WithEvents TextBox18 As TextBox
     Friend WithEvents Label9 As Label
-    Friend WithEvents TextBox19 As TextBox
     Friend WithEvents txtChassis As TextBox
-    Friend WithEvents TextBox20 As TextBox
-    Friend WithEvents TextBox21 As TextBox
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label12 As Label
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label19 As Label
     Friend WithEvents Label16 As Label
     Friend WithEvents Label14 As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents Label13 As Label
     Friend WithEvents ComboBox1 As ComboBox
+    Friend WithEvents Label1 As Label
+    Friend WithEvents Label12 As Label
+    Friend WithEvents Label3 As Label
+    Friend WithEvents Label19 As Label
+    Friend WithEvents cmbStorageQty4 As ComboBox
+    Friend WithEvents cmbStorageQty3 As ComboBox
+    Friend WithEvents cmbStorageQty2 As ComboBox
+    Friend WithEvents cmbStorageQty1 As ComboBox
+    Friend WithEvents txtStorage1 As TextBox
+    Friend WithEvents txtStorage4 As TextBox
+    Friend WithEvents txtStorage2 As TextBox
+    Friend WithEvents txtStorage3 As TextBox
+    Friend WithEvents cmbRamQty4 As ComboBox
+    Friend WithEvents cmbRamQty3 As ComboBox
+    Friend WithEvents cmbRamQty2 As ComboBox
     Friend WithEvents cmbRamQty1 As ComboBox
+    Friend WithEvents txtRAM1 As TextBox
+    Friend WithEvents txtRAM4 As TextBox
+    Friend WithEvents txtRAM2 As TextBox
+    Friend WithEvents txtRAM3 As TextBox
 End Class

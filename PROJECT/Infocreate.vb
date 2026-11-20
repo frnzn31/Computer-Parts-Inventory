@@ -4,7 +4,7 @@
         Me.Hide()
     End Sub
 
-    Private Sub btnew_Click(sender As Object, e As EventArgs) Handles btnew.Click
+    Private Sub Btnew_Click(sender As Object, e As EventArgs) Handles Btnew.Click
         View.lblMotherboard.Text = txtMotherboard.Text
         View.lblCPU.Text = txtCPU.Text
         View.lblGPU.Text = txtGPU.Text
@@ -24,4 +24,6 @@
         View.Show()
         Me.Hide()
     End Sub
+
+
 End Class
