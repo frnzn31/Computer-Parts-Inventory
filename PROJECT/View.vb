@@ -8,5 +8,8 @@
 
     End Sub
 
-
+    Private Sub btupdate_Click(sender As Object, e As EventArgs) Handles btupdate.Click
+        Infoupdate.Show()
+        Hide()
+    End Sub
 End Class
