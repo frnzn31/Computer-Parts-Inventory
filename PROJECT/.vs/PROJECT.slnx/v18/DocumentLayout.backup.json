@@ -1,33 +1,33 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\",
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\source\\repos\\project\\view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\source\\repos\\computer-parts\\project\\view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\source\\repos\\project\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\source\\repos\\computer-parts\\project\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\source\\repos\\project\\view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\source\\repos\\computer-parts\\project\\view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\source\\repos\\project\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\source\\repos\\computer-parts\\project\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\source\\repos\\project\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\source\\repos\\computer-parts\\project\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\source\\repos\\project\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\source\\repos\\computer-parts\\project\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\source\\repos\\project\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\source\\repos\\computer-parts\\project\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
@@ -44,96 +44,100 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Module1.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Module1.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Module1.vb",
               "RelativeDocumentMoniker": "Module1.vb",
-              "ToolTip": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Module1.vb",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Module1.vb",
               "RelativeToolTip": "Module1.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-18T20:49:44.657Z",
               "IsPinned": true,
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "Form1.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Form1.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Form1.vb",
               "RelativeDocumentMoniker": "Form1.vb",
-              "ToolTip": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Form1.vb",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Form1.vb",
               "RelativeToolTip": "Form1.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-18T17:43:44.366Z",
               "IsPinned": true,
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Form1.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Form1.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Form1.vb",
               "RelativeDocumentMoniker": "Form1.vb",
-              "ToolTip": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Form1.vb [Design]",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Form1.vb [Design]",
               "RelativeToolTip": "Form1.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-18T17:33:25.889Z",
               "IsPinned": true,
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Form2.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Form2.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Form2.vb",
               "RelativeDocumentMoniker": "Form2.vb",
-              "ToolTip": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Form2.vb",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Form2.vb",
               "RelativeToolTip": "Form2.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-18T21:06:44.979Z",
               "IsPinned": true,
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form2.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Form2.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Form2.vb",
               "RelativeDocumentMoniker": "Form2.vb",
-              "ToolTip": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\Form2.vb [Design]",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\Form2.vb [Design]",
               "RelativeToolTip": "Form2.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-18T17:53:47.557Z",
               "IsPinned": true,
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "View.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\View.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\View.vb",
               "RelativeDocumentMoniker": "View.vb",
-              "ToolTip": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\View.vb",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\View.vb",
               "RelativeToolTip": "View.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-20T16:35:34.773Z",
               "IsPinned": true,
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "View.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\View.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\View.vb",
               "RelativeDocumentMoniker": "View.vb",
-              "ToolTip": "C:\\Users\\Rodel\\source\\repos\\PROJECT\\View.vb [Design]",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\Computer-Parts\\PROJECT\\View.vb [Design]",
               "RelativeToolTip": "View.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-20T15:43:13.872Z",
               "IsPinned": true,
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Bookmark",
@@ -146,6 +150,10 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }
