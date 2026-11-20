@@ -65,8 +65,8 @@ Partial Class View
         Label33 = New Label()
         PictureBox1 = New PictureBox()
         PictureBox2 = New PictureBox()
-        create = New Button()
-        update = New Button()
+        btcreate = New Button()
+        btupdate = New Button()
         groupbox1.SuspendLayout()
         GroupBox2.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
@@ -602,25 +602,25 @@ Partial Class View
         PictureBox2.TabIndex = 50
         PictureBox2.TabStop = False
         ' 
-        ' create
+        ' btcreate
         ' 
-        create.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        create.Location = New Point(39, 662)
-        create.Name = "create"
-        create.Size = New Size(335, 63)
-        create.TabIndex = 51
-        create.Text = "CREATE"
-        create.UseVisualStyleBackColor = True
+        btcreate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btcreate.Location = New Point(39, 662)
+        btcreate.Name = "btcreate"
+        btcreate.Size = New Size(335, 63)
+        btcreate.TabIndex = 51
+        btcreate.Text = "CREATE"
+        btcreate.UseVisualStyleBackColor = True
         ' 
-        ' update
+        ' btupdate
         ' 
-        update.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        update.Location = New Point(39, 746)
-        update.Name = "update"
-        update.Size = New Size(335, 63)
-        update.TabIndex = 52
-        update.Text = "UPDATE"
-        update.UseVisualStyleBackColor = True
+        btupdate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btupdate.Location = New Point(39, 746)
+        btupdate.Name = "btupdate"
+        btupdate.Size = New Size(335, 63)
+        btupdate.TabIndex = 52
+        btupdate.Text = "UPDATE"
+        btupdate.UseVisualStyleBackColor = True
         ' 
         ' View
         ' 
@@ -628,8 +628,8 @@ Partial Class View
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
         ClientSize = New Size(2379, 1366)
-        Controls.Add(update)
-        Controls.Add(create)
+        Controls.Add(btupdate)
+        Controls.Add(btcreate)
         Controls.Add(PictureBox2)
         Controls.Add(PictureBox1)
         Controls.Add(GroupBox2)
@@ -690,6 +690,6 @@ Partial Class View
     Friend WithEvents Label33 As Label
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents PictureBox2 As PictureBox
-    Friend WithEvents create As Button
-    Friend WithEvents update As Button
+    Friend WithEvents btcreate As Button
+    Friend WithEvents btupdate As Button
 End Class

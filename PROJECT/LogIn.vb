@@ -34,8 +34,8 @@
 
     End Sub
 
-    Private Sub cbshowpass_CheckedChanged(sender As Object, e As EventArgs) Handles cbshowpass.CheckedChanged
-        If (cbshowpass.Checked) Then
+    Private Sub Cbshowpass_CheckedChanged(sender As Object, e As EventArgs) Handles Cbshowpass.CheckedChanged
+        If (Cbshowpass.Checked) Then
             txtpassword.PasswordChar = ""
 
         Else

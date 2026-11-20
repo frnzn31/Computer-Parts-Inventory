@@ -29,7 +29,7 @@ Partial Class LogIn
         txtpassword = New TextBox()
         Button1 = New Button()
         PictureBox2 = New PictureBox()
-        cbshowpass = New CheckBox()
+        Cbshowpass = New CheckBox()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
@@ -106,24 +106,24 @@ Partial Class LogIn
         PictureBox2.TabIndex = 6
         PictureBox2.TabStop = False
         ' 
-        ' cbshowpass
+        ' Cbshowpass
         ' 
-        cbshowpass.AutoSize = True
-        cbshowpass.ForeColor = Color.WhiteSmoke
-        cbshowpass.Location = New Point(1158, 490)
-        cbshowpass.Name = "cbshowpass"
-        cbshowpass.Size = New Size(92, 29)
-        cbshowpass.TabIndex = 7
-        cbshowpass.Text = "SHOW"
-        cbshowpass.UseVisualStyleBackColor = True
+        Cbshowpass.AutoSize = True
+        Cbshowpass.ForeColor = Color.WhiteSmoke
+        Cbshowpass.Location = New Point(1158, 490)
+        Cbshowpass.Name = "Cbshowpass"
+        Cbshowpass.Size = New Size(92, 29)
+        Cbshowpass.TabIndex = 7
+        Cbshowpass.Text = "SHOW"
+        Cbshowpass.UseVisualStyleBackColor = True
         ' 
-        ' Form1
+        ' LogIn
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
         ClientSize = New Size(1311, 819)
-        Controls.Add(cbshowpass)
+        Controls.Add(Cbshowpass)
         Controls.Add(PictureBox2)
         Controls.Add(Button1)
         Controls.Add(Label2)
@@ -132,7 +132,7 @@ Partial Class LogIn
         Controls.Add(txtusername)
         Controls.Add(PictureBox1)
         FormBorderStyle = FormBorderStyle.Fixed3D
-        Name = "Form1"
+        Name = "LogIn"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Universal University Computers Management - LOG IN"
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
@@ -148,6 +148,6 @@ Partial Class LogIn
     Friend WithEvents txtpassword As TextBox
     Friend WithEvents Button1 As Button
     Friend WithEvents PictureBox2 As PictureBox
-    Friend WithEvents cbshowpass As CheckBox
+    Friend WithEvents Cbshowpass As CheckBox
 
 End Class
