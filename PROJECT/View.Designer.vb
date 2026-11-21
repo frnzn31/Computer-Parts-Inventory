@@ -927,7 +927,7 @@ Partial Class View
         GroupBox4.Controls.Add(Label25)
         GroupBox4.Controls.Add(ComboBox1)
         GroupBox4.Controls.Add(btupdate)
-        GroupBox4.Location = New Point(292, 1128)
+        GroupBox4.Location = New Point(292, 1127)
         GroupBox4.Name = "GroupBox4"
         GroupBox4.Size = New Size(692, 113)
         GroupBox4.TabIndex = 128
@@ -939,7 +939,7 @@ Partial Class View
         AutoScaleMode = AutoScaleMode.Dpi
         AutoScroll = True
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        ClientSize = New Size(2455, 1318)
+        ClientSize = New Size(1707, 1318)
         Controls.Add(GroupBox4)
         Controls.Add(Button6)
         Controls.Add(Button5)

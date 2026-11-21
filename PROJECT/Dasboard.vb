@@ -22,5 +22,7 @@
 
     End Sub
 
+    Private Sub Dasboard_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
+    End Sub
 End Class

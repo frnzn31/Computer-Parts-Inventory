@@ -62,4 +62,8 @@
 
 
     End Sub
+
+    Private Sub View_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
+    End Sub
 End Class
