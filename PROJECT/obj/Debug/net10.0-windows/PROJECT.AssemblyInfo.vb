@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("PROJECT"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b5fe26ea5d5dff29fe3b93524c066dc84bda5ed"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a490e91d2427b8292a9f5fa257f2442d263cd97"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("PROJECT"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("PROJECT"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _

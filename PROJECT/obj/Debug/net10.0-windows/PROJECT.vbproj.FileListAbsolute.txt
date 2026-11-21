@@ -43,3 +43,4 @@ C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\obj\Debug\net10
 C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.Up2Date
 C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Infoupdate.resources
 C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Infocreate.resources
+C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Dasboard.resources
