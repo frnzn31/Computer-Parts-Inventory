@@ -23,44 +23,6 @@ Partial Class Infocreate
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Btnew = New Button()
-        groupbox1 = New GroupBox()
-        cmbRamQty4 = New ComboBox()
-        txtMotherboard = New TextBox()
-        Label9 = New Label()
-        cmbStorageQty4 = New ComboBox()
-        Label19 = New Label()
-        cmbRamQty3 = New ComboBox()
-        Label14 = New Label()
-        cmbRamQty2 = New ComboBox()
-        Label2 = New Label()
-        Label13 = New Label()
-        txtCPU = New TextBox()
-        cmbRamQty1 = New ComboBox()
-        Label16 = New Label()
-        txtRAM1 = New TextBox()
-        txtRAM4 = New TextBox()
-        cmbStorageQty3 = New ComboBox()
-        txtRAM2 = New TextBox()
-        txtGPU = New TextBox()
-        txtRAM3 = New TextBox()
-        txtPSU = New TextBox()
-        txtChassis = New TextBox()
-        Label12 = New Label()
-        Label1 = New Label()
-        txtStorage3 = New TextBox()
-        cmbStorageQty2 = New ComboBox()
-        txtStorage2 = New TextBox()
-        txtStorage1 = New TextBox()
-        txtStorage4 = New TextBox()
-        Label3 = New Label()
-        cmbStorageQty1 = New ComboBox()
-        GroupBox2 = New GroupBox()
-        txtMouse = New TextBox()
-        txtKeyboard = New TextBox()
-        txtMonitor = New TextBox()
-        Label6 = New Label()
-        Label4 = New Label()
-        Label5 = New Label()
         Button6 = New Button()
         Button5 = New Button()
         Button4 = New Button()
@@ -70,508 +32,79 @@ Partial Class Infocreate
         PictureBox1 = New PictureBox()
         Button2 = New Button()
         Label7 = New Label()
-        groupbox1.SuspendLayout()
-        GroupBox2.SuspendLayout()
+        GroupBox4 = New GroupBox()
+        txtMotherboard = New TextBox()
+        Label8 = New Label()
+        Label10 = New Label()
+        Label11 = New Label()
+        txtCPU = New TextBox()
+        txtChassis = New TextBox()
+        txtPSU = New TextBox()
+        txtGPU = New TextBox()
+        Label15 = New Label()
+        Label17 = New Label()
+        GroupBox1 = New GroupBox()
+        cmbRamQty4 = New ComboBox()
+        cmbRamQty2 = New ComboBox()
+        cmbRamQty1 = New ComboBox()
+        cmbRamQty3 = New ComboBox()
+        Label24 = New Label()
+        cmbStorageQty1 = New ComboBox()
+        txtStorage3 = New TextBox()
+        Label23 = New Label()
+        Label22 = New Label()
+        txtRAM3 = New TextBox()
+        txtRAM4 = New TextBox()
+        cmbStorageQty4 = New ComboBox()
+        txtRAM2 = New TextBox()
+        cmbStorageQty2 = New ComboBox()
+        txtStorage1 = New TextBox()
+        txtStorage2 = New TextBox()
+        txtRAM1 = New TextBox()
+        Label21 = New Label()
+        txtStorage4 = New TextBox()
+        Label20 = New Label()
+        Label2 = New Label()
+        Label18 = New Label()
+        cmbStorageQty3 = New ComboBox()
+        Label9 = New Label()
+        Label13 = New Label()
+        Label14 = New Label()
+        Label16 = New Label()
+        Label25 = New Label()
+        Label26 = New Label()
+        Label27 = New Label()
+        Label28 = New Label()
+        Label29 = New Label()
+        GroupBox3 = New GroupBox()
+        txtMouse = New TextBox()
+        Label1 = New Label()
+        txtKeyboard = New TextBox()
+        Label3 = New Label()
+        txtMonitor = New TextBox()
+        Label12 = New Label()
+        GroupBox2 = New GroupBox()
+        Label4 = New Label()
+        ComboBox1 = New ComboBox()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
+        GroupBox4.SuspendLayout()
+        GroupBox1.SuspendLayout()
+        GroupBox3.SuspendLayout()
+        GroupBox2.SuspendLayout()
         SuspendLayout()
         ' 
         ' Btnew
         ' 
+        Btnew.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
         Btnew.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Btnew.Location = New Point(1630, 784)
+        Btnew.Location = New Point(461, 30)
         Btnew.Margin = New Padding(2)
         Btnew.Name = "Btnew"
-        Btnew.Size = New Size(223, 42)
+        Btnew.Size = New Size(218, 62)
         Btnew.TabIndex = 67
         Btnew.Text = "CREATE"
-        Btnew.UseVisualStyleBackColor = True
-        ' 
-        ' groupbox1
-        ' 
-        groupbox1.Controls.Add(cmbRamQty4)
-        groupbox1.Controls.Add(txtMotherboard)
-        groupbox1.Controls.Add(Label9)
-        groupbox1.Controls.Add(cmbStorageQty4)
-        groupbox1.Controls.Add(Label19)
-        groupbox1.Controls.Add(cmbRamQty3)
-        groupbox1.Controls.Add(Label14)
-        groupbox1.Controls.Add(cmbRamQty2)
-        groupbox1.Controls.Add(Label2)
-        groupbox1.Controls.Add(Label13)
-        groupbox1.Controls.Add(txtCPU)
-        groupbox1.Controls.Add(cmbRamQty1)
-        groupbox1.Controls.Add(Label16)
-        groupbox1.Controls.Add(txtRAM1)
-        groupbox1.Controls.Add(txtRAM4)
-        groupbox1.Controls.Add(cmbStorageQty3)
-        groupbox1.Controls.Add(txtRAM2)
-        groupbox1.Controls.Add(txtGPU)
-        groupbox1.Controls.Add(txtRAM3)
-        groupbox1.Controls.Add(txtPSU)
-        groupbox1.Controls.Add(txtChassis)
-        groupbox1.Controls.Add(Label12)
-        groupbox1.Controls.Add(Label1)
-        groupbox1.Controls.Add(txtStorage3)
-        groupbox1.Controls.Add(cmbStorageQty2)
-        groupbox1.Controls.Add(txtStorage2)
-        groupbox1.Controls.Add(txtStorage1)
-        groupbox1.Controls.Add(txtStorage4)
-        groupbox1.Controls.Add(Label3)
-        groupbox1.Controls.Add(cmbStorageQty1)
-        groupbox1.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        groupbox1.ForeColor = Color.WhiteSmoke
-        groupbox1.Location = New Point(913, 164)
-        groupbox1.Margin = New Padding(2)
-        groupbox1.Name = "groupbox1"
-        groupbox1.Padding = New Padding(2)
-        groupbox1.Size = New Size(1297, 519)
-        groupbox1.TabIndex = 68
-        groupbox1.TabStop = False
-        groupbox1.Text = "SYSTEM UNIT"
-        ' 
-        ' cmbRamQty4
-        ' 
-        cmbRamQty4.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbRamQty4.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        cmbRamQty4.FormattingEnabled = True
-        cmbRamQty4.IntegralHeight = False
-        cmbRamQty4.ItemHeight = 31
-        cmbRamQty4.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
-        cmbRamQty4.Location = New Point(1095, 465)
-        cmbRamQty4.Margin = New Padding(2)
-        cmbRamQty4.MaxDropDownItems = 4
-        cmbRamQty4.Name = "cmbRamQty4"
-        cmbRamQty4.Size = New Size(181, 39)
-        cmbRamQty4.TabIndex = 113
-        ' 
-        ' txtMotherboard
-        ' 
-        txtMotherboard.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtMotherboard.Location = New Point(11, 85)
-        txtMotherboard.Margin = New Padding(2)
-        txtMotherboard.Multiline = True
-        txtMotherboard.Name = "txtMotherboard"
-        txtMotherboard.Size = New Size(607, 43)
-        txtMotherboard.TabIndex = 72
-        ' 
-        ' Label9
-        ' 
-        Label9.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label9.ForeColor = Color.WhiteSmoke
-        Label9.Location = New Point(11, 405)
-        Label9.Margin = New Padding(2, 0, 2, 0)
-        Label9.Name = "Label9"
-        Label9.Size = New Size(605, 46)
-        Label9.TabIndex = 68
-        Label9.Text = "CHASSIS"
-        Label9.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' cmbStorageQty4
-        ' 
-        cmbStorageQty4.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbStorageQty4.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        cmbStorageQty4.FormattingEnabled = True
-        cmbStorageQty4.IntegralHeight = False
-        cmbStorageQty4.ItemHeight = 31
-        cmbStorageQty4.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
-        cmbStorageQty4.Location = New Point(1095, 229)
-        cmbStorageQty4.Margin = New Padding(2)
-        cmbStorageQty4.MaxDropDownItems = 4
-        cmbStorageQty4.Name = "cmbStorageQty4"
-        cmbStorageQty4.Size = New Size(181, 39)
-        cmbStorageQty4.TabIndex = 133
-        ' 
-        ' Label19
-        ' 
-        Label19.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label19.ForeColor = Color.WhiteSmoke
-        Label19.Location = New Point(1095, 273)
-        Label19.Margin = New Padding(2, 0, 2, 0)
-        Label19.Name = "Label19"
-        Label19.Size = New Size(151, 46)
-        Label19.TabIndex = 107
-        Label19.Text = "QUANTITY"
-        Label19.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' cmbRamQty3
-        ' 
-        cmbRamQty3.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbRamQty3.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        cmbRamQty3.FormattingEnabled = True
-        cmbRamQty3.IntegralHeight = False
-        cmbRamQty3.ItemHeight = 31
-        cmbRamQty3.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
-        cmbRamQty3.Location = New Point(1095, 417)
-        cmbRamQty3.Margin = New Padding(2)
-        cmbRamQty3.MaxDropDownItems = 4
-        cmbRamQty3.Name = "cmbRamQty3"
-        cmbRamQty3.Size = New Size(181, 39)
-        cmbRamQty3.TabIndex = 112
-        ' 
-        ' Label14
-        ' 
-        Label14.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label14.ForeColor = Color.WhiteSmoke
-        Label14.Location = New Point(11, 313)
-        Label14.Margin = New Padding(2, 0, 2, 0)
-        Label14.Name = "Label14"
-        Label14.Size = New Size(605, 46)
-        Label14.TabIndex = 43
-        Label14.Text = "PSU"
-        Label14.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' cmbRamQty2
-        ' 
-        cmbRamQty2.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbRamQty2.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        cmbRamQty2.FormattingEnabled = True
-        cmbRamQty2.IntegralHeight = False
-        cmbRamQty2.ItemHeight = 31
-        cmbRamQty2.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
-        cmbRamQty2.Location = New Point(1095, 369)
-        cmbRamQty2.Margin = New Padding(2)
-        cmbRamQty2.MaxDropDownItems = 4
-        cmbRamQty2.Name = "cmbRamQty2"
-        cmbRamQty2.Size = New Size(181, 39)
-        cmbRamQty2.TabIndex = 111
-        ' 
-        ' Label2
-        ' 
-        Label2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label2.ForeColor = Color.WhiteSmoke
-        Label2.Location = New Point(11, 37)
-        Label2.Margin = New Padding(2, 0, 2, 0)
-        Label2.Name = "Label2"
-        Label2.Size = New Size(605, 46)
-        Label2.TabIndex = 39
-        Label2.Text = "MOTHER BOARD"
-        Label2.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' Label13
-        ' 
-        Label13.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label13.ForeColor = Color.WhiteSmoke
-        Label13.Location = New Point(11, 129)
-        Label13.Margin = New Padding(2, 0, 2, 0)
-        Label13.Name = "Label13"
-        Label13.Size = New Size(605, 46)
-        Label13.TabIndex = 42
-        Label13.Text = "CPU"
-        Label13.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' txtCPU
-        ' 
-        txtCPU.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtCPU.Location = New Point(11, 177)
-        txtCPU.Margin = New Padding(2)
-        txtCPU.Multiline = True
-        txtCPU.Name = "txtCPU"
-        txtCPU.Size = New Size(607, 43)
-        txtCPU.TabIndex = 71
-        ' 
-        ' cmbRamQty1
-        ' 
-        cmbRamQty1.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbRamQty1.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        cmbRamQty1.FormattingEnabled = True
-        cmbRamQty1.IntegralHeight = False
-        cmbRamQty1.ItemHeight = 31
-        cmbRamQty1.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
-        cmbRamQty1.Location = New Point(1095, 321)
-        cmbRamQty1.Margin = New Padding(2)
-        cmbRamQty1.MaxDropDownItems = 4
-        cmbRamQty1.Name = "cmbRamQty1"
-        cmbRamQty1.Size = New Size(181, 39)
-        cmbRamQty1.TabIndex = 110
-        ' 
-        ' Label16
-        ' 
-        Label16.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label16.ForeColor = Color.WhiteSmoke
-        Label16.Location = New Point(11, 221)
-        Label16.Margin = New Padding(2, 0, 2, 0)
-        Label16.Name = "Label16"
-        Label16.Size = New Size(605, 46)
-        Label16.TabIndex = 45
-        Label16.Text = "GPU"
-        Label16.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' txtRAM1
-        ' 
-        txtRAM1.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtRAM1.Location = New Point(633, 321)
-        txtRAM1.Margin = New Padding(2)
-        txtRAM1.Multiline = True
-        txtRAM1.Name = "txtRAM1"
-        txtRAM1.Size = New Size(459, 43)
-        txtRAM1.TabIndex = 106
-        ' 
-        ' txtRAM4
-        ' 
-        txtRAM4.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtRAM4.Location = New Point(633, 465)
-        txtRAM4.Margin = New Padding(2)
-        txtRAM4.Multiline = True
-        txtRAM4.Name = "txtRAM4"
-        txtRAM4.Size = New Size(459, 43)
-        txtRAM4.TabIndex = 109
-        ' 
-        ' cmbStorageQty3
-        ' 
-        cmbStorageQty3.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbStorageQty3.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        cmbStorageQty3.FormattingEnabled = True
-        cmbStorageQty3.IntegralHeight = False
-        cmbStorageQty3.ItemHeight = 31
-        cmbStorageQty3.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
-        cmbStorageQty3.Location = New Point(1095, 181)
-        cmbStorageQty3.Margin = New Padding(2)
-        cmbStorageQty3.MaxDropDownItems = 4
-        cmbStorageQty3.Name = "cmbStorageQty3"
-        cmbStorageQty3.Size = New Size(181, 39)
-        cmbStorageQty3.TabIndex = 132
-        ' 
-        ' txtRAM2
-        ' 
-        txtRAM2.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtRAM2.Location = New Point(633, 369)
-        txtRAM2.Margin = New Padding(2)
-        txtRAM2.Multiline = True
-        txtRAM2.Name = "txtRAM2"
-        txtRAM2.Size = New Size(459, 43)
-        txtRAM2.TabIndex = 107
-        ' 
-        ' txtGPU
-        ' 
-        txtGPU.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtGPU.Location = New Point(11, 269)
-        txtGPU.Margin = New Padding(2)
-        txtGPU.Multiline = True
-        txtGPU.Name = "txtGPU"
-        txtGPU.Size = New Size(607, 43)
-        txtGPU.TabIndex = 70
-        ' 
-        ' txtRAM3
-        ' 
-        txtRAM3.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtRAM3.Location = New Point(633, 417)
-        txtRAM3.Margin = New Padding(2)
-        txtRAM3.Multiline = True
-        txtRAM3.Name = "txtRAM3"
-        txtRAM3.Size = New Size(459, 43)
-        txtRAM3.TabIndex = 108
-        ' 
-        ' txtPSU
-        ' 
-        txtPSU.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtPSU.Location = New Point(11, 361)
-        txtPSU.Margin = New Padding(2)
-        txtPSU.Multiline = True
-        txtPSU.Name = "txtPSU"
-        txtPSU.Size = New Size(607, 43)
-        txtPSU.TabIndex = 69
-        ' 
-        ' txtChassis
-        ' 
-        txtChassis.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtChassis.Location = New Point(11, 453)
-        txtChassis.Margin = New Padding(2)
-        txtChassis.Multiline = True
-        txtChassis.Name = "txtChassis"
-        txtChassis.Size = New Size(607, 43)
-        txtChassis.TabIndex = 53
-        ' 
-        ' Label12
-        ' 
-        Label12.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label12.ForeColor = Color.WhiteSmoke
-        Label12.Location = New Point(633, 273)
-        Label12.Margin = New Padding(2, 0, 2, 0)
-        Label12.Name = "Label12"
-        Label12.Size = New Size(458, 46)
-        Label12.TabIndex = 106
-        Label12.Text = "RAM"
-        Label12.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' Label1
-        ' 
-        Label1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label1.ForeColor = Color.WhiteSmoke
-        Label1.Location = New Point(633, 37)
-        Label1.Margin = New Padding(2, 0, 2, 0)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(458, 46)
-        Label1.TabIndex = 108
-        Label1.Text = "STORAGE"
-        Label1.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' txtStorage3
-        ' 
-        txtStorage3.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtStorage3.Location = New Point(633, 181)
-        txtStorage3.Margin = New Padding(2)
-        txtStorage3.Multiline = True
-        txtStorage3.Name = "txtStorage3"
-        txtStorage3.Size = New Size(459, 43)
-        txtStorage3.TabIndex = 128
-        ' 
-        ' cmbStorageQty2
-        ' 
-        cmbStorageQty2.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbStorageQty2.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        cmbStorageQty2.FormattingEnabled = True
-        cmbStorageQty2.IntegralHeight = False
-        cmbStorageQty2.ItemHeight = 31
-        cmbStorageQty2.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
-        cmbStorageQty2.Location = New Point(1095, 133)
-        cmbStorageQty2.Margin = New Padding(2)
-        cmbStorageQty2.MaxDropDownItems = 4
-        cmbStorageQty2.Name = "cmbStorageQty2"
-        cmbStorageQty2.Size = New Size(181, 39)
-        cmbStorageQty2.TabIndex = 131
-        ' 
-        ' txtStorage2
-        ' 
-        txtStorage2.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtStorage2.Location = New Point(633, 133)
-        txtStorage2.Margin = New Padding(2)
-        txtStorage2.Multiline = True
-        txtStorage2.Name = "txtStorage2"
-        txtStorage2.Size = New Size(459, 43)
-        txtStorage2.TabIndex = 127
-        ' 
-        ' txtStorage1
-        ' 
-        txtStorage1.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtStorage1.Location = New Point(633, 85)
-        txtStorage1.Margin = New Padding(2)
-        txtStorage1.Multiline = True
-        txtStorage1.Name = "txtStorage1"
-        txtStorage1.Size = New Size(459, 43)
-        txtStorage1.TabIndex = 126
-        ' 
-        ' txtStorage4
-        ' 
-        txtStorage4.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtStorage4.Location = New Point(633, 229)
-        txtStorage4.Margin = New Padding(2)
-        txtStorage4.Multiline = True
-        txtStorage4.Name = "txtStorage4"
-        txtStorage4.Size = New Size(459, 43)
-        txtStorage4.TabIndex = 129
-        ' 
-        ' Label3
-        ' 
-        Label3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label3.ForeColor = Color.WhiteSmoke
-        Label3.Location = New Point(1095, 37)
-        Label3.Margin = New Padding(2, 0, 2, 0)
-        Label3.Name = "Label3"
-        Label3.Size = New Size(179, 46)
-        Label3.TabIndex = 109
-        Label3.Text = "QUANTITY"
-        Label3.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' cmbStorageQty1
-        ' 
-        cmbStorageQty1.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbStorageQty1.Font = New Font("Segoe UI", 17F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        cmbStorageQty1.FormattingEnabled = True
-        cmbStorageQty1.IntegralHeight = False
-        cmbStorageQty1.ItemHeight = 31
-        cmbStorageQty1.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
-        cmbStorageQty1.Location = New Point(1095, 85)
-        cmbStorageQty1.Margin = New Padding(2)
-        cmbStorageQty1.MaxDropDownItems = 4
-        cmbStorageQty1.Name = "cmbStorageQty1"
-        cmbStorageQty1.Size = New Size(181, 39)
-        cmbStorageQty1.TabIndex = 130
-        ' 
-        ' GroupBox2
-        ' 
-        GroupBox2.Controls.Add(txtMouse)
-        GroupBox2.Controls.Add(txtKeyboard)
-        GroupBox2.Controls.Add(txtMonitor)
-        GroupBox2.Controls.Add(Label6)
-        GroupBox2.Controls.Add(Label4)
-        GroupBox2.Controls.Add(Label5)
-        GroupBox2.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        GroupBox2.ForeColor = Color.WhiteSmoke
-        GroupBox2.Location = New Point(913, 694)
-        GroupBox2.Margin = New Padding(2)
-        GroupBox2.Name = "GroupBox2"
-        GroupBox2.Padding = New Padding(2)
-        GroupBox2.Size = New Size(653, 339)
-        GroupBox2.TabIndex = 69
-        GroupBox2.TabStop = False
-        GroupBox2.Text = "PHERIPHERIALS"
-        ' 
-        ' txtMouse
-        ' 
-        txtMouse.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtMouse.Location = New Point(11, 272)
-        txtMouse.Margin = New Padding(2)
-        txtMouse.Multiline = True
-        txtMouse.Name = "txtMouse"
-        txtMouse.Size = New Size(607, 43)
-        txtMouse.TabIndex = 136
-        ' 
-        ' txtKeyboard
-        ' 
-        txtKeyboard.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtKeyboard.Location = New Point(11, 180)
-        txtKeyboard.Margin = New Padding(2)
-        txtKeyboard.Multiline = True
-        txtKeyboard.Name = "txtKeyboard"
-        txtKeyboard.Size = New Size(607, 43)
-        txtKeyboard.TabIndex = 135
-        ' 
-        ' txtMonitor
-        ' 
-        txtMonitor.Font = New Font("Segoe UI", 18F, FontStyle.Italic)
-        txtMonitor.Location = New Point(11, 88)
-        txtMonitor.Margin = New Padding(2)
-        txtMonitor.Multiline = True
-        txtMonitor.Name = "txtMonitor"
-        txtMonitor.Size = New Size(607, 43)
-        txtMonitor.TabIndex = 134
-        ' 
-        ' Label6
-        ' 
-        Label6.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label6.ForeColor = Color.WhiteSmoke
-        Label6.Location = New Point(11, 132)
-        Label6.Margin = New Padding(2, 0, 2, 0)
-        Label6.Name = "Label6"
-        Label6.Size = New Size(605, 46)
-        Label6.TabIndex = 91
-        Label6.Text = "KEYBOARD"
-        Label6.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' Label4
-        ' 
-        Label4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label4.ForeColor = Color.WhiteSmoke
-        Label4.Location = New Point(11, 224)
-        Label4.Margin = New Padding(2, 0, 2, 0)
-        Label4.Name = "Label4"
-        Label4.Size = New Size(605, 46)
-        Label4.TabIndex = 94
-        Label4.Text = "MOUSE"
-        Label4.TextAlign = ContentAlignment.BottomLeft
-        ' 
-        ' Label5
-        ' 
-        Label5.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label5.ForeColor = Color.WhiteSmoke
-        Label5.Location = New Point(11, 40)
-        Label5.Margin = New Padding(2, 0, 2, 0)
-        Label5.Name = "Label5"
-        Label5.Size = New Size(605, 46)
-        Label5.TabIndex = 92
-        Label5.Text = "MONITOR"
-        Label5.TextAlign = ContentAlignment.BottomLeft
+        Btnew.UseVisualStyleBackColor = False
         ' 
         ' Button6
         ' 
@@ -675,12 +208,732 @@ Partial Class Infocreate
         Label7.TabIndex = 121
         Label7.TextAlign = ContentAlignment.MiddleCenter
         ' 
+        ' GroupBox4
+        ' 
+        GroupBox4.Controls.Add(txtMotherboard)
+        GroupBox4.Controls.Add(Label8)
+        GroupBox4.Controls.Add(Label10)
+        GroupBox4.Controls.Add(Label11)
+        GroupBox4.Controls.Add(txtCPU)
+        GroupBox4.Controls.Add(txtChassis)
+        GroupBox4.Controls.Add(txtPSU)
+        GroupBox4.Controls.Add(txtGPU)
+        GroupBox4.Controls.Add(Label15)
+        GroupBox4.Controls.Add(Label17)
+        GroupBox4.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        GroupBox4.ForeColor = Color.WhiteSmoke
+        GroupBox4.Location = New Point(292, 11)
+        GroupBox4.Margin = New Padding(2)
+        GroupBox4.Name = "GroupBox4"
+        GroupBox4.Padding = New Padding(2)
+        GroupBox4.Size = New Size(1368, 350)
+        GroupBox4.TabIndex = 139
+        GroupBox4.TabStop = False
+        GroupBox4.Text = "SYSTEM UNIT"
+        ' 
+        ' txtMotherboard
+        ' 
+        txtMotherboard.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtMotherboard.Location = New Point(294, 48)
+        txtMotherboard.Margin = New Padding(2)
+        txtMotherboard.Multiline = True
+        txtMotherboard.Name = "txtMotherboard"
+        txtMotherboard.Size = New Size(1054, 46)
+        txtMotherboard.TabIndex = 72
+        ' 
+        ' Label8
+        ' 
+        Label8.BackColor = SystemColors.GrayText
+        Label8.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        Label8.ForeColor = Color.WhiteSmoke
+        Label8.Location = New Point(34, 48)
+        Label8.Margin = New Padding(2, 0, 2, 0)
+        Label8.Name = "Label8"
+        Label8.Size = New Size(256, 46)
+        Label8.TabIndex = 39
+        Label8.Text = "MOTHER BOARD"
+        Label8.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label10
+        ' 
+        Label10.BackColor = SystemColors.GrayText
+        Label10.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label10.ForeColor = Color.WhiteSmoke
+        Label10.Location = New Point(34, 104)
+        Label10.Margin = New Padding(2, 0, 2, 0)
+        Label10.Name = "Label10"
+        Label10.Size = New Size(256, 46)
+        Label10.TabIndex = 42
+        Label10.Text = "CPU"
+        Label10.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label11
+        ' 
+        Label11.BackColor = SystemColors.GrayText
+        Label11.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label11.ForeColor = Color.WhiteSmoke
+        Label11.Location = New Point(34, 160)
+        Label11.Margin = New Padding(2, 0, 2, 0)
+        Label11.Name = "Label11"
+        Label11.Size = New Size(256, 46)
+        Label11.TabIndex = 45
+        Label11.Text = "GPU"
+        Label11.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' txtCPU
+        ' 
+        txtCPU.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtCPU.Location = New Point(294, 104)
+        txtCPU.Margin = New Padding(2)
+        txtCPU.Multiline = True
+        txtCPU.Name = "txtCPU"
+        txtCPU.Size = New Size(1054, 46)
+        txtCPU.TabIndex = 71
+        ' 
+        ' txtChassis
+        ' 
+        txtChassis.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtChassis.Location = New Point(294, 273)
+        txtChassis.Margin = New Padding(2)
+        txtChassis.Multiline = True
+        txtChassis.Name = "txtChassis"
+        txtChassis.Size = New Size(1054, 45)
+        txtChassis.TabIndex = 53
+        ' 
+        ' txtPSU
+        ' 
+        txtPSU.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtPSU.Location = New Point(294, 216)
+        txtPSU.Margin = New Padding(2)
+        txtPSU.Multiline = True
+        txtPSU.Name = "txtPSU"
+        txtPSU.Size = New Size(1054, 46)
+        txtPSU.TabIndex = 69
+        ' 
+        ' txtGPU
+        ' 
+        txtGPU.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtGPU.Location = New Point(294, 160)
+        txtGPU.Margin = New Padding(2)
+        txtGPU.Multiline = True
+        txtGPU.Name = "txtGPU"
+        txtGPU.Size = New Size(1054, 46)
+        txtGPU.TabIndex = 70
+        ' 
+        ' Label15
+        ' 
+        Label15.BackColor = SystemColors.GrayText
+        Label15.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label15.ForeColor = Color.WhiteSmoke
+        Label15.Location = New Point(34, 216)
+        Label15.Margin = New Padding(2, 0, 2, 0)
+        Label15.Name = "Label15"
+        Label15.Size = New Size(256, 46)
+        Label15.TabIndex = 43
+        Label15.Text = "PSU"
+        Label15.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label17
+        ' 
+        Label17.BackColor = SystemColors.GrayText
+        Label17.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label17.ForeColor = Color.WhiteSmoke
+        Label17.Location = New Point(34, 272)
+        Label17.Margin = New Padding(2, 0, 2, 0)
+        Label17.Name = "Label17"
+        Label17.Size = New Size(256, 46)
+        Label17.TabIndex = 68
+        Label17.Text = "CHASSIS"
+        Label17.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' GroupBox1
+        ' 
+        GroupBox1.Controls.Add(cmbRamQty4)
+        GroupBox1.Controls.Add(cmbRamQty2)
+        GroupBox1.Controls.Add(cmbRamQty1)
+        GroupBox1.Controls.Add(cmbRamQty3)
+        GroupBox1.Controls.Add(Label24)
+        GroupBox1.Controls.Add(cmbStorageQty1)
+        GroupBox1.Controls.Add(txtStorage3)
+        GroupBox1.Controls.Add(Label23)
+        GroupBox1.Controls.Add(Label22)
+        GroupBox1.Controls.Add(txtRAM3)
+        GroupBox1.Controls.Add(txtRAM4)
+        GroupBox1.Controls.Add(cmbStorageQty4)
+        GroupBox1.Controls.Add(txtRAM2)
+        GroupBox1.Controls.Add(cmbStorageQty2)
+        GroupBox1.Controls.Add(txtStorage1)
+        GroupBox1.Controls.Add(txtStorage2)
+        GroupBox1.Controls.Add(txtRAM1)
+        GroupBox1.Controls.Add(Label21)
+        GroupBox1.Controls.Add(txtStorage4)
+        GroupBox1.Controls.Add(Label20)
+        GroupBox1.Controls.Add(Label2)
+        GroupBox1.Controls.Add(Label18)
+        GroupBox1.Controls.Add(cmbStorageQty3)
+        GroupBox1.Controls.Add(Label9)
+        GroupBox1.Controls.Add(Label13)
+        GroupBox1.Controls.Add(Label14)
+        GroupBox1.Controls.Add(Label16)
+        GroupBox1.Controls.Add(Label25)
+        GroupBox1.Controls.Add(Label26)
+        GroupBox1.Controls.Add(Label27)
+        GroupBox1.Controls.Add(Label28)
+        GroupBox1.Controls.Add(Label29)
+        GroupBox1.Font = New Font("Segoe UI", 20.25F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        GroupBox1.ForeColor = Color.White
+        GroupBox1.Location = New Point(292, 366)
+        GroupBox1.Name = "GroupBox1"
+        GroupBox1.Size = New Size(1368, 524)
+        GroupBox1.TabIndex = 140
+        GroupBox1.TabStop = False
+        GroupBox1.Text = "RAM AND STORAGE"
+        ' 
+        ' cmbRamQty4
+        ' 
+        cmbRamQty4.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamQty4.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
+        cmbRamQty4.FormattingEnabled = True
+        cmbRamQty4.IntegralHeight = False
+        cmbRamQty4.ItemHeight = 38
+        cmbRamQty4.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
+        cmbRamQty4.Location = New Point(1141, 453)
+        cmbRamQty4.Margin = New Padding(2)
+        cmbRamQty4.MaxDropDownItems = 5
+        cmbRamQty4.Name = "cmbRamQty4"
+        cmbRamQty4.Size = New Size(207, 46)
+        cmbRamQty4.TabIndex = 113
+        ' 
+        ' cmbRamQty2
+        ' 
+        cmbRamQty2.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamQty2.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
+        cmbRamQty2.FormattingEnabled = True
+        cmbRamQty2.IntegralHeight = False
+        cmbRamQty2.ItemHeight = 38
+        cmbRamQty2.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
+        cmbRamQty2.Location = New Point(1141, 341)
+        cmbRamQty2.Margin = New Padding(2)
+        cmbRamQty2.MaxDropDownItems = 5
+        cmbRamQty2.Name = "cmbRamQty2"
+        cmbRamQty2.Size = New Size(207, 46)
+        cmbRamQty2.TabIndex = 111
+        ' 
+        ' cmbRamQty1
+        ' 
+        cmbRamQty1.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamQty1.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
+        cmbRamQty1.FormattingEnabled = True
+        cmbRamQty1.IntegralHeight = False
+        cmbRamQty1.ItemHeight = 38
+        cmbRamQty1.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
+        cmbRamQty1.Location = New Point(1141, 285)
+        cmbRamQty1.Margin = New Padding(2)
+        cmbRamQty1.MaxDropDownItems = 5
+        cmbRamQty1.Name = "cmbRamQty1"
+        cmbRamQty1.Size = New Size(207, 46)
+        cmbRamQty1.TabIndex = 110
+        ' 
+        ' cmbRamQty3
+        ' 
+        cmbRamQty3.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamQty3.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
+        cmbRamQty3.FormattingEnabled = True
+        cmbRamQty3.IntegralHeight = False
+        cmbRamQty3.ItemHeight = 38
+        cmbRamQty3.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
+        cmbRamQty3.Location = New Point(1141, 397)
+        cmbRamQty3.Margin = New Padding(2)
+        cmbRamQty3.MaxDropDownItems = 5
+        cmbRamQty3.Name = "cmbRamQty3"
+        cmbRamQty3.Size = New Size(207, 46)
+        cmbRamQty3.TabIndex = 112
+        ' 
+        ' Label24
+        ' 
+        Label24.BackColor = SystemColors.GrayText
+        Label24.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label24.ForeColor = Color.WhiteSmoke
+        Label24.Location = New Point(1059, 453)
+        Label24.Margin = New Padding(2, 0, 2, 0)
+        Label24.Name = "Label24"
+        Label24.Size = New Size(78, 46)
+        Label24.TabIndex = 126
+        Label24.Text = "QTY"
+        Label24.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageQty1
+        ' 
+        cmbStorageQty1.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageQty1.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
+        cmbStorageQty1.FormattingEnabled = True
+        cmbStorageQty1.IntegralHeight = False
+        cmbStorageQty1.ItemHeight = 38
+        cmbStorageQty1.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
+        cmbStorageQty1.Location = New Point(1141, 56)
+        cmbStorageQty1.Margin = New Padding(2)
+        cmbStorageQty1.MaxDropDownItems = 5
+        cmbStorageQty1.Name = "cmbStorageQty1"
+        cmbStorageQty1.Size = New Size(207, 46)
+        cmbStorageQty1.TabIndex = 130
+        ' 
+        ' txtStorage3
+        ' 
+        txtStorage3.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtStorage3.Location = New Point(209, 168)
+        txtStorage3.Margin = New Padding(2)
+        txtStorage3.Multiline = True
+        txtStorage3.Name = "txtStorage3"
+        txtStorage3.Size = New Size(846, 46)
+        txtStorage3.TabIndex = 128
+        ' 
+        ' Label23
+        ' 
+        Label23.BackColor = SystemColors.GrayText
+        Label23.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label23.ForeColor = Color.WhiteSmoke
+        Label23.Location = New Point(1059, 397)
+        Label23.Margin = New Padding(2, 0, 2, 0)
+        Label23.Name = "Label23"
+        Label23.Size = New Size(78, 46)
+        Label23.TabIndex = 125
+        Label23.Text = "QTY"
+        Label23.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label22
+        ' 
+        Label22.BackColor = SystemColors.GrayText
+        Label22.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label22.ForeColor = Color.WhiteSmoke
+        Label22.Location = New Point(1059, 341)
+        Label22.Margin = New Padding(2, 0, 2, 0)
+        Label22.Name = "Label22"
+        Label22.Size = New Size(78, 46)
+        Label22.TabIndex = 124
+        Label22.Text = "QTY"
+        Label22.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' txtRAM3
+        ' 
+        txtRAM3.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtRAM3.Location = New Point(209, 397)
+        txtRAM3.Margin = New Padding(2)
+        txtRAM3.Multiline = True
+        txtRAM3.Name = "txtRAM3"
+        txtRAM3.Size = New Size(846, 46)
+        txtRAM3.TabIndex = 108
+        ' 
+        ' txtRAM4
+        ' 
+        txtRAM4.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtRAM4.Location = New Point(209, 453)
+        txtRAM4.Margin = New Padding(2)
+        txtRAM4.Multiline = True
+        txtRAM4.Name = "txtRAM4"
+        txtRAM4.Size = New Size(846, 46)
+        txtRAM4.TabIndex = 109
+        ' 
+        ' cmbStorageQty4
+        ' 
+        cmbStorageQty4.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageQty4.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        cmbStorageQty4.FormattingEnabled = True
+        cmbStorageQty4.IntegralHeight = False
+        cmbStorageQty4.ItemHeight = 38
+        cmbStorageQty4.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
+        cmbStorageQty4.Location = New Point(1141, 224)
+        cmbStorageQty4.Margin = New Padding(2)
+        cmbStorageQty4.MaxDropDownItems = 5
+        cmbStorageQty4.Name = "cmbStorageQty4"
+        cmbStorageQty4.Size = New Size(207, 46)
+        cmbStorageQty4.TabIndex = 133
+        ' 
+        ' txtRAM2
+        ' 
+        txtRAM2.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtRAM2.Location = New Point(209, 341)
+        txtRAM2.Margin = New Padding(2)
+        txtRAM2.Multiline = True
+        txtRAM2.Name = "txtRAM2"
+        txtRAM2.Size = New Size(846, 46)
+        txtRAM2.TabIndex = 107
+        ' 
+        ' cmbStorageQty2
+        ' 
+        cmbStorageQty2.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageQty2.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
+        cmbStorageQty2.FormattingEnabled = True
+        cmbStorageQty2.IntegralHeight = False
+        cmbStorageQty2.ItemHeight = 38
+        cmbStorageQty2.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
+        cmbStorageQty2.Location = New Point(1141, 112)
+        cmbStorageQty2.Margin = New Padding(2)
+        cmbStorageQty2.MaxDropDownItems = 5
+        cmbStorageQty2.Name = "cmbStorageQty2"
+        cmbStorageQty2.Size = New Size(207, 46)
+        cmbStorageQty2.TabIndex = 131
+        ' 
+        ' txtStorage1
+        ' 
+        txtStorage1.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtStorage1.Location = New Point(209, 56)
+        txtStorage1.Margin = New Padding(2)
+        txtStorage1.Multiline = True
+        txtStorage1.Name = "txtStorage1"
+        txtStorage1.Size = New Size(846, 46)
+        txtStorage1.TabIndex = 126
+        ' 
+        ' txtStorage2
+        ' 
+        txtStorage2.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtStorage2.Location = New Point(209, 112)
+        txtStorage2.Margin = New Padding(2)
+        txtStorage2.Multiline = True
+        txtStorage2.Name = "txtStorage2"
+        txtStorage2.Size = New Size(846, 46)
+        txtStorage2.TabIndex = 127
+        ' 
+        ' txtRAM1
+        ' 
+        txtRAM1.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtRAM1.Location = New Point(209, 285)
+        txtRAM1.Margin = New Padding(2)
+        txtRAM1.Multiline = True
+        txtRAM1.Name = "txtRAM1"
+        txtRAM1.Size = New Size(846, 46)
+        txtRAM1.TabIndex = 106
+        ' 
+        ' Label21
+        ' 
+        Label21.BackColor = SystemColors.GrayText
+        Label21.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label21.ForeColor = Color.WhiteSmoke
+        Label21.Location = New Point(1059, 285)
+        Label21.Margin = New Padding(2, 0, 2, 0)
+        Label21.Name = "Label21"
+        Label21.Size = New Size(78, 46)
+        Label21.TabIndex = 123
+        Label21.Text = "QTY"
+        Label21.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' txtStorage4
+        ' 
+        txtStorage4.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtStorage4.Location = New Point(209, 224)
+        txtStorage4.Margin = New Padding(2)
+        txtStorage4.Multiline = True
+        txtStorage4.Name = "txtStorage4"
+        txtStorage4.Size = New Size(846, 46)
+        txtStorage4.TabIndex = 129
+        ' 
+        ' Label20
+        ' 
+        Label20.BackColor = SystemColors.GrayText
+        Label20.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label20.ForeColor = Color.WhiteSmoke
+        Label20.Location = New Point(1059, 224)
+        Label20.Margin = New Padding(2, 0, 2, 0)
+        Label20.Name = "Label20"
+        Label20.Size = New Size(78, 46)
+        Label20.TabIndex = 122
+        Label20.Text = "QTY"
+        Label20.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label2
+        ' 
+        Label2.BackColor = SystemColors.GrayText
+        Label2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label2.ForeColor = Color.WhiteSmoke
+        Label2.Location = New Point(1059, 168)
+        Label2.Margin = New Padding(2, 0, 2, 0)
+        Label2.Name = "Label2"
+        Label2.Size = New Size(78, 46)
+        Label2.TabIndex = 121
+        Label2.Text = "QTY"
+        Label2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label18
+        ' 
+        Label18.BackColor = SystemColors.GrayText
+        Label18.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label18.ForeColor = Color.WhiteSmoke
+        Label18.Location = New Point(1059, 112)
+        Label18.Margin = New Padding(2, 0, 2, 0)
+        Label18.Name = "Label18"
+        Label18.Size = New Size(78, 46)
+        Label18.TabIndex = 120
+        Label18.Text = "QTY"
+        Label18.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageQty3
+        ' 
+        cmbStorageQty3.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageQty3.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
+        cmbStorageQty3.FormattingEnabled = True
+        cmbStorageQty3.IntegralHeight = False
+        cmbStorageQty3.ItemHeight = 38
+        cmbStorageQty3.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
+        cmbStorageQty3.Location = New Point(1141, 168)
+        cmbStorageQty3.Margin = New Padding(2)
+        cmbStorageQty3.MaxDropDownItems = 5
+        cmbStorageQty3.Name = "cmbStorageQty3"
+        cmbStorageQty3.Size = New Size(207, 46)
+        cmbStorageQty3.TabIndex = 132
+        ' 
+        ' Label9
+        ' 
+        Label9.BackColor = SystemColors.GrayText
+        Label9.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label9.ForeColor = Color.WhiteSmoke
+        Label9.Location = New Point(1059, 56)
+        Label9.Margin = New Padding(2, 0, 2, 0)
+        Label9.Name = "Label9"
+        Label9.Size = New Size(78, 46)
+        Label9.TabIndex = 82
+        Label9.Text = "QTY"
+        Label9.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label13
+        ' 
+        Label13.BackColor = SystemColors.GrayText
+        Label13.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label13.ForeColor = Color.WhiteSmoke
+        Label13.Location = New Point(34, 453)
+        Label13.Margin = New Padding(2, 0, 2, 0)
+        Label13.Name = "Label13"
+        Label13.Size = New Size(171, 46)
+        Label13.TabIndex = 113
+        Label13.Text = "RAM"
+        Label13.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label14
+        ' 
+        Label14.BackColor = SystemColors.GrayText
+        Label14.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label14.ForeColor = Color.WhiteSmoke
+        Label14.Location = New Point(34, 397)
+        Label14.Margin = New Padding(2, 0, 2, 0)
+        Label14.Name = "Label14"
+        Label14.Size = New Size(171, 46)
+        Label14.TabIndex = 112
+        Label14.Text = "RAM"
+        Label14.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label16
+        ' 
+        Label16.BackColor = SystemColors.GrayText
+        Label16.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label16.ForeColor = Color.WhiteSmoke
+        Label16.Location = New Point(34, 341)
+        Label16.Margin = New Padding(2, 0, 2, 0)
+        Label16.Name = "Label16"
+        Label16.Size = New Size(171, 46)
+        Label16.TabIndex = 111
+        Label16.Text = "RAM"
+        Label16.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label25
+        ' 
+        Label25.BackColor = SystemColors.GrayText
+        Label25.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label25.ForeColor = Color.WhiteSmoke
+        Label25.Location = New Point(34, 224)
+        Label25.Margin = New Padding(2, 0, 2, 0)
+        Label25.Name = "Label25"
+        Label25.Size = New Size(171, 46)
+        Label25.TabIndex = 105
+        Label25.Text = "STORAGE"
+        Label25.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label26
+        ' 
+        Label26.BackColor = SystemColors.GrayText
+        Label26.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label26.ForeColor = Color.WhiteSmoke
+        Label26.Location = New Point(34, 168)
+        Label26.Margin = New Padding(2, 0, 2, 0)
+        Label26.Name = "Label26"
+        Label26.Size = New Size(171, 46)
+        Label26.TabIndex = 104
+        Label26.Text = "STORAGE"
+        Label26.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label27
+        ' 
+        Label27.BackColor = SystemColors.GrayText
+        Label27.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label27.ForeColor = Color.WhiteSmoke
+        Label27.Location = New Point(34, 112)
+        Label27.Margin = New Padding(2, 0, 2, 0)
+        Label27.Name = "Label27"
+        Label27.Size = New Size(171, 46)
+        Label27.TabIndex = 103
+        Label27.Text = "STORAGE"
+        Label27.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label28
+        ' 
+        Label28.BackColor = SystemColors.GrayText
+        Label28.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label28.ForeColor = Color.WhiteSmoke
+        Label28.Location = New Point(34, 56)
+        Label28.Margin = New Padding(2, 0, 2, 0)
+        Label28.Name = "Label28"
+        Label28.Size = New Size(171, 46)
+        Label28.TabIndex = 81
+        Label28.Text = "STORAGE"
+        Label28.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' Label29
+        ' 
+        Label29.BackColor = SystemColors.GrayText
+        Label29.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label29.ForeColor = Color.WhiteSmoke
+        Label29.Location = New Point(34, 285)
+        Label29.Margin = New Padding(2, 0, 2, 0)
+        Label29.Name = "Label29"
+        Label29.Size = New Size(171, 46)
+        Label29.TabIndex = 110
+        Label29.Text = "RAM"
+        Label29.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' GroupBox3
+        ' 
+        GroupBox3.Controls.Add(txtMouse)
+        GroupBox3.Controls.Add(Label1)
+        GroupBox3.Controls.Add(txtKeyboard)
+        GroupBox3.Controls.Add(Label3)
+        GroupBox3.Controls.Add(txtMonitor)
+        GroupBox3.Controls.Add(Label12)
+        GroupBox3.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        GroupBox3.ForeColor = Color.WhiteSmoke
+        GroupBox3.Location = New Point(292, 895)
+        GroupBox3.Margin = New Padding(2)
+        GroupBox3.Name = "GroupBox3"
+        GroupBox3.Padding = New Padding(2)
+        GroupBox3.Size = New Size(1368, 227)
+        GroupBox3.TabIndex = 141
+        GroupBox3.TabStop = False
+        GroupBox3.Text = "PHERIPHERIALS"
+        ' 
+        ' txtMouse
+        ' 
+        txtMouse.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtMouse.Location = New Point(209, 155)
+        txtMouse.Margin = New Padding(2)
+        txtMouse.Multiline = True
+        txtMouse.Name = "txtMouse"
+        txtMouse.Size = New Size(1139, 46)
+        txtMouse.TabIndex = 136
+        ' 
+        ' Label1
+        ' 
+        Label1.BackColor = SystemColors.GrayText
+        Label1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label1.ForeColor = Color.WhiteSmoke
+        Label1.Location = New Point(34, 43)
+        Label1.Margin = New Padding(2, 0, 2, 0)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(171, 46)
+        Label1.TabIndex = 92
+        Label1.Text = "MONITOR"
+        Label1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' txtKeyboard
+        ' 
+        txtKeyboard.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtKeyboard.Location = New Point(209, 99)
+        txtKeyboard.Margin = New Padding(2)
+        txtKeyboard.Multiline = True
+        txtKeyboard.Name = "txtKeyboard"
+        txtKeyboard.Size = New Size(1139, 46)
+        txtKeyboard.TabIndex = 135
+        ' 
+        ' Label3
+        ' 
+        Label3.BackColor = SystemColors.GrayText
+        Label3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label3.ForeColor = Color.WhiteSmoke
+        Label3.Location = New Point(34, 99)
+        Label3.Margin = New Padding(2, 0, 2, 0)
+        Label3.Name = "Label3"
+        Label3.Size = New Size(171, 46)
+        Label3.TabIndex = 91
+        Label3.Text = "KEYBOARD"
+        Label3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' txtMonitor
+        ' 
+        txtMonitor.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
+        txtMonitor.Location = New Point(209, 43)
+        txtMonitor.Margin = New Padding(2)
+        txtMonitor.Multiline = True
+        txtMonitor.Name = "txtMonitor"
+        txtMonitor.Size = New Size(1139, 46)
+        txtMonitor.TabIndex = 134
+        ' 
+        ' Label12
+        ' 
+        Label12.BackColor = SystemColors.GrayText
+        Label12.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label12.ForeColor = Color.WhiteSmoke
+        Label12.Location = New Point(34, 155)
+        Label12.Margin = New Padding(2, 0, 2, 0)
+        Label12.Name = "Label12"
+        Label12.Size = New Size(171, 46)
+        Label12.TabIndex = 94
+        Label12.Text = "MOUSE"
+        Label12.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' GroupBox2
+        ' 
+        GroupBox2.Controls.Add(Label4)
+        GroupBox2.Controls.Add(ComboBox1)
+        GroupBox2.Controls.Add(Btnew)
+        GroupBox2.Location = New Point(292, 1127)
+        GroupBox2.Name = "GroupBox2"
+        GroupBox2.Size = New Size(692, 113)
+        GroupBox2.TabIndex = 142
+        GroupBox2.TabStop = False
+        ' 
+        ' Label4
+        ' 
+        Label4.BackColor = SystemColors.GrayText
+        Label4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        Label4.ForeColor = Color.WhiteSmoke
+        Label4.Location = New Point(34, 19)
+        Label4.Margin = New Padding(2, 0, 2, 0)
+        Label4.Name = "Label4"
+        Label4.Size = New Size(180, 79)
+        Label4.TabIndex = 127
+        Label4.Text = "PC NUMBER"
+        Label4.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' ComboBox1
+        ' 
+        ComboBox1.DropDownStyle = ComboBoxStyle.DropDownList
+        ComboBox1.Font = New Font("Segoe UI", 40F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        ComboBox1.FormattingEnabled = True
+        ComboBox1.IntegralHeight = False
+        ComboBox1.ItemHeight = 71
+        ComboBox1.Items.AddRange(New Object() {"PC 1", "PC 2", "PC 3", "PC 4", "PC 5 ", "PC 6", "PC 7", "PC 8", "PC 9", "PC 10 ", "PC 11", "PC 12", "PC 13", "PC 14", "PC 15 "})
+        ComboBox1.Location = New Point(234, 19)
+        ComboBox1.Margin = New Padding(2)
+        ComboBox1.MaxDropDownItems = 4
+        ComboBox1.Name = "ComboBox1"
+        ComboBox1.Size = New Size(207, 79)
+        ComboBox1.TabIndex = 36
+        ' 
         ' Infocreate
         ' 
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        ClientSize = New Size(2459, 1322)
+        ClientSize = New Size(1711, 1322)
+        Controls.Add(GroupBox2)
+        Controls.Add(GroupBox3)
+        Controls.Add(GroupBox1)
+        Controls.Add(GroupBox4)
         Controls.Add(Button6)
         Controls.Add(Button5)
         Controls.Add(Button4)
@@ -690,61 +943,23 @@ Partial Class Infocreate
         Controls.Add(PictureBox1)
         Controls.Add(Button2)
         Controls.Add(Label7)
-        Controls.Add(GroupBox2)
-        Controls.Add(groupbox1)
-        Controls.Add(Btnew)
         Margin = New Padding(2)
         Name = "Infocreate"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Infocreate"
-        groupbox1.ResumeLayout(False)
-        groupbox1.PerformLayout()
-        GroupBox2.ResumeLayout(False)
-        GroupBox2.PerformLayout()
         CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
+        GroupBox4.ResumeLayout(False)
+        GroupBox4.PerformLayout()
+        GroupBox1.ResumeLayout(False)
+        GroupBox1.PerformLayout()
+        GroupBox3.ResumeLayout(False)
+        GroupBox3.PerformLayout()
+        GroupBox2.ResumeLayout(False)
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents Btnew As Button
-    Friend WithEvents groupbox1 As GroupBox
-    Friend WithEvents cmbRamQty4 As ComboBox
-    Friend WithEvents txtMotherboard As TextBox
-    Friend WithEvents Label9 As Label
-    Friend WithEvents cmbStorageQty4 As ComboBox
-    Friend WithEvents Label19 As Label
-    Friend WithEvents cmbRamQty3 As ComboBox
-    Friend WithEvents Label14 As Label
-    Friend WithEvents cmbRamQty2 As ComboBox
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label13 As Label
-    Friend WithEvents txtCPU As TextBox
-    Friend WithEvents cmbRamQty1 As ComboBox
-    Friend WithEvents Label16 As Label
-    Friend WithEvents txtRAM1 As TextBox
-    Friend WithEvents txtRAM4 As TextBox
-    Friend WithEvents cmbStorageQty3 As ComboBox
-    Friend WithEvents txtRAM2 As TextBox
-    Friend WithEvents txtGPU As TextBox
-    Friend WithEvents txtRAM3 As TextBox
-    Friend WithEvents txtPSU As TextBox
-    Friend WithEvents txtChassis As TextBox
-    Friend WithEvents Label12 As Label
-    Friend WithEvents Label1 As Label
-    Friend WithEvents txtStorage3 As TextBox
-    Friend WithEvents cmbStorageQty2 As ComboBox
-    Friend WithEvents txtStorage2 As TextBox
-    Friend WithEvents txtStorage1 As TextBox
-    Friend WithEvents txtStorage4 As TextBox
-    Friend WithEvents Label3 As Label
-    Friend WithEvents cmbStorageQty1 As ComboBox
-    Friend WithEvents GroupBox2 As GroupBox
-    Friend WithEvents txtMouse As TextBox
-    Friend WithEvents txtKeyboard As TextBox
-    Friend WithEvents txtMonitor As TextBox
-    Friend WithEvents Label6 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label5 As Label
     Friend WithEvents Button6 As Button
     Friend WithEvents Button5 As Button
     Friend WithEvents Button4 As Button
@@ -754,4 +969,58 @@ Partial Class Infocreate
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents Button2 As Button
     Friend WithEvents Label7 As Label
+    Friend WithEvents GroupBox4 As GroupBox
+    Friend WithEvents txtMotherboard As TextBox
+    Friend WithEvents Label8 As Label
+    Friend WithEvents Label10 As Label
+    Friend WithEvents Label11 As Label
+    Friend WithEvents txtCPU As TextBox
+    Friend WithEvents txtChassis As TextBox
+    Friend WithEvents txtPSU As TextBox
+    Friend WithEvents txtGPU As TextBox
+    Friend WithEvents Label15 As Label
+    Friend WithEvents Label17 As Label
+    Friend WithEvents GroupBox1 As GroupBox
+    Friend WithEvents cmbRamQty4 As ComboBox
+    Friend WithEvents cmbRamQty2 As ComboBox
+    Friend WithEvents cmbRamQty1 As ComboBox
+    Friend WithEvents cmbRamQty3 As ComboBox
+    Friend WithEvents Label24 As Label
+    Friend WithEvents cmbStorageQty1 As ComboBox
+    Friend WithEvents txtStorage3 As TextBox
+    Friend WithEvents Label23 As Label
+    Friend WithEvents Label22 As Label
+    Friend WithEvents txtRAM3 As TextBox
+    Friend WithEvents txtRAM4 As TextBox
+    Friend WithEvents cmbStorageQty4 As ComboBox
+    Friend WithEvents txtRAM2 As TextBox
+    Friend WithEvents cmbStorageQty2 As ComboBox
+    Friend WithEvents txtStorage1 As TextBox
+    Friend WithEvents txtStorage2 As TextBox
+    Friend WithEvents txtRAM1 As TextBox
+    Friend WithEvents Label21 As Label
+    Friend WithEvents txtStorage4 As TextBox
+    Friend WithEvents Label20 As Label
+    Friend WithEvents Label2 As Label
+    Friend WithEvents Label18 As Label
+    Friend WithEvents cmbStorageQty3 As ComboBox
+    Friend WithEvents Label9 As Label
+    Friend WithEvents Label13 As Label
+    Friend WithEvents Label14 As Label
+    Friend WithEvents Label16 As Label
+    Friend WithEvents Label25 As Label
+    Friend WithEvents Label26 As Label
+    Friend WithEvents Label27 As Label
+    Friend WithEvents Label28 As Label
+    Friend WithEvents Label29 As Label
+    Friend WithEvents GroupBox3 As GroupBox
+    Friend WithEvents txtMouse As TextBox
+    Friend WithEvents Label1 As Label
+    Friend WithEvents txtKeyboard As TextBox
+    Friend WithEvents Label3 As Label
+    Friend WithEvents txtMonitor As TextBox
+    Friend WithEvents Label12 As Label
+    Friend WithEvents GroupBox2 As GroupBox
+    Friend WithEvents Label4 As Label
+    Friend WithEvents ComboBox1 As ComboBox
 End Class

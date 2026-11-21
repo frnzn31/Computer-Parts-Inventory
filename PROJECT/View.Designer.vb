@@ -120,7 +120,7 @@ Partial Class View
         Label2.Size = New Size(256, 46)
         Label2.TabIndex = 39
         Label2.Text = "MOTHER BOARD"
-        Label2.TextAlign = ContentAlignment.BottomLeft
+        Label2.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label13
         ' 
@@ -133,7 +133,7 @@ Partial Class View
         Label13.Size = New Size(256, 46)
         Label13.TabIndex = 42
         Label13.Text = "CPU"
-        Label13.TextAlign = ContentAlignment.BottomLeft
+        Label13.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label14
         ' 
@@ -146,7 +146,7 @@ Partial Class View
         Label14.Size = New Size(256, 46)
         Label14.TabIndex = 43
         Label14.Text = "PSU"
-        Label14.TextAlign = ContentAlignment.BottomLeft
+        Label14.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label16
         ' 
@@ -159,7 +159,7 @@ Partial Class View
         Label16.Size = New Size(256, 46)
         Label16.TabIndex = 45
         Label16.Text = "GPU"
-        Label16.TextAlign = ContentAlignment.BottomLeft
+        Label16.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' groupbox1
         ' 
@@ -255,7 +255,7 @@ Partial Class View
         Label9.Size = New Size(256, 46)
         Label9.TabIndex = 68
         Label9.Text = "CHASSIS"
-        Label9.TextAlign = ContentAlignment.BottomLeft
+        Label9.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblRamQty4
         ' 
@@ -352,7 +352,7 @@ Partial Class View
         Label27.Size = New Size(171, 46)
         Label27.TabIndex = 110
         Label27.Text = "RAM"
-        Label27.TextAlign = ContentAlignment.BottomLeft
+        Label27.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblRamQty1
         ' 
@@ -449,7 +449,7 @@ Partial Class View
         Label3.Size = New Size(78, 46)
         Label3.TabIndex = 82
         Label3.Text = "QTY"
-        Label3.TextAlign = ContentAlignment.BottomLeft
+        Label3.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorage3
         ' 
@@ -474,7 +474,7 @@ Partial Class View
         Label1.Size = New Size(171, 46)
         Label1.TabIndex = 81
         Label1.Text = "STORAGE"
-        Label1.TextAlign = ContentAlignment.BottomLeft
+        Label1.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorageQty1
         ' 
@@ -542,7 +542,7 @@ Partial Class View
         Label5.Size = New Size(171, 46)
         Label5.TabIndex = 92
         Label5.Text = "MONITOR"
-        Label5.TextAlign = ContentAlignment.BottomLeft
+        Label5.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label6
         ' 
@@ -555,7 +555,7 @@ Partial Class View
         Label6.Size = New Size(171, 46)
         Label6.TabIndex = 91
         Label6.Text = "KEYBOARD"
-        Label6.TextAlign = ContentAlignment.BottomLeft
+        Label6.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblKeyboard
         ' 
@@ -580,7 +580,7 @@ Partial Class View
         Label4.Size = New Size(171, 46)
         Label4.TabIndex = 94
         Label4.Text = "MOUSE"
-        Label4.TextAlign = ContentAlignment.BottomLeft
+        Label4.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblMonitor
         ' 
@@ -718,7 +718,7 @@ Partial Class View
         Label24.Size = New Size(78, 46)
         Label24.TabIndex = 126
         Label24.Text = "QTY"
-        Label24.TextAlign = ContentAlignment.BottomLeft
+        Label24.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label23
         ' 
@@ -731,7 +731,7 @@ Partial Class View
         Label23.Size = New Size(78, 46)
         Label23.TabIndex = 125
         Label23.Text = "QTY"
-        Label23.TextAlign = ContentAlignment.BottomLeft
+        Label23.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label22
         ' 
@@ -744,7 +744,7 @@ Partial Class View
         Label22.Size = New Size(78, 46)
         Label22.TabIndex = 124
         Label22.Text = "QTY"
-        Label22.TextAlign = ContentAlignment.BottomLeft
+        Label22.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label21
         ' 
@@ -757,7 +757,7 @@ Partial Class View
         Label21.Size = New Size(78, 46)
         Label21.TabIndex = 123
         Label21.Text = "QTY"
-        Label21.TextAlign = ContentAlignment.BottomLeft
+        Label21.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label20
         ' 
@@ -770,7 +770,7 @@ Partial Class View
         Label20.Size = New Size(78, 46)
         Label20.TabIndex = 122
         Label20.Text = "QTY"
-        Label20.TextAlign = ContentAlignment.BottomLeft
+        Label20.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label19
         ' 
@@ -783,7 +783,7 @@ Partial Class View
         Label19.Size = New Size(78, 46)
         Label19.TabIndex = 121
         Label19.Text = "QTY"
-        Label19.TextAlign = ContentAlignment.BottomLeft
+        Label19.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label18
         ' 
@@ -796,7 +796,7 @@ Partial Class View
         Label18.Size = New Size(78, 46)
         Label18.TabIndex = 120
         Label18.Text = "QTY"
-        Label18.TextAlign = ContentAlignment.BottomLeft
+        Label18.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label17
         ' 
@@ -809,7 +809,7 @@ Partial Class View
         Label17.Size = New Size(171, 46)
         Label17.TabIndex = 113
         Label17.Text = "RAM"
-        Label17.TextAlign = ContentAlignment.BottomLeft
+        Label17.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label15
         ' 
@@ -822,7 +822,7 @@ Partial Class View
         Label15.Size = New Size(171, 46)
         Label15.TabIndex = 112
         Label15.Text = "RAM"
-        Label15.TextAlign = ContentAlignment.BottomLeft
+        Label15.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label12
         ' 
@@ -835,7 +835,7 @@ Partial Class View
         Label12.Size = New Size(171, 46)
         Label12.TabIndex = 111
         Label12.Text = "RAM"
-        Label12.TextAlign = ContentAlignment.BottomLeft
+        Label12.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label11
         ' 
@@ -848,7 +848,7 @@ Partial Class View
         Label11.Size = New Size(171, 46)
         Label11.TabIndex = 105
         Label11.Text = "STORAGE"
-        Label11.TextAlign = ContentAlignment.BottomLeft
+        Label11.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label10
         ' 
@@ -861,7 +861,7 @@ Partial Class View
         Label10.Size = New Size(171, 46)
         Label10.TabIndex = 104
         Label10.Text = "STORAGE"
-        Label10.TextAlign = ContentAlignment.BottomLeft
+        Label10.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label8
         ' 
@@ -874,7 +874,7 @@ Partial Class View
         Label8.Size = New Size(171, 46)
         Label8.TabIndex = 103
         Label8.Text = "STORAGE"
-        Label8.TextAlign = ContentAlignment.BottomLeft
+        Label8.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Button4
         ' 
@@ -937,7 +937,6 @@ Partial Class View
         ' 
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
-        AutoScroll = True
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
         ClientSize = New Size(1707, 1318)
         Controls.Add(GroupBox4)

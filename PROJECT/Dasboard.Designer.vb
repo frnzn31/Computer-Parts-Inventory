@@ -156,7 +156,7 @@ Partial Class Dasboard
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        ClientSize = New Size(2459, 1322)
+        ClientSize = New Size(1711, 1322)
         Controls.Add(Button6)
         Controls.Add(Button5)
         Controls.Add(Button4)

@@ -49,7 +49,7 @@
         Me.Hide()
     End Sub
 
-    Private Sub txtChassis_TextChanged(sender As Object, e As EventArgs) Handles txtChassis.TextChanged
+    Private Sub txtChassis_TextChanged(sender As Object, e As EventArgs)
 
     End Sub
 
