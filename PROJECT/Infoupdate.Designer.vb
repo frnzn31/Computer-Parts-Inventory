@@ -23,7 +23,6 @@ Partial Class Infoupdate
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         btsave = New Button()
-        Button3 = New Button()
         GroupBox2 = New GroupBox()
         txtMouse = New TextBox()
         txtKeyboard = New TextBox()
@@ -62,9 +61,19 @@ Partial Class Infoupdate
         txtStorage4 = New TextBox()
         Label3 = New Label()
         cmbStorageQty1 = New ComboBox()
+        Button6 = New Button()
+        Button5 = New Button()
+        Button4 = New Button()
+        Button1 = New Button()
+        btcreate = New Button()
+        PictureBox2 = New PictureBox()
+        PictureBox1 = New PictureBox()
+        Button2 = New Button()
         Label7 = New Label()
         GroupBox2.SuspendLayout()
         groupbox1.SuspendLayout()
+        CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
         ' btsave
@@ -78,17 +87,6 @@ Partial Class Infoupdate
         btsave.Text = "SAVE"
         btsave.UseVisualStyleBackColor = True
         ' 
-        ' Button3
-        ' 
-        Button3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Button3.Location = New Point(1864, 217)
-        Button3.Margin = New Padding(2)
-        Button3.Name = "Button3"
-        Button3.Size = New Size(223, 42)
-        Button3.TabIndex = 55
-        Button3.Text = "BACK"
-        Button3.UseVisualStyleBackColor = True
-        ' 
         ' GroupBox2
         ' 
         GroupBox2.Controls.Add(txtMouse)
@@ -99,7 +97,7 @@ Partial Class Infoupdate
         GroupBox2.Controls.Add(Label5)
         GroupBox2.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         GroupBox2.ForeColor = Color.WhiteSmoke
-        GroupBox2.Location = New Point(281, 945)
+        GroupBox2.Location = New Point(470, 932)
         GroupBox2.Margin = New Padding(2)
         GroupBox2.Name = "GroupBox2"
         GroupBox2.Padding = New Padding(2)
@@ -208,7 +206,7 @@ Partial Class Infoupdate
         groupbox1.Controls.Add(cmbStorageQty1)
         groupbox1.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         groupbox1.ForeColor = Color.WhiteSmoke
-        groupbox1.Location = New Point(281, 68)
+        groupbox1.Location = New Point(470, 55)
         groupbox1.Margin = New Padding(2)
         groupbox1.Name = "groupbox1"
         groupbox1.Padding = New Padding(2)
@@ -575,28 +573,126 @@ Partial Class Infoupdate
         cmbStorageQty1.Size = New Size(181, 39)
         cmbStorageQty1.TabIndex = 130
         ' 
+        ' Button6
+        ' 
+        Button6.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        Button6.Location = New Point(12, 538)
+        Button6.Margin = New Padding(2)
+        Button6.Name = "Button6"
+        Button6.Size = New Size(223, 66)
+        Button6.TabIndex = 115
+        Button6.Text = "INVENTORY PAGE"
+        Button6.UseVisualStyleBackColor = True
+        ' 
+        ' Button5
+        ' 
+        Button5.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        Button5.Location = New Point(12, 462)
+        Button5.Margin = New Padding(2)
+        Button5.Name = "Button5"
+        Button5.Size = New Size(223, 66)
+        Button5.TabIndex = 114
+        Button5.Text = "UPDATE PAGE"
+        Button5.UseVisualStyleBackColor = True
+        ' 
+        ' Button4
+        ' 
+        Button4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        Button4.Location = New Point(12, 1134)
+        Button4.Margin = New Padding(2)
+        Button4.Name = "Button4"
+        Button4.Size = New Size(223, 66)
+        Button4.TabIndex = 113
+        Button4.Text = "ADMIN PROFILE"
+        Button4.UseVisualStyleBackColor = True
+        ' 
+        ' Button1
+        ' 
+        Button1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        Button1.Location = New Point(12, 307)
+        Button1.Margin = New Padding(2)
+        Button1.Name = "Button1"
+        Button1.Size = New Size(223, 66)
+        Button1.TabIndex = 111
+        Button1.Text = "DASBOARD PAGE"
+        Button1.UseVisualStyleBackColor = True
+        ' 
+        ' btcreate
+        ' 
+        btcreate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btcreate.Location = New Point(12, 385)
+        btcreate.Margin = New Padding(2)
+        btcreate.Name = "btcreate"
+        btcreate.Size = New Size(223, 66)
+        btcreate.TabIndex = 110
+        btcreate.Text = "CREATE PAGE"
+        btcreate.UseVisualStyleBackColor = True
+        ' 
+        ' PictureBox2
+        ' 
+        PictureBox2.BackColor = SystemColors.GrayText
+        PictureBox2.Image = My.Resources.Resources._1000008605
+        PictureBox2.Location = New Point(12, 167)
+        PictureBox2.Margin = New Padding(2)
+        PictureBox2.Name = "PictureBox2"
+        PictureBox2.Size = New Size(233, 72)
+        PictureBox2.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox2.TabIndex = 109
+        PictureBox2.TabStop = False
+        ' 
+        ' PictureBox1
+        ' 
+        PictureBox1.BackColor = SystemColors.GrayText
+        PictureBox1.Image = My.Resources.Resources._1000008604
+        PictureBox1.Location = New Point(39, 9)
+        PictureBox1.Margin = New Padding(2)
+        PictureBox1.Name = "PictureBox1"
+        PictureBox1.Size = New Size(169, 159)
+        PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox1.TabIndex = 108
+        PictureBox1.TabStop = False
+        ' 
+        ' Button2
+        ' 
+        Button2.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
+        Button2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        Button2.Location = New Point(12, 1199)
+        Button2.Margin = New Padding(2)
+        Button2.Name = "Button2"
+        Button2.Size = New Size(223, 66)
+        Button2.TabIndex = 107
+        Button2.Text = "LOG OUT"
+        Button2.UseVisualStyleBackColor = False
+        ' 
         ' Label7
         ' 
         Label7.BackColor = SystemColors.GrayText
         Label7.Font = New Font("Calibri", 30F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label7.ForeColor = Color.LightGray
-        Label7.Location = New Point(2, -2)
+        Label7.Location = New Point(1, -2)
         Label7.Name = "Label7"
-        Label7.Size = New Size(255, 1331)
-        Label7.TabIndex = 70
+        Label7.Size = New Size(255, 1325)
+        Label7.TabIndex = 112
         Label7.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' Infoupdate
         ' 
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
-        BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
+        BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
         ClientSize = New Size(2459, 1322)
+        Controls.Add(Button6)
+        Controls.Add(Button5)
+        Controls.Add(Button4)
+        Controls.Add(Button1)
+        Controls.Add(btcreate)
+        Controls.Add(PictureBox2)
+        Controls.Add(PictureBox1)
+        Controls.Add(Button2)
         Controls.Add(Label7)
         Controls.Add(groupbox1)
         Controls.Add(GroupBox2)
         Controls.Add(btsave)
-        Controls.Add(Button3)
         Margin = New Padding(2)
         Name = "Infoupdate"
         StartPosition = FormStartPosition.CenterScreen
@@ -605,11 +701,12 @@ Partial Class Infoupdate
         GroupBox2.PerformLayout()
         groupbox1.ResumeLayout(False)
         groupbox1.PerformLayout()
+        CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents btsave As Button
-    Friend WithEvents Button3 As Button
     Friend WithEvents GroupBox2 As GroupBox
     Friend WithEvents Label6 As Label
     Friend WithEvents Label4 As Label
@@ -648,5 +745,13 @@ Partial Class Infoupdate
     Friend WithEvents txtStorage4 As TextBox
     Friend WithEvents Label3 As Label
     Friend WithEvents cmbStorageQty1 As ComboBox
+    Friend WithEvents Button6 As Button
+    Friend WithEvents Button5 As Button
+    Friend WithEvents Button4 As Button
+    Friend WithEvents Button1 As Button
+    Friend WithEvents btcreate As Button
+    Friend WithEvents PictureBox2 As PictureBox
+    Friend WithEvents PictureBox1 As PictureBox
+    Friend WithEvents Button2 As Button
     Friend WithEvents Label7 As Label
 End Class

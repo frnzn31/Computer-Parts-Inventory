@@ -37,10 +37,29 @@
 
     End Sub
 
-    Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
-        View.Show()
+
+
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+        Dasboard.Show()
         Me.Hide()
+
     End Sub
 
+    Private Sub btcreate_Click(sender As Object, e As EventArgs) Handles btcreate.Click
+        Infocreate.Show()
+        Me.Hide()
 
+    End Sub
+
+    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles Button6.Click
+        View.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
+        LogIn.Show()
+        Me.Hide()
+
+    End Sub
 End Class

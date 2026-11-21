@@ -1,8 +1,5 @@
 ﻿Public Class Infocreate
-    Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
-        View.Show()
-        Me.Hide()
-    End Sub
+
 
     Private Sub Btnew_Click(sender As Object, e As EventArgs) Handles Btnew.Click
         View.lblMotherboard.Text = txtMotherboard.Text
@@ -53,6 +50,30 @@
     End Sub
 
     Private Sub txtChassis_TextChanged(sender As Object, e As EventArgs) Handles txtChassis.TextChanged
+
+    End Sub
+
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+        Dasboard.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub Button5_Click(sender As Object, e As EventArgs) Handles Button5.Click
+        Infoupdate.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles Button6.Click
+        View.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
+        LogIn.Show()
+        Me.Hide()
 
     End Sub
 End Class

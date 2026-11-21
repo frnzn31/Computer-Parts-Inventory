@@ -37,10 +37,10 @@ Partial Class LogIn
         ' PictureBox1
         ' 
         PictureBox1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
-        PictureBox1.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
+        PictureBox1.BackColor = SystemColors.GrayText
         PictureBox1.Image = My.Resources.Resources._1000008604
         PictureBox1.Location = New Point(-205, -8)
-        PictureBox1.Margin = New Padding(2, 2, 2, 2)
+        PictureBox1.Margin = New Padding(2)
         PictureBox1.Name = "PictureBox1"
         PictureBox1.Size = New Size(643, 546)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
@@ -51,7 +51,7 @@ Partial Class LogIn
         ' 
         txtusername.Font = New Font("Segoe UI", 20F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         txtusername.Location = New Point(495, 227)
-        txtusername.Margin = New Padding(2, 2, 2, 2)
+        txtusername.Margin = New Padding(2)
         txtusername.Multiline = True
         txtusername.Name = "txtusername"
         txtusername.Size = New Size(313, 43)
@@ -85,7 +85,7 @@ Partial Class LogIn
         ' 
         txtpassword.Font = New Font("Segoe UI", 20F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         txtpassword.Location = New Point(495, 314)
-        txtpassword.Margin = New Padding(2, 2, 2, 2)
+        txtpassword.Margin = New Padding(2)
         txtpassword.Multiline = True
         txtpassword.Name = "txtpassword"
         txtpassword.PasswordChar = "*"c
@@ -96,7 +96,7 @@ Partial Class LogIn
         ' 
         Button1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Button1.Location = New Point(542, 392)
-        Button1.Margin = New Padding(2, 2, 2, 2)
+        Button1.Margin = New Padding(2)
         Button1.Name = "Button1"
         Button1.Size = New Size(223, 42)
         Button1.TabIndex = 5
@@ -107,7 +107,7 @@ Partial Class LogIn
         ' 
         PictureBox2.Image = My.Resources.Resources._1000008605
         PictureBox2.Location = New Point(495, 88)
-        PictureBox2.Margin = New Padding(2, 2, 2, 2)
+        PictureBox2.Margin = New Padding(2)
         PictureBox2.Name = "PictureBox2"
         PictureBox2.Size = New Size(311, 90)
         PictureBox2.SizeMode = PictureBoxSizeMode.StretchImage
@@ -119,7 +119,7 @@ Partial Class LogIn
         Cbshowpass.AutoSize = True
         Cbshowpass.ForeColor = Color.WhiteSmoke
         Cbshowpass.Location = New Point(745, 360)
-        Cbshowpass.Margin = New Padding(2, 2, 2, 2)
+        Cbshowpass.Margin = New Padding(2)
         Cbshowpass.Name = "Cbshowpass"
         Cbshowpass.Size = New Size(61, 19)
         Cbshowpass.TabIndex = 7
@@ -132,7 +132,7 @@ Partial Class LogIn
         AutoScaleMode = AutoScaleMode.Dpi
         AutoSize = True
         AutoSizeMode = AutoSizeMode.GrowAndShrink
-        BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
+        BackColor = SystemColors.GrayText
         ClientSize = New Size(874, 546)
         Controls.Add(Cbshowpass)
         Controls.Add(PictureBox2)
@@ -143,7 +143,7 @@ Partial Class LogIn
         Controls.Add(txtusername)
         Controls.Add(PictureBox1)
         FormBorderStyle = FormBorderStyle.Fixed3D
-        Margin = New Padding(2, 2, 2, 2)
+        Margin = New Padding(2)
         Name = "LogIn"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Universal University Computers Management - LOG IN"
