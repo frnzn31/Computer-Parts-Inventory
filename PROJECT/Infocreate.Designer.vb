@@ -1030,8 +1030,9 @@ Partial Class Infocreate
         ClientSize = New Size(1633, 1387)
         Controls.Add(pnlDetails)
         Controls.Add(pnlMenu)
-        FormBorderStyle = FormBorderStyle.Fixed3D
+        FormBorderStyle = FormBorderStyle.FixedSingle
         Margin = New Padding(2)
+        MaximizeBox = False
         Name = "Infocreate"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Universal University Computers Management - ADDING PAGE"

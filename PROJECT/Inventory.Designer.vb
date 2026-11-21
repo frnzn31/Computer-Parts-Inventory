@@ -977,16 +977,17 @@ Partial Class Inventory
         cblabnumber.Size = New Size(188, 53)
         cblabnumber.TabIndex = 145
         ' 
-        ' View
+        ' Inventory
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
         ClientSize = New Size(1629, 1383)
         Controls.Add(Panel1)
         Controls.Add(pnlMenu)
-        FormBorderStyle = FormBorderStyle.Fixed3D
+        FormBorderStyle = FormBorderStyle.FixedSingle
         Margin = New Padding(2)
-        Name = "View"
+        MaximizeBox = False
+        Name = "Inventory"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Universal University Computers Management - INVENTORY PAGE"
         groupbox1.ResumeLayout(False)

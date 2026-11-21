@@ -166,7 +166,8 @@ Partial Class Dasboard
         Controls.Add(pnlMenu)
         Controls.Add(Label25)
         Font = New Font("Segoe UI", 15.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        FormBorderStyle = FormBorderStyle.Fixed3D
+        FormBorderStyle = FormBorderStyle.FixedSingle
+        MaximizeBox = False
         Name = "Dasboard"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Universal University Computers Management - DASBOARD"

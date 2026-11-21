@@ -32,7 +32,9 @@
         Inventory.lblKeyboard.Text = txtKeyboard.Text
         Inventory.lblMouse.Text = txtMouse.Text
 
-
+        lblmessage.Text = "COMPLETE UPDATE"
+        Timer1.Stop()
+        Timer1.Start()
 
     End Sub
 
@@ -59,5 +61,11 @@
         LogIn.Show()
         Me.Hide()
 
+    End Sub
+
+    Private Sub Timer1_Tick(sender As Object, e As EventArgs) Handles Timer1.Tick
+        lblmessage.Text = ""
+
+        Timer1.Stop()
     End Sub
 End Class

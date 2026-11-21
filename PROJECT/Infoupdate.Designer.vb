@@ -22,6 +22,7 @@ Partial Class Infoupdate
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        components = New ComponentModel.Container()
         btsave = New Button()
         pnlMenu = New Panel()
         btnCreate = New Button()
@@ -90,6 +91,7 @@ Partial Class Infoupdate
         Label7 = New Label()
         Btclear = New Button()
         cblabnumber = New ComboBox()
+        Timer1 = New Timer(components)
         pnlMenu.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
@@ -1011,6 +1013,10 @@ Partial Class Infoupdate
         cblabnumber.Size = New Size(188, 53)
         cblabnumber.TabIndex = 36
         ' 
+        ' Timer1
+        ' 
+        Timer1.Interval = 3000
+        ' 
         ' Infoupdate
         ' 
         AutoScaleMode = AutoScaleMode.None
@@ -1018,8 +1024,9 @@ Partial Class Infoupdate
         ClientSize = New Size(1633, 1387)
         Controls.Add(pnlDetails)
         Controls.Add(pnlMenu)
-        FormBorderStyle = FormBorderStyle.Fixed3D
+        FormBorderStyle = FormBorderStyle.FixedSingle
         Margin = New Padding(2)
+        MaximizeBox = False
         Name = "Infoupdate"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Universal University Computers Management - UPDATE PAGE"
@@ -1104,4 +1111,5 @@ Partial Class Infoupdate
     Friend WithEvents Btclear As Button
     Friend WithEvents cblabnumber As ComboBox
     Friend WithEvents cbcomputernumber As ComboBox
+    Friend WithEvents Timer1 As Timer
 End Class
