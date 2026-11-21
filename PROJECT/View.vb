@@ -1,10 +1,4 @@
 ﻿Public Class View
-    Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
-        LogIn.Show()
-        Hide()
-    End Sub
-
-
 
     Private Sub btupdate_Click(sender As Object, e As EventArgs) Handles btupdate.Click
 
@@ -42,28 +36,27 @@
         Hide()
     End Sub
 
-    Private Sub btcreate_Click(sender As Object, e As EventArgs) Handles btcreate.Click
-        Infocreate.Show()
-        Me.Hide()
-    End Sub
-
-    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+    Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
         Dasboard.Show()
-        Hide()
+        Me.Hide()
+
     End Sub
 
-    Private Sub Button5_Click(sender As Object, e As EventArgs) Handles Button5.Click
+    Private Sub btnUpdate_Click(sender As Object, e As EventArgs) Handles btnUpdate.Click
         Infoupdate.Show()
         Me.Hide()
 
     End Sub
 
-    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles Button6.Click
-
+    Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
+        Infocreate.Show()
+        Me.Hide()
 
     End Sub
 
-    Private Sub View_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+    Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
+        LogIn.Show()
+        Me.Hide()
 
     End Sub
 End Class

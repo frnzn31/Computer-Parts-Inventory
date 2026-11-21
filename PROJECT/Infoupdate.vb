@@ -32,41 +32,32 @@
         View.lblKeyboard.Text = txtKeyboard.Text
         View.lblMouse.Text = txtMouse.Text
 
-        View.Show()
-        Me.Close()
+
 
     End Sub
 
-
-
-    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+    Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
         Dasboard.Show()
         Me.Hide()
 
     End Sub
 
-    Private Sub btcreate_Click(sender As Object, e As EventArgs) Handles btcreate.Click
-        Infocreate.Show()
-        Me.Hide()
-
-    End Sub
-
-    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles Button6.Click
+    Private Sub btnInventory_Click(sender As Object, e As EventArgs) Handles btnInventory.Click
         View.Show()
         Me.Hide()
 
     End Sub
 
-    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
-        LogIn.Show()
+
+    Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
+        Infocreate.Show()
         Me.Hide()
 
     End Sub
 
-    Private Sub Infoupdate_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+    Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
+        LogIn.Show()
+        Me.Hide()
 
     End Sub
-
-
-
 End Class

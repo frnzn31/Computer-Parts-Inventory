@@ -23,17 +23,18 @@ Partial Class Dasboard
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Label25 = New Label()
-        Button6 = New Button()
-        Button5 = New Button()
-        Button4 = New Button()
-        Button1 = New Button()
-        btcreate = New Button()
-        PictureBox2 = New PictureBox()
+        pnlMenu = New Panel()
+        btnCreate = New Button()
+        btnLogout = New Button()
         PictureBox1 = New PictureBox()
-        Button3 = New Button()
-        Label7 = New Label()
-        CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
+        btnInventory = New Button()
+        btnDashboard = New Button()
+        btnProfile = New Button()
+        PictureBox2 = New PictureBox()
+        btnUpdate = New Button()
+        pnlMenu.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
         ' Label25
@@ -41,7 +42,7 @@ Partial Class Dasboard
         Label25.BackColor = SystemColors.GrayText
         Label25.Font = New Font("Segoe UI", 48F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label25.ForeColor = Color.WhiteSmoke
-        Label25.Location = New Point(1102, 617)
+        Label25.Location = New Point(937, 902)
         Label25.Margin = New Padding(2, 0, 2, 0)
         Label25.Name = "Label25"
         Label25.Size = New Size(254, 88)
@@ -49,138 +50,139 @@ Partial Class Dasboard
         Label25.Text = "50"
         Label25.TextAlign = ContentAlignment.MiddleCenter
         ' 
-        ' Button6
+        ' pnlMenu
         ' 
-        Button6.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Button6.Location = New Point(10, 540)
-        Button6.Margin = New Padding(2)
-        Button6.Name = "Button6"
-        Button6.Size = New Size(223, 63)
-        Button6.TabIndex = 119
-        Button6.Text = "INVENTORY PAGE"
-        Button6.UseVisualStyleBackColor = True
+        pnlMenu.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
+        pnlMenu.Controls.Add(btnCreate)
+        pnlMenu.Controls.Add(btnLogout)
+        pnlMenu.Controls.Add(PictureBox1)
+        pnlMenu.Controls.Add(btnInventory)
+        pnlMenu.Controls.Add(btnDashboard)
+        pnlMenu.Controls.Add(btnProfile)
+        pnlMenu.Controls.Add(PictureBox2)
+        pnlMenu.Controls.Add(btnUpdate)
+        pnlMenu.Dock = DockStyle.Top
+        pnlMenu.Location = New Point(0, 0)
+        pnlMenu.Name = "pnlMenu"
+        pnlMenu.Size = New Size(1629, 90)
+        pnlMenu.TabIndex = 146
         ' 
-        ' Button5
+        ' btnCreate
         ' 
-        Button5.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Button5.Location = New Point(10, 464)
-        Button5.Margin = New Padding(2)
-        Button5.Name = "Button5"
-        Button5.Size = New Size(223, 63)
-        Button5.TabIndex = 118
-        Button5.Text = "UPDATE PAGE"
-        Button5.UseVisualStyleBackColor = True
+        btnCreate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btnCreate.Location = New Point(958, 17)
+        btnCreate.Margin = New Padding(2)
+        btnCreate.Name = "btnCreate"
+        btnCreate.Size = New Size(158, 48)
+        btnCreate.TabIndex = 119
+        btnCreate.Text = "ADDING"
+        btnCreate.UseVisualStyleBackColor = True
         ' 
-        ' Button4
+        ' btnLogout
         ' 
-        Button4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Button4.Location = New Point(10, 1136)
-        Button4.Margin = New Padding(2)
-        Button4.Name = "Button4"
-        Button4.Size = New Size(223, 63)
-        Button4.TabIndex = 117
-        Button4.Text = "ADMIN PROFILE"
-        Button4.UseVisualStyleBackColor = True
-        ' 
-        ' Button1
-        ' 
-        Button1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Button1.Location = New Point(10, 309)
-        Button1.Margin = New Padding(2)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(223, 63)
-        Button1.TabIndex = 115
-        Button1.Text = "DASBOARD PAGE"
-        Button1.UseVisualStyleBackColor = True
-        ' 
-        ' btcreate
-        ' 
-        btcreate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btcreate.Location = New Point(10, 387)
-        btcreate.Margin = New Padding(2)
-        btcreate.Name = "btcreate"
-        btcreate.Size = New Size(223, 63)
-        btcreate.TabIndex = 114
-        btcreate.Text = "CREATE PAGE"
-        btcreate.UseVisualStyleBackColor = True
-        ' 
-        ' PictureBox2
-        ' 
-        PictureBox2.BackColor = SystemColors.GrayText
-        PictureBox2.Image = My.Resources.Resources._1000008605
-        PictureBox2.Location = New Point(10, 169)
-        PictureBox2.Margin = New Padding(2)
-        PictureBox2.Name = "PictureBox2"
-        PictureBox2.Size = New Size(233, 69)
-        PictureBox2.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox2.TabIndex = 113
-        PictureBox2.TabStop = False
+        btnLogout.BackColor = Color.FromArgb(CByte(255), CByte(128), CByte(128))
+        btnLogout.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btnLogout.Location = New Point(1438, 17)
+        btnLogout.Margin = New Padding(2)
+        btnLogout.Name = "btnLogout"
+        btnLogout.Size = New Size(132, 48)
+        btnLogout.TabIndex = 116
+        btnLogout.Text = "LOG OUT"
+        btnLogout.UseVisualStyleBackColor = False
         ' 
         ' PictureBox1
         ' 
-        PictureBox1.BackColor = SystemColors.GrayText
+        PictureBox1.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
         PictureBox1.Image = My.Resources.Resources._1000008604
-        PictureBox1.Location = New Point(37, 11)
+        PictureBox1.Location = New Point(58, 2)
         PictureBox1.Margin = New Padding(2)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(169, 156)
+        PictureBox1.Size = New Size(92, 83)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox1.TabIndex = 112
+        PictureBox1.TabIndex = 117
         PictureBox1.TabStop = False
         ' 
-        ' Button3
+        ' btnInventory
         ' 
-        Button3.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
-        Button3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Button3.Location = New Point(10, 1201)
-        Button3.Margin = New Padding(2)
-        Button3.Name = "Button3"
-        Button3.Size = New Size(223, 63)
-        Button3.TabIndex = 111
-        Button3.Text = "LOG OUT"
-        Button3.UseVisualStyleBackColor = False
+        btnInventory.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btnInventory.Location = New Point(634, 17)
+        btnInventory.Margin = New Padding(2)
+        btnInventory.Name = "btnInventory"
+        btnInventory.Size = New Size(158, 48)
+        btnInventory.TabIndex = 124
+        btnInventory.Text = "INVENTORY"
+        btnInventory.UseVisualStyleBackColor = True
         ' 
-        ' Label7
+        ' btnDashboard
         ' 
-        Label7.BackColor = SystemColors.GrayText
-        Label7.Font = New Font("Calibri", 30F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label7.ForeColor = Color.LightGray
-        Label7.Location = New Point(0, 0)
-        Label7.Name = "Label7"
-        Label7.Size = New Size(255, 1324)
-        Label7.TabIndex = 116
-        Label7.TextAlign = ContentAlignment.MiddleCenter
+        btnDashboard.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btnDashboard.Location = New Point(472, 17)
+        btnDashboard.Margin = New Padding(2)
+        btnDashboard.Name = "btnDashboard"
+        btnDashboard.Size = New Size(158, 48)
+        btnDashboard.TabIndex = 120
+        btnDashboard.Text = "DASBOARD"
+        btnDashboard.UseVisualStyleBackColor = True
+        ' 
+        ' btnProfile
+        ' 
+        btnProfile.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btnProfile.Location = New Point(1302, 17)
+        btnProfile.Margin = New Padding(2)
+        btnProfile.Name = "btnProfile"
+        btnProfile.Size = New Size(132, 48)
+        btnProfile.TabIndex = 122
+        btnProfile.Text = "PROFILE" & vbCrLf
+        btnProfile.UseVisualStyleBackColor = True
+        ' 
+        ' PictureBox2
+        ' 
+        PictureBox2.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
+        PictureBox2.Image = My.Resources.Resources._1000008605
+        PictureBox2.Location = New Point(173, 14)
+        PictureBox2.Margin = New Padding(2)
+        PictureBox2.Name = "PictureBox2"
+        PictureBox2.Size = New Size(199, 61)
+        PictureBox2.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox2.TabIndex = 118
+        PictureBox2.TabStop = False
+        ' 
+        ' btnUpdate
+        ' 
+        btnUpdate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btnUpdate.Location = New Point(796, 17)
+        btnUpdate.Margin = New Padding(2)
+        btnUpdate.Name = "btnUpdate"
+        btnUpdate.Size = New Size(158, 48)
+        btnUpdate.TabIndex = 123
+        btnUpdate.Text = "UPDATE "
+        btnUpdate.UseVisualStyleBackColor = True
         ' 
         ' Dasboard
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        ClientSize = New Size(1711, 1322)
-        Controls.Add(Button6)
-        Controls.Add(Button5)
-        Controls.Add(Button4)
-        Controls.Add(Button1)
-        Controls.Add(btcreate)
-        Controls.Add(PictureBox2)
-        Controls.Add(PictureBox1)
-        Controls.Add(Button3)
-        Controls.Add(Label7)
+        ClientSize = New Size(1629, 1383)
+        Controls.Add(pnlMenu)
         Controls.Add(Label25)
+        Font = New Font("Segoe UI", 15.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        FormBorderStyle = FormBorderStyle.Fixed3D
         Name = "Dasboard"
         StartPosition = FormStartPosition.CenterScreen
-        Text = "Dasboard"
-        CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
+        Text = "Universal University Computers Management - DASBOARD"
+        pnlMenu.ResumeLayout(False)
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
     End Sub
     Friend WithEvents Label25 As Label
-    Friend WithEvents Button6 As Button
-    Friend WithEvents Button5 As Button
-    Friend WithEvents Button4 As Button
-    Friend WithEvents Button1 As Button
-    Friend WithEvents btcreate As Button
-    Friend WithEvents PictureBox2 As PictureBox
+    Friend WithEvents pnlMenu As Panel
+    Friend WithEvents btnCreate As Button
+    Friend WithEvents btnLogout As Button
     Friend WithEvents PictureBox1 As PictureBox
-    Friend WithEvents Button3 As Button
-    Friend WithEvents Label7 As Label
+    Friend WithEvents btnInventory As Button
+    Friend WithEvents btnDashboard As Button
+    Friend WithEvents btnProfile As Button
+    Friend WithEvents PictureBox2 As PictureBox
+    Friend WithEvents btnUpdate As Button
 End Class

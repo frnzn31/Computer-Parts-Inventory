@@ -37,7 +37,7 @@ Partial Class LogIn
         ' PictureBox1
         ' 
         PictureBox1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
-        PictureBox1.BackColor = SystemColors.GrayText
+        PictureBox1.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
         PictureBox1.Image = My.Resources.Resources._1000008604
         PictureBox1.Location = New Point(-205, -8)
         PictureBox1.Margin = New Padding(2)
@@ -94,6 +94,7 @@ Partial Class LogIn
         ' 
         ' Button1
         ' 
+        Button1.BackColor = Color.FromArgb(CByte(128), CByte(255), CByte(128))
         Button1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Button1.Location = New Point(542, 392)
         Button1.Margin = New Padding(2)
@@ -101,7 +102,7 @@ Partial Class LogIn
         Button1.Size = New Size(223, 42)
         Button1.TabIndex = 5
         Button1.Text = "LOG IN"
-        Button1.UseVisualStyleBackColor = True
+        Button1.UseVisualStyleBackColor = False
         ' 
         ' PictureBox2
         ' 
@@ -130,7 +131,7 @@ Partial Class LogIn
         ' 
         AutoScaleMode = AutoScaleMode.None
         AutoSizeMode = AutoSizeMode.GrowAndShrink
-        BackColor = SystemColors.GrayText
+        BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
         ClientSize = New Size(874, 546)
         Controls.Add(Cbshowpass)
         Controls.Add(PictureBox2)

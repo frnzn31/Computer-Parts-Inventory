@@ -22,6 +22,7 @@ Partial Class Infocreate
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        components = New ComponentModel.Container()
         Btnew = New Button()
         btnInventory = New Button()
         btnUpdate = New Button()
@@ -82,15 +83,16 @@ Partial Class Infocreate
         Label3 = New Label()
         txtMonitor = New TextBox()
         Label12 = New Label()
-        ComboBox1 = New ComboBox()
+        cblabnumber = New ComboBox()
         Btclear = New Button()
         MySqlCommand1 = New MySql.Data.MySqlClient.MySqlCommand()
         pnlMenu = New Panel()
         pnlDetails = New Panel()
-        Label5 = New Label()
+        lblmessage = New Label()
+        lblpcnumber = New Label()
         Label6 = New Label()
         Label7 = New Label()
-        Label4 = New Label()
+        Timer1 = New Timer(components)
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         GroupBox4.SuspendLayout()
@@ -217,7 +219,7 @@ Partial Class Infocreate
         GroupBox4.Controls.Add(Label15)
         GroupBox4.Controls.Add(Label17)
         GroupBox4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        GroupBox4.ForeColor = Color.Black
+        GroupBox4.ForeColor = Color.White
         GroupBox4.Location = New Point(125, 18)
         GroupBox4.Margin = New Padding(2)
         GroupBox4.Name = "GroupBox4"
@@ -229,7 +231,7 @@ Partial Class Infocreate
         ' 
         ' txtMotherboard
         ' 
-        txtMotherboard.BackColor = SystemColors.ControlLight
+        txtMotherboard.BackColor = SystemColors.AppWorkspace
         txtMotherboard.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
         txtMotherboard.Location = New Point(294, 48)
         txtMotherboard.Margin = New Padding(2)
@@ -289,7 +291,7 @@ Partial Class Infocreate
         ' 
         ' txtChassis
         ' 
-        txtChassis.BackColor = SystemColors.ControlLight
+        txtChassis.BackColor = SystemColors.AppWorkspace
         txtChassis.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
         txtChassis.Location = New Point(294, 273)
         txtChassis.Margin = New Padding(2)
@@ -310,7 +312,7 @@ Partial Class Infocreate
         ' 
         ' txtGPU
         ' 
-        txtGPU.BackColor = SystemColors.ControlLight
+        txtGPU.BackColor = SystemColors.AppWorkspace
         txtGPU.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
         txtGPU.Location = New Point(294, 160)
         txtGPU.Margin = New Padding(2)
@@ -380,7 +382,7 @@ Partial Class Infocreate
         GroupBox1.Controls.Add(Label28)
         GroupBox1.Controls.Add(Label29)
         GroupBox1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        GroupBox1.ForeColor = Color.Black
+        GroupBox1.ForeColor = Color.White
         GroupBox1.Location = New Point(125, 373)
         GroupBox1.Name = "GroupBox1"
         GroupBox1.Size = New Size(1368, 524)
@@ -420,7 +422,7 @@ Partial Class Infocreate
         ' 
         ' cmbRamQty1
         ' 
-        cmbRamQty1.BackColor = SystemColors.ControlLight
+        cmbRamQty1.BackColor = SystemColors.AppWorkspace
         cmbRamQty1.DropDownStyle = ComboBoxStyle.DropDownList
         cmbRamQty1.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbRamQty1.FormattingEnabled = True
@@ -436,7 +438,7 @@ Partial Class Infocreate
         ' 
         ' cmbRamQty3
         ' 
-        cmbRamQty3.BackColor = SystemColors.ControlLight
+        cmbRamQty3.BackColor = SystemColors.AppWorkspace
         cmbRamQty3.DropDownStyle = ComboBoxStyle.DropDownList
         cmbRamQty3.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbRamQty3.FormattingEnabled = True
@@ -465,7 +467,7 @@ Partial Class Infocreate
         ' 
         ' cmbStorageQty1
         ' 
-        cmbStorageQty1.BackColor = SystemColors.ControlLight
+        cmbStorageQty1.BackColor = SystemColors.AppWorkspace
         cmbStorageQty1.DropDownStyle = ComboBoxStyle.DropDownList
         cmbStorageQty1.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbStorageQty1.FormattingEnabled = True
@@ -481,7 +483,7 @@ Partial Class Infocreate
         ' 
         ' txtStorage3
         ' 
-        txtStorage3.BackColor = SystemColors.ControlLight
+        txtStorage3.BackColor = SystemColors.AppWorkspace
         txtStorage3.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
         txtStorage3.Location = New Point(209, 168)
         txtStorage3.Margin = New Padding(2)
@@ -518,7 +520,7 @@ Partial Class Infocreate
         ' 
         ' txtRAM3
         ' 
-        txtRAM3.BackColor = SystemColors.ControlLight
+        txtRAM3.BackColor = SystemColors.AppWorkspace
         txtRAM3.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
         txtRAM3.Location = New Point(209, 397)
         txtRAM3.Margin = New Padding(2)
@@ -579,7 +581,7 @@ Partial Class Infocreate
         ' 
         ' txtStorage1
         ' 
-        txtStorage1.BackColor = SystemColors.ControlLight
+        txtStorage1.BackColor = SystemColors.AppWorkspace
         txtStorage1.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
         txtStorage1.Location = New Point(209, 56)
         txtStorage1.Margin = New Padding(2)
@@ -600,7 +602,7 @@ Partial Class Infocreate
         ' 
         ' txtRAM1
         ' 
-        txtRAM1.BackColor = SystemColors.ControlLight
+        txtRAM1.BackColor = SystemColors.AppWorkspace
         txtRAM1.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
         txtRAM1.Location = New Point(209, 285)
         txtRAM1.Margin = New Padding(2)
@@ -673,7 +675,7 @@ Partial Class Infocreate
         ' 
         ' cmbStorageQty3
         ' 
-        cmbStorageQty3.BackColor = SystemColors.ControlLight
+        cmbStorageQty3.BackColor = SystemColors.AppWorkspace
         cmbStorageQty3.DropDownStyle = ComboBoxStyle.DropDownList
         cmbStorageQty3.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbStorageQty3.FormattingEnabled = True
@@ -813,7 +815,7 @@ Partial Class Infocreate
         GroupBox3.Controls.Add(txtMonitor)
         GroupBox3.Controls.Add(Label12)
         GroupBox3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        GroupBox3.ForeColor = Color.Black
+        GroupBox3.ForeColor = Color.White
         GroupBox3.Location = New Point(125, 902)
         GroupBox3.Margin = New Padding(2)
         GroupBox3.Name = "GroupBox3"
@@ -825,7 +827,7 @@ Partial Class Infocreate
         ' 
         ' txtMouse
         ' 
-        txtMouse.BackColor = SystemColors.ControlLight
+        txtMouse.BackColor = SystemColors.AppWorkspace
         txtMouse.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
         txtMouse.Location = New Point(209, 162)
         txtMouse.Margin = New Padding(2)
@@ -872,7 +874,7 @@ Partial Class Infocreate
         ' 
         ' txtMonitor
         ' 
-        txtMonitor.BackColor = SystemColors.ControlLight
+        txtMonitor.BackColor = SystemColors.AppWorkspace
         txtMonitor.Font = New Font("Segoe UI", 20F, FontStyle.Italic)
         txtMonitor.Location = New Point(209, 50)
         txtMonitor.Margin = New Padding(2)
@@ -894,21 +896,21 @@ Partial Class Infocreate
         Label12.Text = "MOUSE"
         Label12.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' ComboBox1
+        ' cblabnumber
         ' 
-        ComboBox1.DropDownStyle = ComboBoxStyle.DropDownList
-        ComboBox1.FlatStyle = FlatStyle.Popup
-        ComboBox1.Font = New Font("Segoe UI", 25F, FontStyle.Bold Or FontStyle.Italic)
-        ComboBox1.FormattingEnabled = True
-        ComboBox1.IntegralHeight = False
-        ComboBox1.ItemHeight = 45
-        ComboBox1.Items.AddRange(New Object() {"1", "2", "3"})
-        ComboBox1.Location = New Point(290, 1209)
-        ComboBox1.Margin = New Padding(2)
-        ComboBox1.MaxDropDownItems = 4
-        ComboBox1.Name = "ComboBox1"
-        ComboBox1.Size = New Size(188, 53)
-        ComboBox1.TabIndex = 36
+        cblabnumber.DropDownStyle = ComboBoxStyle.DropDownList
+        cblabnumber.FlatStyle = FlatStyle.Popup
+        cblabnumber.Font = New Font("Segoe UI", 25F, FontStyle.Bold Or FontStyle.Italic)
+        cblabnumber.FormattingEnabled = True
+        cblabnumber.IntegralHeight = False
+        cblabnumber.ItemHeight = 45
+        cblabnumber.Items.AddRange(New Object() {"1", "2", "3"})
+        cblabnumber.Location = New Point(290, 1152)
+        cblabnumber.Margin = New Padding(2)
+        cblabnumber.MaxDropDownItems = 4
+        cblabnumber.Name = "cblabnumber"
+        cblabnumber.Size = New Size(188, 53)
+        cblabnumber.TabIndex = 36
         ' 
         ' Btclear
         ' 
@@ -948,15 +950,16 @@ Partial Class Infocreate
         ' 
         ' pnlDetails
         ' 
-        pnlDetails.Controls.Add(Label4)
+        pnlDetails.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        pnlDetails.Controls.Add(lblmessage)
         pnlDetails.Controls.Add(GroupBox3)
         pnlDetails.Controls.Add(GroupBox1)
         pnlDetails.Controls.Add(GroupBox4)
-        pnlDetails.Controls.Add(Label5)
+        pnlDetails.Controls.Add(lblpcnumber)
         pnlDetails.Controls.Add(Label6)
         pnlDetails.Controls.Add(Label7)
         pnlDetails.Controls.Add(Btclear)
-        pnlDetails.Controls.Add(ComboBox1)
+        pnlDetails.Controls.Add(cblabnumber)
         pnlDetails.Controls.Add(Btnew)
         pnlDetails.Dock = DockStyle.Fill
         pnlDetails.Location = New Point(0, 90)
@@ -964,25 +967,37 @@ Partial Class Infocreate
         pnlDetails.Size = New Size(1633, 1297)
         pnlDetails.TabIndex = 144
         ' 
-        ' Label5
+        ' lblmessage
         ' 
-        Label5.BackColor = SystemColors.Window
-        Label5.Font = New Font("Segoe UI", 30F, FontStyle.Bold Or FontStyle.Italic)
-        Label5.ForeColor = Color.Black
-        Label5.Location = New Point(290, 1152)
-        Label5.Margin = New Padding(2, 0, 2, 0)
-        Label5.Name = "Label5"
-        Label5.Size = New Size(188, 52)
-        Label5.TabIndex = 73
-        Label5.Text = "#"
-        Label5.TextAlign = ContentAlignment.MiddleCenter
+        lblmessage.BackColor = SystemColors.Window
+        lblmessage.Font = New Font("Segoe UI", 20.25F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        lblmessage.ForeColor = Color.Black
+        lblmessage.Location = New Point(814, 1152)
+        lblmessage.Margin = New Padding(2, 0, 2, 0)
+        lblmessage.Name = "lblmessage"
+        lblmessage.Size = New Size(756, 110)
+        lblmessage.TabIndex = 143
+        lblmessage.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblpcnumber
+        ' 
+        lblpcnumber.BackColor = SystemColors.Window
+        lblpcnumber.Font = New Font("Segoe UI", 30F, FontStyle.Bold Or FontStyle.Italic)
+        lblpcnumber.ForeColor = Color.Black
+        lblpcnumber.Location = New Point(290, 1210)
+        lblpcnumber.Margin = New Padding(2, 0, 2, 0)
+        lblpcnumber.Name = "lblpcnumber"
+        lblpcnumber.Size = New Size(188, 52)
+        lblpcnumber.TabIndex = 73
+        lblpcnumber.Text = "#"
+        lblpcnumber.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' Label6
         ' 
         Label6.BackColor = Color.Gold
         Label6.Font = New Font("Segoe UI", 20.25F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label6.ForeColor = Color.Black
-        Label6.Location = New Point(64, 1152)
+        Label6.Location = New Point(64, 1210)
         Label6.Margin = New Padding(2, 0, 2, 0)
         Label6.Name = "Label6"
         Label6.Size = New Size(222, 52)
@@ -995,7 +1010,7 @@ Partial Class Infocreate
         Label7.BackColor = Color.Gold
         Label7.Font = New Font("Segoe UI", 20.25F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label7.ForeColor = Color.Black
-        Label7.Location = New Point(64, 1210)
+        Label7.Location = New Point(64, 1152)
         Label7.Margin = New Padding(2, 0, 2, 0)
         Label7.Name = "Label7"
         Label7.Size = New Size(222, 52)
@@ -1003,17 +1018,9 @@ Partial Class Infocreate
         Label7.Text = "LABORATORY"
         Label7.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label4
+        ' Timer1
         ' 
-        Label4.BackColor = SystemColors.Window
-        Label4.Font = New Font("Segoe UI", 20.25F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label4.ForeColor = Color.Black
-        Label4.Location = New Point(814, 1152)
-        Label4.Margin = New Padding(2, 0, 2, 0)
-        Label4.Name = "Label4"
-        Label4.Size = New Size(756, 110)
-        Label4.TabIndex = 143
-        Label4.TextAlign = ContentAlignment.MiddleCenter
+        Timer1.Interval = 3000
         ' 
         ' Infocreate
         ' 
@@ -1023,10 +1030,11 @@ Partial Class Infocreate
         ClientSize = New Size(1633, 1387)
         Controls.Add(pnlDetails)
         Controls.Add(pnlMenu)
+        FormBorderStyle = FormBorderStyle.Fixed3D
         Margin = New Padding(2)
         Name = "Infocreate"
         StartPosition = FormStartPosition.CenterScreen
-        Text = "Infocreate"
+        Text = "Universal University Computers Management - ADDING PAGE"
         CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         GroupBox4.ResumeLayout(False)
@@ -1100,13 +1108,14 @@ Partial Class Infocreate
     Friend WithEvents Label3 As Label
     Friend WithEvents txtMonitor As TextBox
     Friend WithEvents Label12 As Label
-    Friend WithEvents ComboBox1 As ComboBox
+    Friend WithEvents cblabnumber As ComboBox
     Friend WithEvents Btclear As Button
     Friend WithEvents MySqlCommand1 As MySql.Data.MySqlClient.MySqlCommand
     Friend WithEvents pnlMenu As Panel
     Friend WithEvents pnlDetails As Panel
     Friend WithEvents Label6 As Label
-    Friend WithEvents Label5 As Label
+    Friend WithEvents lblpcnumber As Label
     Friend WithEvents Label7 As Label
-    Friend WithEvents Label4 As Label
+    Friend WithEvents lblmessage As Label
+    Friend WithEvents Timer1 As Timer
 End Class

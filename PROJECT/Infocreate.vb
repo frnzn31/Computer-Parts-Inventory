@@ -1,6 +1,5 @@
 ﻿Public Class Infocreate
 
-
     Private Sub Btnew_Click(sender As Object, e As EventArgs) Handles Btnew.Click
         View.lblMotherboard.Text = txtMotherboard.Text
         View.lblCPU.Text = txtCPU.Text
@@ -32,8 +31,6 @@
         View.lblMonitor.Text = txtMonitor.Text
         View.lblKeyboard.Text = txtKeyboard.Text
         View.lblMouse.Text = txtMouse.Text
-
-
 
 
         txtMotherboard.Clear
@@ -68,7 +65,9 @@
 
 
 
-
+        lblmessage.Text = "COMPLETE ADD"
+        Timer1.Stop()
+        Timer1.Start()
 
 
 
@@ -130,6 +129,12 @@
         txtMonitor.Clear()
         txtKeyboard.Clear()
         txtMouse.Clear()
+    End Sub
+
+    Private Sub Timer1_Tick(sender As Object, e As EventArgs) Handles Timer1.Tick
+        lblmessage.Text = ""
+
+        Timer1.Stop()
     End Sub
 
 
