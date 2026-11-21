@@ -145,16 +145,15 @@ Partial Class Dasboard
         Label7.BackColor = SystemColors.GrayText
         Label7.Font = New Font("Calibri", 30F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label7.ForeColor = Color.LightGray
-        Label7.Location = New Point(-1, 0)
+        Label7.Location = New Point(0, 0)
         Label7.Name = "Label7"
-        Label7.Size = New Size(255, 1322)
+        Label7.Size = New Size(255, 1324)
         Label7.TabIndex = 116
         Label7.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' Dasboard
         ' 
-        AutoScaleDimensions = New SizeF(96F, 96F)
-        AutoScaleMode = AutoScaleMode.Dpi
+        AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
         ClientSize = New Size(1711, 1322)
         Controls.Add(Button6)

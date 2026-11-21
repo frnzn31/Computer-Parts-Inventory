@@ -39,10 +39,10 @@ Partial Class LogIn
         PictureBox1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
         PictureBox1.BackColor = SystemColors.GrayText
         PictureBox1.Image = My.Resources.Resources._1000008604
-        PictureBox1.Location = New Point(-256, -10)
+        PictureBox1.Location = New Point(-205, -8)
         PictureBox1.Margin = New Padding(2)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(804, 682)
+        PictureBox1.Size = New Size(643, 546)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox1.TabIndex = 0
         PictureBox1.TabStop = False
@@ -50,21 +50,21 @@ Partial Class LogIn
         ' txtusername
         ' 
         txtusername.Font = New Font("Segoe UI", 20F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        txtusername.Location = New Point(619, 284)
+        txtusername.Location = New Point(495, 227)
         txtusername.Margin = New Padding(2)
         txtusername.Multiline = True
         txtusername.Name = "txtusername"
-        txtusername.Size = New Size(390, 53)
+        txtusername.Size = New Size(313, 43)
         txtusername.TabIndex = 1
         ' 
         ' Label1
         ' 
         Label1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label1.ForeColor = Color.WhiteSmoke
-        Label1.Location = New Point(619, 238)
+        Label1.Location = New Point(495, 190)
         Label1.Margin = New Padding(2, 0, 2, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(166, 44)
+        Label1.Size = New Size(133, 35)
         Label1.TabIndex = 2
         Label1.Text = "USERNAME"
         Label1.TextAlign = ContentAlignment.BottomLeft
@@ -73,10 +73,10 @@ Partial Class LogIn
         ' 
         Label2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label2.ForeColor = Color.WhiteSmoke
-        Label2.Location = New Point(619, 343)
+        Label2.Location = New Point(495, 274)
         Label2.Margin = New Padding(2, 0, 2, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(176, 44)
+        Label2.Size = New Size(141, 35)
         Label2.TabIndex = 4
         Label2.Text = "PASSWORD"
         Label2.TextAlign = ContentAlignment.BottomLeft
@@ -84,21 +84,21 @@ Partial Class LogIn
         ' txtpassword
         ' 
         txtpassword.Font = New Font("Segoe UI", 20F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        txtpassword.Location = New Point(619, 392)
+        txtpassword.Location = New Point(495, 314)
         txtpassword.Margin = New Padding(2)
         txtpassword.Multiline = True
         txtpassword.Name = "txtpassword"
         txtpassword.PasswordChar = "*"c
-        txtpassword.Size = New Size(390, 53)
+        txtpassword.Size = New Size(313, 43)
         txtpassword.TabIndex = 3
         ' 
         ' Button1
         ' 
         Button1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Button1.Location = New Point(678, 490)
+        Button1.Location = New Point(542, 392)
         Button1.Margin = New Padding(2)
         Button1.Name = "Button1"
-        Button1.Size = New Size(279, 52)
+        Button1.Size = New Size(223, 42)
         Button1.TabIndex = 5
         Button1.Text = "LOG IN"
         Button1.UseVisualStyleBackColor = True
@@ -106,10 +106,10 @@ Partial Class LogIn
         ' PictureBox2
         ' 
         PictureBox2.Image = My.Resources.Resources._1000008605
-        PictureBox2.Location = New Point(619, 110)
+        PictureBox2.Location = New Point(495, 88)
         PictureBox2.Margin = New Padding(2)
         PictureBox2.Name = "PictureBox2"
-        PictureBox2.Size = New Size(389, 112)
+        PictureBox2.Size = New Size(311, 90)
         PictureBox2.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox2.TabIndex = 6
         PictureBox2.TabStop = False
@@ -118,22 +118,20 @@ Partial Class LogIn
         ' 
         Cbshowpass.AutoSize = True
         Cbshowpass.ForeColor = Color.WhiteSmoke
-        Cbshowpass.Location = New Point(931, 450)
+        Cbshowpass.Location = New Point(745, 360)
         Cbshowpass.Margin = New Padding(2)
         Cbshowpass.Name = "Cbshowpass"
-        Cbshowpass.Size = New Size(75, 24)
+        Cbshowpass.Size = New Size(61, 19)
         Cbshowpass.TabIndex = 7
         Cbshowpass.Text = "SHOW"
         Cbshowpass.UseVisualStyleBackColor = True
         ' 
         ' LogIn
         ' 
-        AutoScaleDimensions = New SizeF(120F, 120F)
-        AutoScaleMode = AutoScaleMode.Dpi
-        AutoSize = True
+        AutoScaleMode = AutoScaleMode.None
         AutoSizeMode = AutoSizeMode.GrowAndShrink
         BackColor = SystemColors.GrayText
-        ClientSize = New Size(1092, 682)
+        ClientSize = New Size(874, 546)
         Controls.Add(Cbshowpass)
         Controls.Add(PictureBox2)
         Controls.Add(Button1)

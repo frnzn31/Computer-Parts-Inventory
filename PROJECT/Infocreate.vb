@@ -36,48 +36,101 @@
 
 
 
-
-
-        txtMotherboard.Clear()
-        txtCPU.Clear()
-        txtGPU.Clear()
-        txtGPU.Clear()
+        txtMotherboard.Clear
+        txtCPU.Clear
+        txtGPU.Clear
+        txtPSU.Clear()
         txtChassis.Clear()
 
+        txtStorage1.Clear()
+        txtStorage2.Clear()
+        txtStorage3.Clear()
+        txtStorage4.Clear()
 
-        View.Show()
-        Me.Hide()
+        cmbStorageQty1.SelectedIndex = -1
+        cmbStorageQty2.SelectedIndex = -1
+        cmbStorageQty3.SelectedIndex = -1
+        cmbStorageQty4.SelectedIndex = -1
+
+        txtRAM1.Clear()
+        txtRAM2.Clear()
+        txtRAM3.Clear()
+        txtRAM4.Clear()
+
+        cmbRamQty1.SelectedIndex = -1
+        cmbRamQty2.SelectedIndex = -1
+        cmbRamQty3.SelectedIndex = -1
+        cmbRamQty4.SelectedIndex = -1
+
+        txtMonitor.Clear()
+        txtKeyboard.Clear()
+        txtMouse.Clear()
+
+
+
+
+
+
+
     End Sub
 
-    Private Sub txtChassis_TextChanged(sender As Object, e As EventArgs)
 
-    End Sub
 
-    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
         Dasboard.Show()
         Me.Hide()
 
     End Sub
 
-    Private Sub Button5_Click(sender As Object, e As EventArgs) Handles Button5.Click
+    Private Sub Button5_Click(sender As Object, e As EventArgs) Handles btnUpdate.Click
         Infoupdate.Show()
         Me.Hide()
 
     End Sub
 
-    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles Button6.Click
+    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles btnInventory.Click
         View.Show()
         Me.Hide()
 
     End Sub
 
-    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
+    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
         LogIn.Show()
         Me.Hide()
 
     End Sub
 
-    Private Sub Infocreate_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+    Private Sub Btclear_Click(sender As Object, e As EventArgs) Handles Btclear.Click
+        txtMotherboard.Clear()
+        txtCPU.Clear()
+        txtGPU.Clear()
+        txtPSU.Clear()
+        txtChassis.Clear()
 
+        txtStorage1.Clear()
+        txtStorage2.Clear()
+        txtStorage3.Clear()
+        txtStorage4.Clear()
+
+        cmbStorageQty1.SelectedIndex = -1
+        cmbStorageQty2.SelectedIndex = -1
+        cmbStorageQty3.SelectedIndex = -1
+        cmbStorageQty4.SelectedIndex = -1
+
+        txtRAM1.Clear()
+        txtRAM2.Clear()
+        txtRAM3.Clear()
+        txtRAM4.Clear()
+
+        cmbRamQty1.SelectedIndex = -1
+        cmbRamQty2.SelectedIndex = -1
+        cmbRamQty3.SelectedIndex = -1
+        cmbRamQty4.SelectedIndex = -1
+
+        txtMonitor.Clear()
+        txtKeyboard.Clear()
+        txtMouse.Clear()
     End Sub
+
+
 End Class

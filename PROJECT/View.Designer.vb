@@ -660,7 +660,7 @@ Partial Class View
         Label7.ForeColor = Color.LightGray
         Label7.Location = New Point(0, 0)
         Label7.Name = "Label7"
-        Label7.Size = New Size(255, 1320)
+        Label7.Size = New Size(255, 1324)
         Label7.TabIndex = 54
         Label7.TextAlign = ContentAlignment.MiddleCenter
         ' 
@@ -935,8 +935,7 @@ Partial Class View
         ' 
         ' View
         ' 
-        AutoScaleDimensions = New SizeF(96F, 96F)
-        AutoScaleMode = AutoScaleMode.Dpi
+        AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
         ClientSize = New Size(1707, 1318)
         Controls.Add(GroupBox4)
