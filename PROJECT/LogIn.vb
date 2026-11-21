@@ -1,46 +1,65 @@
-﻿Public Class LogIn
+﻿Imports System.Windows.Forms.VisualStyles.VisualStyleElement
+Imports MySql.Data.MySqlClient
+
+Public Class LogIn
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+        Dim uname As String = txtusername.Text.Trim()   
+        Dim pword As String = txtpassword.Text
 
-        Dim uname As String = "1"
-        Dim pword As String = "2"
-
-        If txtusername.Text = uname And txtpassword.Text = pword Then
-            Dasboard.Show()
-            Me.Hide()
-
-            txtusername.Clear()
-            txtpassword.Clear()
-
-        Else
-
-            If txtusername.Text = "" And txtpassword.Text = "" Then
-                MessageBox.Show("INPUT Username and Password")
-
-            ElseIf txtusername.Text = "" Then
-                MessageBox.Show("INPUT Username")
-
-            ElseIf txtpassword.Text = "" Then
-                MessageBox.Show("INPUT Password")
-
-            ElseIf txtusername.Text <> uname Then
-                MessageBox.Show("WRONG Username or Password")
-
-            ElseIf txtpassword.Text <> pword Then
-                MessageBox.Show("WRONG Password")
-
-            End If
-
+        If uname = "" And pword = "" Then
+            MessageBox.Show("Input Username and Password")
+            txtusername.Focus()
+            Return
+        ElseIf uname = "" Then
+            MessageBox.Show("Input Username")
+            txtusername.Focus()
+            Return
+        ElseIf pword = "" Then
+            MessageBox.Show("Input Password")
+            txtpassword.Focus()
+            Return
         End If
 
+        Dim query As String = "SELECT password FROM admin_tbl WHERE username = @username LIMIT 1"
+
+        Try
+            openCon()
+
+            cmd = New MySqlCommand(query, con)
+            cmd.Parameters.Add("@username", MySqlDbType.VarChar).Value = txtusername.Text
+
+            Dim result = cmd.ExecuteScalar()
+
+            If result Is Nothing Then
+                MessageBox.Show("Invalid Username")
+                txtpassword.Clear()
+                txtusername.Focus()
+
+            ElseIf result.ToString() = pword Then
+                Dasboard.Show()
+                Me.Hide()
+                txtusername.Clear()
+                txtpassword.Clear()
+                Cbshowpass.Checked = False
+
+            Else
+                MessageBox.Show("Invalid Password")
+                txtpassword.Clear()
+                txtpassword.Focus()
+            End If
+
+        Catch ex As Exception
+            MessageBox.Show("Error: " & ex.Message)
+        Finally
+            closeCon()
+        End Try
     End Sub
 
     Private Sub Cbshowpass_CheckedChanged(sender As Object, e As EventArgs) Handles Cbshowpass.CheckedChanged
-        If (Cbshowpass.Checked) Then
-            txtpassword.PasswordChar = ""
-
+        If Cbshowpass.Checked Then
+            txtpassword.PasswordChar = ControlChars.NullChar
         Else
             txtpassword.PasswordChar = "*"
-
         End If
     End Sub
 End Class
