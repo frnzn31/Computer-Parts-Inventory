@@ -3,26 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
@@ -35,12 +15,32 @@
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:view.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\db.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
@@ -54,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
@@ -71,7 +71,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "LogIn.vb",
               "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb",
               "RelativeDocumentMoniker": "LogIn.vb",
@@ -80,11 +80,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-18T17:43:44.366Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "LogIn.vb [Design]",
               "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb",
               "RelativeDocumentMoniker": "LogIn.vb",
@@ -97,20 +98,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 2,
               "Title": "Dasboard.vb",
               "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
               "RelativeDocumentMoniker": "Dasboard.vb",
               "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
               "RelativeToolTip": "Dasboard.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T13:59:59.812Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Dasboard.vb [Design]",
               "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
               "RelativeDocumentMoniker": "Dasboard.vb",
@@ -123,25 +125,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "View.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\View.vb",
-              "RelativeDocumentMoniker": "View.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\View.vb",
-              "RelativeToolTip": "View.vb",
-              "ViewState": "AgIAABYAAAAAAAAAAAAtwDsAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Inventory.vb",
+              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
+              "RelativeDocumentMoniker": "Inventory.vb",
+              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
+              "RelativeToolTip": "Inventory.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:19.24Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "View.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\View.vb",
-              "RelativeDocumentMoniker": "View.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\View.vb [Design]",
-              "RelativeToolTip": "View.vb [Design]",
+              "Title": "Inventory.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
+              "RelativeDocumentMoniker": "Inventory.vb",
+              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb [Design]",
+              "RelativeToolTip": "Inventory.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:16.953Z",
               "IsPinned": true,
@@ -149,13 +152,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Infoupdate.vb",
               "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
               "RelativeDocumentMoniker": "Infoupdate.vb",
               "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
               "RelativeToolTip": "Infoupdate.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwBQAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:41.481Z",
               "IsPinned": true,
@@ -163,7 +166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "Infoupdate.vb [Design]",
               "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
               "RelativeDocumentMoniker": "Infoupdate.vb",
@@ -176,13 +179,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 6,
               "Title": "Infocreate.vb",
               "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb",
               "RelativeDocumentMoniker": "Infocreate.vb",
               "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb",
               "RelativeToolTip": "Infocreate.vb",
-              "ViewState": "AgIAAGgAAAAAAAAAAAAWwIsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAuwCAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:01:11.969Z",
               "IsPinned": true,
@@ -190,7 +193,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "Infocreate.vb [Design]",
               "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb",
               "RelativeDocumentMoniker": "Infocreate.vb",

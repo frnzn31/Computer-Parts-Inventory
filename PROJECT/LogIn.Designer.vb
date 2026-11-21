@@ -42,7 +42,7 @@ Partial Class LogIn
         PictureBox1.Location = New Point(-205, -8)
         PictureBox1.Margin = New Padding(2)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(643, 546)
+        PictureBox1.Size = New Size(643, 560)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox1.TabIndex = 0
         PictureBox1.TabStop = False

@@ -1,4 +1,4 @@
-﻿Public Class View
+﻿Public Class Inventory
 
     Private Sub btupdate_Click(sender As Object, e As EventArgs) Handles btupdate.Click
 

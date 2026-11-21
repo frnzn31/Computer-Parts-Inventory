@@ -1,6 +1,6 @@
 ﻿Public Class Dasboard
     Private Sub btnInventory_Click(sender As Object, e As EventArgs) Handles btnInventory.Click
-        View.Show()
+        Inventory.Show()
         Me.Hide()
 
     End Sub
@@ -24,7 +24,7 @@
     End Sub
 
     Private Sub Dasboard_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        View.Hide()
+        Inventory.Hide()
         Infoupdate.Hide()
         Infocreate.Hide()
 

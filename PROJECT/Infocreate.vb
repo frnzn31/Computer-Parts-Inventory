@@ -1,36 +1,36 @@
 ﻿Public Class Infocreate
 
     Private Sub Btnew_Click(sender As Object, e As EventArgs) Handles Btnew.Click
-        View.lblMotherboard.Text = txtMotherboard.Text
-        View.lblCPU.Text = txtCPU.Text
-        View.lblGPU.Text = txtGPU.Text
-        View.lblPSU.Text = txtPSU.Text
-        View.lblChassis.Text = txtChassis.Text
+        Inventory.lblMotherboard.Text = txtMotherboard.Text
+        Inventory.lblCPU.Text = txtCPU.Text
+        Inventory.lblGPU.Text = txtGPU.Text
+        Inventory.lblPSU.Text = txtPSU.Text
+        Inventory.lblChassis.Text = txtChassis.Text
 
-        View.lblStorage1.Text = txtStorage1.Text
-        View.lblStorage2.Text = txtStorage2.Text
-        View.lblStorage3.Text = txtStorage3.Text
-        View.lblStorage4.Text = txtStorage4.Text
+        Inventory.lblStorage1.Text = txtStorage1.Text
+        Inventory.lblStorage2.Text = txtStorage2.Text
+        Inventory.lblStorage3.Text = txtStorage3.Text
+        Inventory.lblStorage4.Text = txtStorage4.Text
 
-        View.lblStorageQty1.Text = cmbStorageQty1.Text
-        View.lblStorageQty2.Text = cmbStorageQty2.Text
-        View.lblStorageQty3.Text = cmbStorageQty3.Text
-        View.lblStorageQty4.Text = cmbStorageQty4.Text
+        Inventory.lblStorageQty1.Text = cmbStorageQty1.Text
+        Inventory.lblStorageQty2.Text = cmbStorageQty2.Text
+        Inventory.lblStorageQty3.Text = cmbStorageQty3.Text
+        Inventory.lblStorageQty4.Text = cmbStorageQty4.Text
 
-        View.lblRAM1.Text = txtRAM1.Text
-        View.lblRAM2.Text = txtRAM2.Text
-        View.lblRAM3.Text = txtRAM3.Text
-        View.lblRAM4.Text = txtRAM4.Text
+        Inventory.lblRAM1.Text = txtRAM1.Text
+        Inventory.lblRAM2.Text = txtRAM2.Text
+        Inventory.lblRAM3.Text = txtRAM3.Text
+        Inventory.lblRAM4.Text = txtRAM4.Text
 
-        View.lblRamQty1.Text = cmbRamQty1.Text
-        View.lblRamQty2.Text = cmbRamQty2.Text
-        View.lblRamQty3.Text = cmbRamQty3.Text
-        View.lblRamQty4.Text = cmbRamQty4.Text
+        Inventory.lblRamQty1.Text = cmbRamQty1.Text
+        Inventory.lblRamQty2.Text = cmbRamQty2.Text
+        Inventory.lblRamQty3.Text = cmbRamQty3.Text
+        Inventory.lblRamQty4.Text = cmbRamQty4.Text
 
 
-        View.lblMonitor.Text = txtMonitor.Text
-        View.lblKeyboard.Text = txtKeyboard.Text
-        View.lblMouse.Text = txtMouse.Text
+        Inventory.lblMonitor.Text = txtMonitor.Text
+        Inventory.lblKeyboard.Text = txtKeyboard.Text
+        Inventory.lblMouse.Text = txtMouse.Text
 
 
         txtMotherboard.Clear
@@ -88,7 +88,7 @@
     End Sub
 
     Private Sub Button6_Click(sender As Object, e As EventArgs) Handles btnInventory.Click
-        View.Show()
+        Inventory.Show()
         Me.Hide()
 
     End Sub
