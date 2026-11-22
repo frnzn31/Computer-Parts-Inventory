@@ -1,50 +1,50 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\",
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\db.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:db.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\rodel\\documents\\github\\computer-parts-inventory\\project\\db.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:db.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\users\\asus\\documents\\github\\computer-parts-inventory\\project\\inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,154 +54,164 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 0,
               "Title": "DB.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\DB.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\DB.vb",
               "RelativeDocumentMoniker": "DB.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\DB.vb",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\DB.vb",
               "RelativeToolTip": "DB.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T05:12:17.592Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 1,
               "Title": "LogIn.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb",
               "RelativeDocumentMoniker": "LogIn.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb",
               "RelativeToolTip": "LogIn.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBsAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-18T17:43:44.366Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 2,
               "Title": "LogIn.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb",
               "RelativeDocumentMoniker": "LogIn.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb [Design]",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb [Design]",
               "RelativeToolTip": "LogIn.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-20T18:34:39.209Z",
               "IsPinned": true,
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "Dasboard.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
               "RelativeDocumentMoniker": "Dasboard.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
               "RelativeToolTip": "Dasboard.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwBoAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T13:59:59.812Z",
               "IsPinned": true,
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "Dasboard.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
               "RelativeDocumentMoniker": "Dasboard.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb [Design]",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb [Design]",
               "RelativeToolTip": "Dasboard.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T13:59:47.857Z",
               "IsPinned": true,
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "Inventory.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
               "RelativeDocumentMoniker": "Inventory.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
               "RelativeToolTip": "Inventory.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:19.24Z",
               "IsPinned": true,
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Inventory.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
               "RelativeDocumentMoniker": "Inventory.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb [Design]",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb [Design]",
               "RelativeToolTip": "Inventory.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:16.953Z",
               "IsPinned": true,
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Infoupdate.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
               "RelativeDocumentMoniker": "Infoupdate.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
               "RelativeToolTip": "Infoupdate.vb",
               "ViewState": "AgIAACAAAAAAAAAAAAAlwEMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:41.481Z",
               "IsPinned": true,
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Infoupdate.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
               "RelativeDocumentMoniker": "Infoupdate.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb [Design]",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb [Design]",
               "RelativeToolTip": "Infoupdate.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:39.095Z",
               "IsPinned": true,
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "Infocreate.vb",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb",
               "RelativeDocumentMoniker": "Infocreate.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb",
               "RelativeToolTip": "Infocreate.vb",
               "ViewState": "AgIAAF8AAAAAAAAAAAAIwIYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:01:11.969Z",
               "IsPinned": true,
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Infocreate.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb",
               "RelativeDocumentMoniker": "Infocreate.vb",
-              "ToolTip": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb [Design]",
+              "ToolTip": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\Infocreate.vb [Design]",
               "RelativeToolTip": "Infocreate.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:01:08.832Z",
               "IsPinned": true,
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Bookmark",
@@ -209,15 +219,19 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             }
           ]
         }

@@ -294,24 +294,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Rodel\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\ASUS\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\PROJECT.vbproj",
+      "projectUniqueName": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\PROJECT.vbproj",
       "projectName": "PROJECT",
-      "projectPath": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\PROJECT.vbproj",
-      "packagesPath": "C:\\Users\\Rodel\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Rodel\\Documents\\GitHub\\Computer-Parts-Inventory\\PROJECT\\obj\\",
+      "projectPath": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\PROJECT.vbproj",
+      "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\ASUS\\Documents\\Github\\Computer-Parts-Inventory\\PROJECT\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\Rodel\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -338,7 +333,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.400"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net10.0-windows": {
@@ -369,7 +364,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -662,5 +657,13 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json."
+    }
+  ]
 }

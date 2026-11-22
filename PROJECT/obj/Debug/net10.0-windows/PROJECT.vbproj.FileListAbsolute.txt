@@ -54,7 +54,6 @@ C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Infoupdate.resources
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.LogIn.resources
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Resources.resources
-C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.View.resources
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.GenerateResource.cache
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.AssemblyInfoInputs.cache
@@ -94,3 +93,4 @@ C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\bin\Debug\net10
 C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
 C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.AssemblyReference.cache
 C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Inventory.resources
+C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Inventory.resources
