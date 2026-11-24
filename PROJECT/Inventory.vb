@@ -369,4 +369,6 @@ Public Class Inventory
         Me.Hide()
 
     End Sub
+
+
 End Class
