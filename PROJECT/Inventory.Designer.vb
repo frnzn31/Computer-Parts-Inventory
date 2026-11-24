@@ -1157,11 +1157,8 @@ Partial Class Inventory
         pnlMenu.Dock = DockStyle.Top
         pnlMenu.Location = New Point(0, 0)
         pnlMenu.Name = "pnlMenu"
-<<<<<<< Updated upstream
         pnlMenu.Size = New Size(1423, 84)
-=======
         pnlMenu.Size = New Size(1629, 90)
->>>>>>> Stashed changes
         pnlMenu.TabIndex = 145
         ' 
         ' btnCreate
@@ -1269,11 +1266,8 @@ Partial Class Inventory
         Panel1.Dock = DockStyle.Fill
         Panel1.Location = New Point(0, 90)
         Panel1.Name = "Panel1"
-<<<<<<< Updated upstream
         Panel1.Size = New Size(1423, 863)
-=======
         Panel1.Size = New Size(1629, 971)
->>>>>>> Stashed changes
         Panel1.TabIndex = 146
         ' 
         ' cbcomputernumber
@@ -1338,11 +1332,8 @@ Partial Class Inventory
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-<<<<<<< Updated upstream
         ClientSize = New Size(1423, 947)
-=======
         ClientSize = New Size(1629, 1061)
->>>>>>> Stashed changes
         Controls.Add(Panel1)
         Controls.Add(pnlMenu)
         FormBorderStyle = FormBorderStyle.FixedSingle
