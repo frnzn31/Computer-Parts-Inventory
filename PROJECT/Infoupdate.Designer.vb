@@ -44,6 +44,30 @@ Partial Class Infoupdate
         txtMonitor = New TextBox()
         Label12 = New Label()
         GroupBox1 = New GroupBox()
+        lblStorageCapacityCaption1 = New Label()
+        cmbStorageCapacity1 = New ComboBox()
+        lblStorageCapacityCaption2 = New Label()
+        cmbStorageCapacity2 = New ComboBox()
+        lblStorageCapacityCaption3 = New Label()
+        cmbStorageCapacity3 = New ComboBox()
+        lblStorageCapacityCaption4 = New Label()
+        cmbStorageCapacity4 = New ComboBox()
+        lblRamCapacityCaption1 = New Label()
+        cmbRamCapacity1 = New ComboBox()
+        lblRamCapacityCaption2 = New Label()
+        cmbRamCapacity2 = New ComboBox()
+        lblRamCapacityCaption3 = New Label()
+        cmbRamCapacity3 = New ComboBox()
+        lblRamCapacityCaption4 = New Label()
+        cmbRamCapacity4 = New ComboBox()
+        lblStorageDriveTypeCaption1 = New Label()
+        cmbStorageDriveType1 = New ComboBox()
+        lblStorageDriveTypeCaption2 = New Label()
+        cmbStorageDriveType2 = New ComboBox()
+        lblStorageDriveTypeCaption3 = New Label()
+        cmbStorageDriveType3 = New ComboBox()
+        lblStorageDriveTypeCaption4 = New Label()
+        cmbStorageDriveType4 = New ComboBox()
         cmbRamQty4 = New ComboBox()
         cmbRamQty2 = New ComboBox()
         cmbRamQty1 = New ComboBox()
@@ -237,7 +261,7 @@ Partial Class Infoupdate
         pnlDetails.Dock = DockStyle.Fill
         pnlDetails.Location = New Point(0, 90)
         pnlDetails.Name = "pnlDetails"
-        pnlDetails.Size = New Size(1633, 960)
+        pnlDetails.Size = New Size(1633, 971)
         pnlDetails.TabIndex = 145
         ' 
         ' cbcomputernumber
@@ -392,6 +416,30 @@ Partial Class Infoupdate
         GroupBox1.Controls.Add(Label27)
         GroupBox1.Controls.Add(Label28)
         GroupBox1.Controls.Add(Label29)
+        GroupBox1.Controls.Add(lblStorageCapacityCaption1)
+        GroupBox1.Controls.Add(cmbStorageCapacity1)
+        GroupBox1.Controls.Add(lblStorageCapacityCaption2)
+        GroupBox1.Controls.Add(cmbStorageCapacity2)
+        GroupBox1.Controls.Add(lblStorageCapacityCaption3)
+        GroupBox1.Controls.Add(cmbStorageCapacity3)
+        GroupBox1.Controls.Add(lblStorageCapacityCaption4)
+        GroupBox1.Controls.Add(cmbStorageCapacity4)
+        GroupBox1.Controls.Add(lblRamCapacityCaption1)
+        GroupBox1.Controls.Add(cmbRamCapacity1)
+        GroupBox1.Controls.Add(lblRamCapacityCaption2)
+        GroupBox1.Controls.Add(cmbRamCapacity2)
+        GroupBox1.Controls.Add(lblRamCapacityCaption3)
+        GroupBox1.Controls.Add(cmbRamCapacity3)
+        GroupBox1.Controls.Add(lblRamCapacityCaption4)
+        GroupBox1.Controls.Add(cmbRamCapacity4)
+        GroupBox1.Controls.Add(lblStorageDriveTypeCaption1)
+        GroupBox1.Controls.Add(cmbStorageDriveType1)
+        GroupBox1.Controls.Add(lblStorageDriveTypeCaption2)
+        GroupBox1.Controls.Add(cmbStorageDriveType2)
+        GroupBox1.Controls.Add(lblStorageDriveTypeCaption3)
+        GroupBox1.Controls.Add(cmbStorageDriveType3)
+        GroupBox1.Controls.Add(lblStorageDriveTypeCaption4)
+        GroupBox1.Controls.Add(cmbStorageDriveType4)
         GroupBox1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         GroupBox1.ForeColor = Color.White
         GroupBox1.Location = New Point(125, 373)
@@ -500,7 +548,7 @@ Partial Class Infoupdate
         txtStorage3.Margin = New Padding(2)
         txtStorage3.Multiline = True
         txtStorage3.Name = "txtStorage3"
-        txtStorage3.Size = New Size(846, 46)
+        txtStorage3.Size = New Size(340, 46)
         txtStorage3.TabIndex = 128
         ' 
         ' Label23
@@ -537,7 +585,7 @@ Partial Class Infoupdate
         txtRAM3.Margin = New Padding(2)
         txtRAM3.Multiline = True
         txtRAM3.Name = "txtRAM3"
-        txtRAM3.Size = New Size(846, 46)
+        txtRAM3.Size = New Size(530, 46)
         txtRAM3.TabIndex = 108
         ' 
         ' txtRAM4
@@ -547,7 +595,7 @@ Partial Class Infoupdate
         txtRAM4.Margin = New Padding(2)
         txtRAM4.Multiline = True
         txtRAM4.Name = "txtRAM4"
-        txtRAM4.Size = New Size(846, 46)
+        txtRAM4.Size = New Size(530, 46)
         txtRAM4.TabIndex = 109
         ' 
         ' cmbStorageQty4
@@ -572,7 +620,7 @@ Partial Class Infoupdate
         txtRAM2.Margin = New Padding(2)
         txtRAM2.Multiline = True
         txtRAM2.Name = "txtRAM2"
-        txtRAM2.Size = New Size(846, 46)
+        txtRAM2.Size = New Size(530, 46)
         txtRAM2.TabIndex = 107
         ' 
         ' cmbStorageQty2
@@ -598,7 +646,7 @@ Partial Class Infoupdate
         txtStorage1.Margin = New Padding(2)
         txtStorage1.Multiline = True
         txtStorage1.Name = "txtStorage1"
-        txtStorage1.Size = New Size(846, 46)
+        txtStorage1.Size = New Size(340, 46)
         txtStorage1.TabIndex = 126
         ' 
         ' txtStorage2
@@ -608,7 +656,7 @@ Partial Class Infoupdate
         txtStorage2.Margin = New Padding(2)
         txtStorage2.Multiline = True
         txtStorage2.Name = "txtStorage2"
-        txtStorage2.Size = New Size(846, 46)
+        txtStorage2.Size = New Size(340, 46)
         txtStorage2.TabIndex = 127
         ' 
         ' txtRAM1
@@ -619,7 +667,7 @@ Partial Class Infoupdate
         txtRAM1.Margin = New Padding(2)
         txtRAM1.Multiline = True
         txtRAM1.Name = "txtRAM1"
-        txtRAM1.Size = New Size(846, 46)
+        txtRAM1.Size = New Size(530, 46)
         txtRAM1.TabIndex = 106
         ' 
         ' Label21
@@ -642,7 +690,7 @@ Partial Class Infoupdate
         txtStorage4.Margin = New Padding(2)
         txtStorage4.Multiline = True
         txtStorage4.Name = "txtStorage4"
-        txtStorage4.Size = New Size(846, 46)
+        txtStorage4.Size = New Size(340, 46)
         txtStorage4.TabIndex = 129
         ' 
         ' Label20
@@ -1013,6 +1061,318 @@ Partial Class Infoupdate
         cblabnumber.Size = New Size(188, 53)
         cblabnumber.TabIndex = 36
         ' 
+        ' lblStorageCapacityCaption1
+        ' 
+        lblStorageCapacityCaption1.BackColor = Color.Gold
+        lblStorageCapacityCaption1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption1.ForeColor = Color.Black
+        lblStorageCapacityCaption1.Location = New Point(770, 56)
+        lblStorageCapacityCaption1.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption1.Name = "lblStorageCapacityCaption1"
+        lblStorageCapacityCaption1.Size = New Size(120, 46)
+        lblStorageCapacityCaption1.TabIndex = 200
+        lblStorageCapacityCaption1.Text = "Capacity"
+        lblStorageCapacityCaption1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageCapacity1
+        ' 
+        cmbStorageCapacity1.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageCapacity1.FlatStyle = FlatStyle.Popup
+        cmbStorageCapacity1.Font = New Font("Segoe UI", 16F)
+        cmbStorageCapacity1.FormattingEnabled = True
+        cmbStorageCapacity1.Items.AddRange(New Object() {"128 GB", "256 GB", "512 GB", "1 TB", "2 TB", "4 TB", "8 TB"})
+        cmbStorageCapacity1.Location = New Point(899, 56)
+        cmbStorageCapacity1.Margin = New Padding(2)
+        cmbStorageCapacity1.Name = "cmbStorageCapacity1"
+        cmbStorageCapacity1.Size = New Size(150, 44)
+        cmbStorageCapacity1.TabIndex = 201
+        ' 
+        ' lblStorageCapacityCaption2
+        ' 
+        lblStorageCapacityCaption2.BackColor = Color.Gold
+        lblStorageCapacityCaption2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption2.ForeColor = Color.Black
+        lblStorageCapacityCaption2.Location = New Point(770, 112)
+        lblStorageCapacityCaption2.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption2.Name = "lblStorageCapacityCaption2"
+        lblStorageCapacityCaption2.Size = New Size(120, 46)
+        lblStorageCapacityCaption2.TabIndex = 202
+        lblStorageCapacityCaption2.Text = "Capacity"
+        lblStorageCapacityCaption2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageCapacity2
+        ' 
+        cmbStorageCapacity2.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageCapacity2.FlatStyle = FlatStyle.Popup
+        cmbStorageCapacity2.Font = New Font("Segoe UI", 16F)
+        cmbStorageCapacity2.FormattingEnabled = True
+        cmbStorageCapacity2.Items.AddRange(New Object() {"128 GB", "256 GB", "512 GB", "1 TB", "2 TB", "4 TB", "8 TB"})
+        cmbStorageCapacity2.Location = New Point(899, 112)
+        cmbStorageCapacity2.Margin = New Padding(2)
+        cmbStorageCapacity2.Name = "cmbStorageCapacity2"
+        cmbStorageCapacity2.Size = New Size(150, 44)
+        cmbStorageCapacity2.TabIndex = 203
+        ' 
+        ' lblStorageCapacityCaption3
+        ' 
+        lblStorageCapacityCaption3.BackColor = Color.Gold
+        lblStorageCapacityCaption3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption3.ForeColor = Color.Black
+        lblStorageCapacityCaption3.Location = New Point(770, 168)
+        lblStorageCapacityCaption3.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption3.Name = "lblStorageCapacityCaption3"
+        lblStorageCapacityCaption3.Size = New Size(120, 46)
+        lblStorageCapacityCaption3.TabIndex = 204
+        lblStorageCapacityCaption3.Text = "Capacity"
+        lblStorageCapacityCaption3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageCapacity3
+        ' 
+        cmbStorageCapacity3.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageCapacity3.FlatStyle = FlatStyle.Popup
+        cmbStorageCapacity3.Font = New Font("Segoe UI", 16F)
+        cmbStorageCapacity3.FormattingEnabled = True
+        cmbStorageCapacity3.Items.AddRange(New Object() {"128 GB", "256 GB", "512 GB", "1 TB", "2 TB", "4 TB", "8 TB"})
+        cmbStorageCapacity3.Location = New Point(899, 168)
+        cmbStorageCapacity3.Margin = New Padding(2)
+        cmbStorageCapacity3.Name = "cmbStorageCapacity3"
+        cmbStorageCapacity3.Size = New Size(150, 44)
+        cmbStorageCapacity3.TabIndex = 205
+        ' 
+        ' lblStorageCapacityCaption4
+        ' 
+        lblStorageCapacityCaption4.BackColor = Color.Gold
+        lblStorageCapacityCaption4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption4.ForeColor = Color.Black
+        lblStorageCapacityCaption4.Location = New Point(770, 224)
+        lblStorageCapacityCaption4.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption4.Name = "lblStorageCapacityCaption4"
+        lblStorageCapacityCaption4.Size = New Size(120, 46)
+        lblStorageCapacityCaption4.TabIndex = 206
+        lblStorageCapacityCaption4.Text = "Capacity"
+        lblStorageCapacityCaption4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageCapacity4
+        ' 
+        cmbStorageCapacity4.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageCapacity4.FlatStyle = FlatStyle.Popup
+        cmbStorageCapacity4.Font = New Font("Segoe UI", 16F)
+        cmbStorageCapacity4.FormattingEnabled = True
+        cmbStorageCapacity4.Items.AddRange(New Object() {"128 GB", "256 GB", "512 GB", "1 TB", "2 TB", "4 TB", "8 TB"})
+        cmbStorageCapacity4.Location = New Point(899, 224)
+        cmbStorageCapacity4.Margin = New Padding(2)
+        cmbStorageCapacity4.Name = "cmbStorageCapacity4"
+        cmbStorageCapacity4.Size = New Size(150, 44)
+        cmbStorageCapacity4.TabIndex = 207
+        ' 
+        ' lblRamCapacityCaption1
+        ' 
+        lblRamCapacityCaption1.BackColor = Color.Gold
+        lblRamCapacityCaption1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption1.ForeColor = Color.Black
+        lblRamCapacityCaption1.Location = New Point(754, 285)
+        lblRamCapacityCaption1.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption1.Name = "lblRamCapacityCaption1"
+        lblRamCapacityCaption1.Size = New Size(140, 46)
+        lblRamCapacityCaption1.TabIndex = 208
+        lblRamCapacityCaption1.Text = "Capacity"
+        lblRamCapacityCaption1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbRamCapacity1
+        ' 
+        cmbRamCapacity1.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamCapacity1.FlatStyle = FlatStyle.Popup
+        cmbRamCapacity1.Font = New Font("Segoe UI", 16F)
+        cmbRamCapacity1.FormattingEnabled = True
+        cmbRamCapacity1.Items.AddRange(New Object() {"2 GB", "4 GB", "8 GB", "16 GB", "32 GB", "64 GB", "128 GB"})
+        cmbRamCapacity1.Location = New Point(899, 285)
+        cmbRamCapacity1.Margin = New Padding(2)
+        cmbRamCapacity1.Name = "cmbRamCapacity1"
+        cmbRamCapacity1.Size = New Size(150, 44)
+        cmbRamCapacity1.TabIndex = 209
+        ' 
+        ' lblRamCapacityCaption2
+        ' 
+        lblRamCapacityCaption2.BackColor = Color.Gold
+        lblRamCapacityCaption2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption2.ForeColor = Color.Black
+        lblRamCapacityCaption2.Location = New Point(754, 341)
+        lblRamCapacityCaption2.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption2.Name = "lblRamCapacityCaption2"
+        lblRamCapacityCaption2.Size = New Size(140, 46)
+        lblRamCapacityCaption2.TabIndex = 210
+        lblRamCapacityCaption2.Text = "Capacity"
+        lblRamCapacityCaption2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbRamCapacity2
+        ' 
+        cmbRamCapacity2.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamCapacity2.FlatStyle = FlatStyle.Popup
+        cmbRamCapacity2.Font = New Font("Segoe UI", 16F)
+        cmbRamCapacity2.FormattingEnabled = True
+        cmbRamCapacity2.Items.AddRange(New Object() {"2 GB", "4 GB", "8 GB", "16 GB", "32 GB", "64 GB", "128 GB"})
+        cmbRamCapacity2.Location = New Point(899, 341)
+        cmbRamCapacity2.Margin = New Padding(2)
+        cmbRamCapacity2.Name = "cmbRamCapacity2"
+        cmbRamCapacity2.Size = New Size(150, 44)
+        cmbRamCapacity2.TabIndex = 211
+        ' 
+        ' lblRamCapacityCaption3
+        ' 
+        lblRamCapacityCaption3.BackColor = Color.Gold
+        lblRamCapacityCaption3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption3.ForeColor = Color.Black
+        lblRamCapacityCaption3.Location = New Point(754, 397)
+        lblRamCapacityCaption3.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption3.Name = "lblRamCapacityCaption3"
+        lblRamCapacityCaption3.Size = New Size(140, 46)
+        lblRamCapacityCaption3.TabIndex = 212
+        lblRamCapacityCaption3.Text = "Capacity"
+        lblRamCapacityCaption3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbRamCapacity3
+        ' 
+        cmbRamCapacity3.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamCapacity3.FlatStyle = FlatStyle.Popup
+        cmbRamCapacity3.Font = New Font("Segoe UI", 16F)
+        cmbRamCapacity3.FormattingEnabled = True
+        cmbRamCapacity3.Items.AddRange(New Object() {"2 GB", "4 GB", "8 GB", "16 GB", "32 GB", "64 GB", "128 GB"})
+        cmbRamCapacity3.Location = New Point(899, 397)
+        cmbRamCapacity3.Margin = New Padding(2)
+        cmbRamCapacity3.Name = "cmbRamCapacity3"
+        cmbRamCapacity3.Size = New Size(150, 44)
+        cmbRamCapacity3.TabIndex = 213
+        ' 
+        ' lblRamCapacityCaption4
+        ' 
+        lblRamCapacityCaption4.BackColor = Color.Gold
+        lblRamCapacityCaption4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption4.ForeColor = Color.Black
+        lblRamCapacityCaption4.Location = New Point(754, 453)
+        lblRamCapacityCaption4.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption4.Name = "lblRamCapacityCaption4"
+        lblRamCapacityCaption4.Size = New Size(140, 46)
+        lblRamCapacityCaption4.TabIndex = 214
+        lblRamCapacityCaption4.Text = "Capacity"
+        lblRamCapacityCaption4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbRamCapacity4
+        ' 
+        cmbRamCapacity4.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbRamCapacity4.FlatStyle = FlatStyle.Popup
+        cmbRamCapacity4.Font = New Font("Segoe UI", 16F)
+        cmbRamCapacity4.FormattingEnabled = True
+        cmbRamCapacity4.Items.AddRange(New Object() {"2 GB", "4 GB", "8 GB", "16 GB", "32 GB", "64 GB", "128 GB"})
+        cmbRamCapacity4.Location = New Point(899, 453)
+        cmbRamCapacity4.Margin = New Padding(2)
+        cmbRamCapacity4.Name = "cmbRamCapacity4"
+        cmbRamCapacity4.Size = New Size(150, 44)
+        cmbRamCapacity4.TabIndex = 215
+        ' 
+        ' lblStorageDriveTypeCaption1
+        ' 
+        lblStorageDriveTypeCaption1.BackColor = Color.Gold
+        lblStorageDriveTypeCaption1.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption1.ForeColor = Color.Black
+        lblStorageDriveTypeCaption1.Location = New Point(558, 56)
+        lblStorageDriveTypeCaption1.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveTypeCaption1.Name = "lblStorageDriveTypeCaption1"
+        lblStorageDriveTypeCaption1.Size = New Size(100, 46)
+        lblStorageDriveTypeCaption1.TabIndex = 216
+        lblStorageDriveTypeCaption1.Text = "DRIVE TYPE"
+        lblStorageDriveTypeCaption1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageDriveType1
+        ' 
+        cmbStorageDriveType1.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageDriveType1.FlatStyle = FlatStyle.Popup
+        cmbStorageDriveType1.Font = New Font("Segoe UI", 16F)
+        cmbStorageDriveType1.FormattingEnabled = True
+        cmbStorageDriveType1.Items.AddRange(New Object() {"SSD", "HDD"})
+        cmbStorageDriveType1.Location = New Point(660, 56)
+        cmbStorageDriveType1.Margin = New Padding(2)
+        cmbStorageDriveType1.Name = "cmbStorageDriveType1"
+        cmbStorageDriveType1.Size = New Size(100, 44)
+        cmbStorageDriveType1.TabIndex = 217
+        ' 
+        ' lblStorageDriveTypeCaption2
+        ' 
+        lblStorageDriveTypeCaption2.BackColor = Color.Gold
+        lblStorageDriveTypeCaption2.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption2.ForeColor = Color.Black
+        lblStorageDriveTypeCaption2.Location = New Point(558, 112)
+        lblStorageDriveTypeCaption2.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveTypeCaption2.Name = "lblStorageDriveTypeCaption2"
+        lblStorageDriveTypeCaption2.Size = New Size(100, 46)
+        lblStorageDriveTypeCaption2.TabIndex = 218
+        lblStorageDriveTypeCaption2.Text = "DRIVE TYPE"
+        lblStorageDriveTypeCaption2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageDriveType2
+        ' 
+        cmbStorageDriveType2.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageDriveType2.FlatStyle = FlatStyle.Popup
+        cmbStorageDriveType2.Font = New Font("Segoe UI", 16F)
+        cmbStorageDriveType2.FormattingEnabled = True
+        cmbStorageDriveType2.Items.AddRange(New Object() {"SSD", "HDD"})
+        cmbStorageDriveType2.Location = New Point(660, 112)
+        cmbStorageDriveType2.Margin = New Padding(2)
+        cmbStorageDriveType2.Name = "cmbStorageDriveType2"
+        cmbStorageDriveType2.Size = New Size(100, 44)
+        cmbStorageDriveType2.TabIndex = 219
+        ' 
+        ' lblStorageDriveTypeCaption3
+        ' 
+        lblStorageDriveTypeCaption3.BackColor = Color.Gold
+        lblStorageDriveTypeCaption3.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption3.ForeColor = Color.Black
+        lblStorageDriveTypeCaption3.Location = New Point(558, 168)
+        lblStorageDriveTypeCaption3.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveTypeCaption3.Name = "lblStorageDriveTypeCaption3"
+        lblStorageDriveTypeCaption3.Size = New Size(100, 46)
+        lblStorageDriveTypeCaption3.TabIndex = 220
+        lblStorageDriveTypeCaption3.Text = "DRIVE TYPE"
+        lblStorageDriveTypeCaption3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageDriveType3
+        ' 
+        cmbStorageDriveType3.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageDriveType3.FlatStyle = FlatStyle.Popup
+        cmbStorageDriveType3.Font = New Font("Segoe UI", 16F)
+        cmbStorageDriveType3.FormattingEnabled = True
+        cmbStorageDriveType3.Items.AddRange(New Object() {"SSD", "HDD"})
+        cmbStorageDriveType3.Location = New Point(660, 168)
+        cmbStorageDriveType3.Margin = New Padding(2)
+        cmbStorageDriveType3.Name = "cmbStorageDriveType3"
+        cmbStorageDriveType3.Size = New Size(100, 44)
+        cmbStorageDriveType3.TabIndex = 221
+        ' 
+        ' lblStorageDriveTypeCaption4
+        ' 
+        lblStorageDriveTypeCaption4.BackColor = Color.Gold
+        lblStorageDriveTypeCaption4.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption4.ForeColor = Color.Black
+        lblStorageDriveTypeCaption4.Location = New Point(558, 224)
+        lblStorageDriveTypeCaption4.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveTypeCaption4.Name = "lblStorageDriveTypeCaption4"
+        lblStorageDriveTypeCaption4.Size = New Size(100, 46)
+        lblStorageDriveTypeCaption4.TabIndex = 222
+        lblStorageDriveTypeCaption4.Text = "DRIVE TYPE"
+        lblStorageDriveTypeCaption4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbStorageDriveType4
+        ' 
+        cmbStorageDriveType4.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbStorageDriveType4.FlatStyle = FlatStyle.Popup
+        cmbStorageDriveType4.Font = New Font("Segoe UI", 16F)
+        cmbStorageDriveType4.FormattingEnabled = True
+        cmbStorageDriveType4.Items.AddRange(New Object() {"SSD", "HDD"})
+        cmbStorageDriveType4.Location = New Point(660, 224)
+        cmbStorageDriveType4.Margin = New Padding(2)
+        cmbStorageDriveType4.Name = "cmbStorageDriveType4"
+        cmbStorageDriveType4.Size = New Size(100, 44)
+        cmbStorageDriveType4.TabIndex = 223
+        ' 
         ' Timer1
         ' 
         Timer1.Interval = 3000
@@ -1021,7 +1381,7 @@ Partial Class Infoupdate
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        ClientSize = New Size(1633, 1050)
+        ClientSize = New Size(1633, 1061)
         Controls.Add(pnlDetails)
         Controls.Add(pnlMenu)
         FormBorderStyle = FormBorderStyle.FixedSingle
@@ -1040,6 +1400,7 @@ Partial Class Infoupdate
         GroupBox1.PerformLayout()
         GroupBox4.ResumeLayout(False)
         GroupBox4.PerformLayout()
+        InitializeCapacityControlsForDesigner()
         ResumeLayout(False)
     End Sub
 
@@ -1063,6 +1424,30 @@ Partial Class Infoupdate
     Friend WithEvents txtMonitor As TextBox
     Friend WithEvents Label12 As Label
     Friend WithEvents GroupBox1 As GroupBox
+    Friend WithEvents lblStorageCapacityCaption1 As Label
+    Friend WithEvents cmbStorageCapacity1 As ComboBox
+    Friend WithEvents lblStorageCapacityCaption2 As Label
+    Friend WithEvents cmbStorageCapacity2 As ComboBox
+    Friend WithEvents lblStorageCapacityCaption3 As Label
+    Friend WithEvents cmbStorageCapacity3 As ComboBox
+    Friend WithEvents lblStorageCapacityCaption4 As Label
+    Friend WithEvents cmbStorageCapacity4 As ComboBox
+    Friend WithEvents lblRamCapacityCaption1 As Label
+    Friend WithEvents cmbRamCapacity1 As ComboBox
+    Friend WithEvents lblRamCapacityCaption2 As Label
+    Friend WithEvents cmbRamCapacity2 As ComboBox
+    Friend WithEvents lblRamCapacityCaption3 As Label
+    Friend WithEvents cmbRamCapacity3 As ComboBox
+    Friend WithEvents lblRamCapacityCaption4 As Label
+    Friend WithEvents cmbRamCapacity4 As ComboBox
+    Friend WithEvents lblStorageDriveTypeCaption1 As Label
+    Friend WithEvents cmbStorageDriveType1 As ComboBox
+    Friend WithEvents lblStorageDriveTypeCaption2 As Label
+    Friend WithEvents cmbStorageDriveType2 As ComboBox
+    Friend WithEvents lblStorageDriveTypeCaption3 As Label
+    Friend WithEvents cmbStorageDriveType3 As ComboBox
+    Friend WithEvents lblStorageDriveTypeCaption4 As Label
+    Friend WithEvents cmbStorageDriveType4 As ComboBox
     Friend WithEvents cmbRamQty4 As ComboBox
     Friend WithEvents cmbRamQty2 As ComboBox
     Friend WithEvents cmbRamQty1 As ComboBox

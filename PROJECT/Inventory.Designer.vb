@@ -74,6 +74,30 @@ Partial Class Inventory
         Label11 = New Label()
         Label10 = New Label()
         Label8 = New Label()
+        lblStorageCapacityCaption1 = New Label()
+        lblStorageCapacity1 = New Label()
+        lblStorageCapacityCaption2 = New Label()
+        lblStorageCapacity2 = New Label()
+        lblStorageCapacityCaption3 = New Label()
+        lblStorageCapacity3 = New Label()
+        lblStorageCapacityCaption4 = New Label()
+        lblStorageCapacity4 = New Label()
+        lblRamCapacityCaption1 = New Label()
+        lblRamCapacity1 = New Label()
+        lblRamCapacityCaption2 = New Label()
+        lblRamCapacity2 = New Label()
+        lblRamCapacityCaption3 = New Label()
+        lblRamCapacity3 = New Label()
+        lblRamCapacityCaption4 = New Label()
+        lblRamCapacity4 = New Label()
+        lblStorageDriveTypeCaption1 = New Label()
+        lblStorageDriveType1 = New Label()
+        lblStorageDriveTypeCaption2 = New Label()
+        lblStorageDriveType2 = New Label()
+        lblStorageDriveTypeCaption3 = New Label()
+        lblStorageDriveType3 = New Label()
+        lblStorageDriveTypeCaption4 = New Label()
+        lblStorageDriveType4 = New Label()
         pnlMenu = New Panel()
         btnCreate = New Button()
         btnLogout = New Button()
@@ -265,7 +289,7 @@ Partial Class Inventory
         lblRAM4.Location = New Point(209, 453)
         lblRAM4.Margin = New Padding(2, 0, 2, 0)
         lblRAM4.Name = "lblRAM4"
-        lblRAM4.Size = New Size(846, 46)
+        lblRAM4.Size = New Size(530, 46)
         lblRAM4.TabIndex = 118
         lblRAM4.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -301,7 +325,7 @@ Partial Class Inventory
         lblRAM2.Location = New Point(209, 341)
         lblRAM2.Margin = New Padding(2, 0, 2, 0)
         lblRAM2.Name = "lblRAM2"
-        lblRAM2.Size = New Size(846, 46)
+        lblRAM2.Size = New Size(530, 46)
         lblRAM2.TabIndex = 114
         lblRAM2.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -313,7 +337,7 @@ Partial Class Inventory
         lblRAM1.Location = New Point(209, 285)
         lblRAM1.Margin = New Padding(2, 0, 2, 0)
         lblRAM1.Name = "lblRAM1"
-        lblRAM1.Size = New Size(846, 46)
+        lblRAM1.Size = New Size(530, 46)
         lblRAM1.TabIndex = 112
         lblRAM1.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -325,7 +349,7 @@ Partial Class Inventory
         lblRAM3.Location = New Point(209, 397)
         lblRAM3.Margin = New Padding(2, 0, 2, 0)
         lblRAM3.Name = "lblRAM3"
-        lblRAM3.Size = New Size(846, 46)
+        lblRAM3.Size = New Size(530, 46)
         lblRAM3.TabIndex = 116
         lblRAM3.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -374,7 +398,7 @@ Partial Class Inventory
         lblStorage4.Location = New Point(209, 224)
         lblStorage4.Margin = New Padding(2, 0, 2, 0)
         lblStorage4.Name = "lblStorage4"
-        lblStorage4.Size = New Size(846, 46)
+        lblStorage4.Size = New Size(340, 46)
         lblStorage4.TabIndex = 108
         lblStorage4.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -410,7 +434,7 @@ Partial Class Inventory
         lblStorage2.Location = New Point(209, 112)
         lblStorage2.Margin = New Padding(2, 0, 2, 0)
         lblStorage2.Name = "lblStorage2"
-        lblStorage2.Size = New Size(846, 46)
+        lblStorage2.Size = New Size(340, 46)
         lblStorage2.TabIndex = 104
         lblStorage2.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -422,7 +446,7 @@ Partial Class Inventory
         lblStorage1.Location = New Point(209, 56)
         lblStorage1.Margin = New Padding(2, 0, 2, 0)
         lblStorage1.Name = "lblStorage1"
-        lblStorage1.Size = New Size(846, 46)
+        lblStorage1.Size = New Size(340, 46)
         lblStorage1.TabIndex = 102
         lblStorage1.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -447,7 +471,7 @@ Partial Class Inventory
         lblStorage3.Location = New Point(209, 168)
         lblStorage3.Margin = New Padding(2, 0, 2, 0)
         lblStorage3.Name = "lblStorage3"
-        lblStorage3.Size = New Size(846, 46)
+        lblStorage3.Size = New Size(340, 46)
         lblStorage3.TabIndex = 106
         lblStorage3.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -617,6 +641,30 @@ Partial Class Inventory
         GroupBox3.Controls.Add(lblRAM2)
         GroupBox3.Controls.Add(lblRAM3)
         GroupBox3.Controls.Add(lblRAM1)
+        GroupBox3.Controls.Add(lblStorageCapacityCaption1)
+        GroupBox3.Controls.Add(lblStorageCapacity1)
+        GroupBox3.Controls.Add(lblStorageCapacityCaption2)
+        GroupBox3.Controls.Add(lblStorageCapacity2)
+        GroupBox3.Controls.Add(lblStorageCapacityCaption3)
+        GroupBox3.Controls.Add(lblStorageCapacity3)
+        GroupBox3.Controls.Add(lblStorageCapacityCaption4)
+        GroupBox3.Controls.Add(lblStorageCapacity4)
+        GroupBox3.Controls.Add(lblRamCapacityCaption1)
+        GroupBox3.Controls.Add(lblRamCapacity1)
+        GroupBox3.Controls.Add(lblRamCapacityCaption2)
+        GroupBox3.Controls.Add(lblRamCapacity2)
+        GroupBox3.Controls.Add(lblRamCapacityCaption3)
+        GroupBox3.Controls.Add(lblRamCapacity3)
+        GroupBox3.Controls.Add(lblRamCapacityCaption4)
+        GroupBox3.Controls.Add(lblRamCapacity4)
+        GroupBox3.Controls.Add(lblStorageDriveTypeCaption1)
+        GroupBox3.Controls.Add(lblStorageDriveType1)
+        GroupBox3.Controls.Add(lblStorageDriveTypeCaption2)
+        GroupBox3.Controls.Add(lblStorageDriveType2)
+        GroupBox3.Controls.Add(lblStorageDriveTypeCaption3)
+        GroupBox3.Controls.Add(lblStorageDriveType3)
+        GroupBox3.Controls.Add(lblStorageDriveTypeCaption4)
+        GroupBox3.Controls.Add(lblStorageDriveType4)
         GroupBox3.Font = New Font("Segoe UI", 20.25F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         GroupBox3.ForeColor = Color.White
         GroupBox3.Location = New Point(125, 373)
@@ -795,6 +843,306 @@ Partial Class Inventory
         Label8.Text = "STORAGE"
         Label8.TextAlign = ContentAlignment.MiddleLeft
         ' 
+        ' lblStorageDriveTypeCaption1
+        ' 
+        lblStorageDriveTypeCaption1.BackColor = Color.Gold
+        lblStorageDriveTypeCaption1.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption1.ForeColor = Color.Black
+        lblStorageDriveTypeCaption1.Location = New Point(558, 56)
+        lblStorageDriveTypeCaption1.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveTypeCaption1.Name = "lblStorageDriveTypeCaption1"
+        lblStorageDriveTypeCaption1.Size = New Size(100, 46)
+        lblStorageDriveTypeCaption1.TabIndex = 216
+        lblStorageDriveTypeCaption1.Text = "DRIVE TYPE"
+        lblStorageDriveTypeCaption1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageDriveType1
+        ' 
+        lblStorageDriveType1.BackColor = SystemColors.AppWorkspace
+        lblStorageDriveType1.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageDriveType1.ForeColor = Color.Black
+        lblStorageDriveType1.Location = New Point(660, 56)
+        lblStorageDriveType1.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveType1.Name = "lblStorageDriveType1"
+        lblStorageDriveType1.Size = New Size(100, 46)
+        lblStorageDriveType1.TabIndex = 217
+        lblStorageDriveType1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageDriveTypeCaption2
+        ' 
+        lblStorageDriveTypeCaption2.BackColor = Color.Gold
+        lblStorageDriveTypeCaption2.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption2.ForeColor = Color.Black
+        lblStorageDriveTypeCaption2.Location = New Point(558, 112)
+        lblStorageDriveTypeCaption2.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveTypeCaption2.Name = "lblStorageDriveTypeCaption2"
+        lblStorageDriveTypeCaption2.Size = New Size(100, 46)
+        lblStorageDriveTypeCaption2.TabIndex = 218
+        lblStorageDriveTypeCaption2.Text = "DRIVE TYPE"
+        lblStorageDriveTypeCaption2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageDriveType2
+        ' 
+        lblStorageDriveType2.BackColor = Color.WhiteSmoke
+        lblStorageDriveType2.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageDriveType2.ForeColor = Color.Black
+        lblStorageDriveType2.Location = New Point(660, 112)
+        lblStorageDriveType2.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveType2.Name = "lblStorageDriveType2"
+        lblStorageDriveType2.Size = New Size(100, 46)
+        lblStorageDriveType2.TabIndex = 219
+        lblStorageDriveType2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageDriveTypeCaption3
+        ' 
+        lblStorageDriveTypeCaption3.BackColor = Color.Gold
+        lblStorageDriveTypeCaption3.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption3.ForeColor = Color.Black
+        lblStorageDriveTypeCaption3.Location = New Point(558, 168)
+        lblStorageDriveTypeCaption3.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveTypeCaption3.Name = "lblStorageDriveTypeCaption3"
+        lblStorageDriveTypeCaption3.Size = New Size(100, 46)
+        lblStorageDriveTypeCaption3.TabIndex = 220
+        lblStorageDriveTypeCaption3.Text = "DRIVE TYPE"
+        lblStorageDriveTypeCaption3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageDriveType3
+        ' 
+        lblStorageDriveType3.BackColor = SystemColors.AppWorkspace
+        lblStorageDriveType3.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageDriveType3.ForeColor = Color.Black
+        lblStorageDriveType3.Location = New Point(660, 168)
+        lblStorageDriveType3.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveType3.Name = "lblStorageDriveType3"
+        lblStorageDriveType3.Size = New Size(100, 46)
+        lblStorageDriveType3.TabIndex = 221
+        lblStorageDriveType3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageDriveTypeCaption4
+        ' 
+        lblStorageDriveTypeCaption4.BackColor = Color.Gold
+        lblStorageDriveTypeCaption4.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption4.ForeColor = Color.Black
+        lblStorageDriveTypeCaption4.Location = New Point(558, 224)
+        lblStorageDriveTypeCaption4.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveTypeCaption4.Name = "lblStorageDriveTypeCaption4"
+        lblStorageDriveTypeCaption4.Size = New Size(100, 46)
+        lblStorageDriveTypeCaption4.TabIndex = 222
+        lblStorageDriveTypeCaption4.Text = "DRIVE TYPE"
+        lblStorageDriveTypeCaption4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageDriveType4
+        ' 
+        lblStorageDriveType4.BackColor = Color.WhiteSmoke
+        lblStorageDriveType4.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageDriveType4.ForeColor = Color.Black
+        lblStorageDriveType4.Location = New Point(660, 224)
+        lblStorageDriveType4.Margin = New Padding(2, 0, 2, 0)
+        lblStorageDriveType4.Name = "lblStorageDriveType4"
+        lblStorageDriveType4.Size = New Size(100, 46)
+        lblStorageDriveType4.TabIndex = 223
+        lblStorageDriveType4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacityCaption1
+        ' 
+        lblStorageCapacityCaption1.BackColor = Color.Gold
+        lblStorageCapacityCaption1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption1.ForeColor = Color.Black
+        lblStorageCapacityCaption1.Location = New Point(770, 56)
+        lblStorageCapacityCaption1.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption1.Name = "lblStorageCapacityCaption1"
+        lblStorageCapacityCaption1.Size = New Size(120, 46)
+        lblStorageCapacityCaption1.TabIndex = 200
+        lblStorageCapacityCaption1.Text = "Capacity"
+        lblStorageCapacityCaption1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacity1
+        ' 
+        lblStorageCapacity1.BackColor = SystemColors.AppWorkspace
+        lblStorageCapacity1.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageCapacity1.ForeColor = Color.Black
+        lblStorageCapacity1.Location = New Point(899, 56)
+        lblStorageCapacity1.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacity1.Name = "lblStorageCapacity1"
+        lblStorageCapacity1.Size = New Size(150, 46)
+        lblStorageCapacity1.TabIndex = 201
+        lblStorageCapacity1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacityCaption2
+        ' 
+        lblStorageCapacityCaption2.BackColor = Color.Gold
+        lblStorageCapacityCaption2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption2.ForeColor = Color.Black
+        lblStorageCapacityCaption2.Location = New Point(770, 112)
+        lblStorageCapacityCaption2.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption2.Name = "lblStorageCapacityCaption2"
+        lblStorageCapacityCaption2.Size = New Size(120, 46)
+        lblStorageCapacityCaption2.TabIndex = 202
+        lblStorageCapacityCaption2.Text = "Capacity"
+        lblStorageCapacityCaption2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacity2
+        ' 
+        lblStorageCapacity2.BackColor = Color.WhiteSmoke
+        lblStorageCapacity2.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageCapacity2.ForeColor = Color.Black
+        lblStorageCapacity2.Location = New Point(899, 112)
+        lblStorageCapacity2.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacity2.Name = "lblStorageCapacity2"
+        lblStorageCapacity2.Size = New Size(150, 46)
+        lblStorageCapacity2.TabIndex = 203
+        lblStorageCapacity2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacityCaption3
+        ' 
+        lblStorageCapacityCaption3.BackColor = Color.Gold
+        lblStorageCapacityCaption3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption3.ForeColor = Color.Black
+        lblStorageCapacityCaption3.Location = New Point(770, 168)
+        lblStorageCapacityCaption3.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption3.Name = "lblStorageCapacityCaption3"
+        lblStorageCapacityCaption3.Size = New Size(120, 46)
+        lblStorageCapacityCaption3.TabIndex = 204
+        lblStorageCapacityCaption3.Text = "Capacity"
+        lblStorageCapacityCaption3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacity3
+        ' 
+        lblStorageCapacity3.BackColor = SystemColors.AppWorkspace
+        lblStorageCapacity3.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageCapacity3.ForeColor = Color.Black
+        lblStorageCapacity3.Location = New Point(899, 168)
+        lblStorageCapacity3.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacity3.Name = "lblStorageCapacity3"
+        lblStorageCapacity3.Size = New Size(150, 46)
+        lblStorageCapacity3.TabIndex = 205
+        lblStorageCapacity3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacityCaption4
+        ' 
+        lblStorageCapacityCaption4.BackColor = Color.Gold
+        lblStorageCapacityCaption4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption4.ForeColor = Color.Black
+        lblStorageCapacityCaption4.Location = New Point(770, 224)
+        lblStorageCapacityCaption4.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption4.Name = "lblStorageCapacityCaption4"
+        lblStorageCapacityCaption4.Size = New Size(120, 46)
+        lblStorageCapacityCaption4.TabIndex = 206
+        lblStorageCapacityCaption4.Text = "Capacity"
+        lblStorageCapacityCaption4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacity4
+        ' 
+        lblStorageCapacity4.BackColor = Color.WhiteSmoke
+        lblStorageCapacity4.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageCapacity4.ForeColor = Color.Black
+        lblStorageCapacity4.Location = New Point(899, 224)
+        lblStorageCapacity4.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacity4.Name = "lblStorageCapacity4"
+        lblStorageCapacity4.Size = New Size(150, 46)
+        lblStorageCapacity4.TabIndex = 207
+        lblStorageCapacity4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacityCaption1
+        ' 
+        lblRamCapacityCaption1.BackColor = Color.Gold
+        lblRamCapacityCaption1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption1.ForeColor = Color.Black
+        lblRamCapacityCaption1.Location = New Point(754, 285)
+        lblRamCapacityCaption1.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption1.Name = "lblRamCapacityCaption1"
+        lblRamCapacityCaption1.Size = New Size(140, 46)
+        lblRamCapacityCaption1.TabIndex = 208
+        lblRamCapacityCaption1.Text = "Capacity"
+        lblRamCapacityCaption1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacity1
+        ' 
+        lblRamCapacity1.BackColor = SystemColors.AppWorkspace
+        lblRamCapacity1.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblRamCapacity1.ForeColor = Color.Black
+        lblRamCapacity1.Location = New Point(899, 285)
+        lblRamCapacity1.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacity1.Name = "lblRamCapacity1"
+        lblRamCapacity1.Size = New Size(150, 46)
+        lblRamCapacity1.TabIndex = 209
+        lblRamCapacity1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacityCaption2
+        ' 
+        lblRamCapacityCaption2.BackColor = Color.Gold
+        lblRamCapacityCaption2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption2.ForeColor = Color.Black
+        lblRamCapacityCaption2.Location = New Point(754, 341)
+        lblRamCapacityCaption2.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption2.Name = "lblRamCapacityCaption2"
+        lblRamCapacityCaption2.Size = New Size(140, 46)
+        lblRamCapacityCaption2.TabIndex = 210
+        lblRamCapacityCaption2.Text = "Capacity"
+        lblRamCapacityCaption2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacity2
+        ' 
+        lblRamCapacity2.BackColor = Color.WhiteSmoke
+        lblRamCapacity2.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblRamCapacity2.ForeColor = Color.Black
+        lblRamCapacity2.Location = New Point(899, 341)
+        lblRamCapacity2.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacity2.Name = "lblRamCapacity2"
+        lblRamCapacity2.Size = New Size(150, 46)
+        lblRamCapacity2.TabIndex = 211
+        lblRamCapacity2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacityCaption3
+        ' 
+        lblRamCapacityCaption3.BackColor = Color.Gold
+        lblRamCapacityCaption3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption3.ForeColor = Color.Black
+        lblRamCapacityCaption3.Location = New Point(754, 397)
+        lblRamCapacityCaption3.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption3.Name = "lblRamCapacityCaption3"
+        lblRamCapacityCaption3.Size = New Size(140, 46)
+        lblRamCapacityCaption3.TabIndex = 212
+        lblRamCapacityCaption3.Text = "Capacity"
+        lblRamCapacityCaption3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacity3
+        ' 
+        lblRamCapacity3.BackColor = SystemColors.AppWorkspace
+        lblRamCapacity3.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblRamCapacity3.ForeColor = Color.Black
+        lblRamCapacity3.Location = New Point(899, 397)
+        lblRamCapacity3.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacity3.Name = "lblRamCapacity3"
+        lblRamCapacity3.Size = New Size(150, 46)
+        lblRamCapacity3.TabIndex = 213
+        lblRamCapacity3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacityCaption4
+        ' 
+        lblRamCapacityCaption4.BackColor = Color.Gold
+        lblRamCapacityCaption4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption4.ForeColor = Color.Black
+        lblRamCapacityCaption4.Location = New Point(754, 453)
+        lblRamCapacityCaption4.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption4.Name = "lblRamCapacityCaption4"
+        lblRamCapacityCaption4.Size = New Size(140, 46)
+        lblRamCapacityCaption4.TabIndex = 214
+        lblRamCapacityCaption4.Text = "Capacity"
+        lblRamCapacityCaption4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacity4
+        ' 
+        lblRamCapacity4.BackColor = Color.WhiteSmoke
+        lblRamCapacity4.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblRamCapacity4.ForeColor = Color.Black
+        lblRamCapacity4.Location = New Point(899, 453)
+        lblRamCapacity4.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacity4.Name = "lblRamCapacity4"
+        lblRamCapacity4.Size = New Size(150, 46)
+        lblRamCapacity4.TabIndex = 215
+        lblRamCapacity4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
         ' pnlMenu
         ' 
         pnlMenu.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
@@ -809,7 +1157,7 @@ Partial Class Inventory
         pnlMenu.Dock = DockStyle.Top
         pnlMenu.Location = New Point(0, 0)
         pnlMenu.Name = "pnlMenu"
-        pnlMenu.Size = New Size(953, 90)
+        pnlMenu.Size = New Size(1629, 90)
         pnlMenu.TabIndex = 145
         ' 
         ' btnCreate
@@ -917,11 +1265,7 @@ Partial Class Inventory
         Panel1.Dock = DockStyle.Fill
         Panel1.Location = New Point(0, 90)
         Panel1.Name = "Panel1"
-<<<<<<< Updated upstream
-        Panel1.Size = New Size(953, 971)
-=======
         Panel1.Size = New Size(1629, 971)
->>>>>>> Stashed changes
         Panel1.TabIndex = 146
         ' 
         ' cbcomputernumber
@@ -986,11 +1330,7 @@ Partial Class Inventory
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-<<<<<<< Updated upstream
-        ClientSize = New Size(953, 1061)
-=======
         ClientSize = New Size(1629, 1061)
->>>>>>> Stashed changes
         Controls.Add(Panel1)
         Controls.Add(pnlMenu)
         FormBorderStyle = FormBorderStyle.FixedSingle
@@ -1052,6 +1392,30 @@ Partial Class Inventory
     Friend WithEvents lblKeyboard As Label
     Friend WithEvents lblMonitor As Label
     Friend WithEvents GroupBox3 As GroupBox
+    Friend WithEvents lblStorageCapacityCaption1 As Label
+    Friend WithEvents lblStorageCapacity1 As Label
+    Friend WithEvents lblStorageCapacityCaption2 As Label
+    Friend WithEvents lblStorageCapacity2 As Label
+    Friend WithEvents lblStorageCapacityCaption3 As Label
+    Friend WithEvents lblStorageCapacity3 As Label
+    Friend WithEvents lblStorageCapacityCaption4 As Label
+    Friend WithEvents lblStorageCapacity4 As Label
+    Friend WithEvents lblRamCapacityCaption1 As Label
+    Friend WithEvents lblRamCapacity1 As Label
+    Friend WithEvents lblRamCapacityCaption2 As Label
+    Friend WithEvents lblRamCapacity2 As Label
+    Friend WithEvents lblRamCapacityCaption3 As Label
+    Friend WithEvents lblRamCapacity3 As Label
+    Friend WithEvents lblRamCapacityCaption4 As Label
+    Friend WithEvents lblRamCapacity4 As Label
+    Friend WithEvents lblStorageDriveTypeCaption1 As Label
+    Friend WithEvents lblStorageDriveType1 As Label
+    Friend WithEvents lblStorageDriveTypeCaption2 As Label
+    Friend WithEvents lblStorageDriveType2 As Label
+    Friend WithEvents lblStorageDriveTypeCaption3 As Label
+    Friend WithEvents lblStorageDriveType3 As Label
+    Friend WithEvents lblStorageDriveTypeCaption4 As Label
+    Friend WithEvents lblStorageDriveType4 As Label
     Friend WithEvents Label11 As Label
     Friend WithEvents Label10 As Label
     Friend WithEvents Label8 As Label
