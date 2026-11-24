@@ -905,6 +905,7 @@ Partial Class Inventory
         ' 
         ' Panel1
         ' 
+        Panel1.AutoScroll = True
         Panel1.Controls.Add(cbcomputernumber)
         Panel1.Controls.Add(Label7)
         Panel1.Controls.Add(Label25)
@@ -916,7 +917,11 @@ Partial Class Inventory
         Panel1.Dock = DockStyle.Fill
         Panel1.Location = New Point(0, 90)
         Panel1.Name = "Panel1"
+<<<<<<< Updated upstream
         Panel1.Size = New Size(953, 971)
+=======
+        Panel1.Size = New Size(1629, 971)
+>>>>>>> Stashed changes
         Panel1.TabIndex = 146
         ' 
         ' cbcomputernumber
@@ -981,7 +986,11 @@ Partial Class Inventory
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+<<<<<<< Updated upstream
         ClientSize = New Size(953, 1061)
+=======
+        ClientSize = New Size(1629, 1061)
+>>>>>>> Stashed changes
         Controls.Add(Panel1)
         Controls.Add(pnlMenu)
         FormBorderStyle = FormBorderStyle.FixedSingle

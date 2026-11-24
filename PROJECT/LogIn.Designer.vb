@@ -98,7 +98,7 @@ Partial Class LogIn
         Button1.FlatStyle = FlatStyle.Flat
         Button1.Font = New Font("Verdana", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Button1.ForeColor = SystemColors.ActiveCaptionText
-        Button1.Location = New Point(538, 430)
+        Button1.Location = New Point(554, 418)
         Button1.Margin = New Padding(2)
         Button1.Name = "Button1"
         Button1.Size = New Size(206, 39)
@@ -109,7 +109,7 @@ Partial Class LogIn
         ' PictureBox2
         ' 
         PictureBox2.Image = My.Resources.Resources._1000008605
-        PictureBox2.Location = New Point(501, 64)
+        PictureBox2.Location = New Point(501, 48)
         PictureBox2.Margin = New Padding(2)
         PictureBox2.Name = "PictureBox2"
         PictureBox2.Size = New Size(313, 120)
@@ -122,10 +122,10 @@ Partial Class LogIn
         Cbshowpass.AutoSize = True
         Cbshowpass.Font = New Font("Verdana", 9F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Cbshowpass.ForeColor = Color.WhiteSmoke
-        Cbshowpass.Location = New Point(638, 376)
+        Cbshowpass.Location = New Point(687, 366)
         Cbshowpass.Margin = New Padding(2)
         Cbshowpass.Name = "Cbshowpass"
-        Cbshowpass.Size = New Size(176, 26)
+        Cbshowpass.Size = New Size(127, 18)
         Cbshowpass.TabIndex = 7
         Cbshowpass.Text = "Show password"
         Cbshowpass.UseVisualStyleBackColor = True
