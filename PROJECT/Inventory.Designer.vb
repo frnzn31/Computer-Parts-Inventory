@@ -1157,7 +1157,7 @@ Partial Class Inventory
         pnlMenu.Dock = DockStyle.Top
         pnlMenu.Location = New Point(0, 0)
         pnlMenu.Name = "pnlMenu"
-        pnlMenu.Size = New Size(1359, 84)
+        pnlMenu.Size = New Size(1423, 84)
         pnlMenu.TabIndex = 145
         ' 
         ' btnCreate
@@ -1266,7 +1266,7 @@ Partial Class Inventory
         Panel1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
         Panel1.Location = New Point(0, 84)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(1359, 692)
+        Panel1.Size = New Size(1423, 863)
         Panel1.TabIndex = 146
         ' 
         ' cbcomputernumber
@@ -1331,7 +1331,7 @@ Partial Class Inventory
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        ClientSize = New Size(1359, 776)
+        ClientSize = New Size(1423, 947)
         Controls.Add(Panel1)
         Controls.Add(pnlMenu)
         FormBorderStyle = FormBorderStyle.FixedSingle

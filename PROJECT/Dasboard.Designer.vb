@@ -42,7 +42,7 @@ Partial Class Dasboard
         Label25.BackColor = SystemColors.GrayText
         Label25.Font = New Font("Segoe UI", 48F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label25.ForeColor = Color.WhiteSmoke
-        Label25.Location = New Point(937, 902)
+        Label25.Location = New Point(286, 159)
         Label25.Margin = New Padding(2, 0, 2, 0)
         Label25.Name = "Label25"
         Label25.Size = New Size(254, 88)
@@ -64,13 +64,13 @@ Partial Class Dasboard
         pnlMenu.Dock = DockStyle.Top
         pnlMenu.Location = New Point(0, 0)
         pnlMenu.Name = "pnlMenu"
-        pnlMenu.Size = New Size(1622, 90)
+        pnlMenu.Size = New Size(1423, 90)
         pnlMenu.TabIndex = 146
         ' 
         ' btnCreate
         ' 
         btnCreate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnCreate.Location = New Point(958, 17)
+        btnCreate.Location = New Point(868, 17)
         btnCreate.Margin = New Padding(2)
         btnCreate.Name = "btnCreate"
         btnCreate.Size = New Size(158, 48)
@@ -82,7 +82,7 @@ Partial Class Dasboard
         ' 
         btnLogout.BackColor = Color.FromArgb(CByte(255), CByte(128), CByte(128))
         btnLogout.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnLogout.Location = New Point(1438, 17)
+        btnLogout.Location = New Point(1172, 17)
         btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(132, 48)
@@ -105,7 +105,7 @@ Partial Class Dasboard
         ' btnInventory
         ' 
         btnInventory.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnInventory.Location = New Point(634, 17)
+        btnInventory.Location = New Point(544, 17)
         btnInventory.Margin = New Padding(2)
         btnInventory.Name = "btnInventory"
         btnInventory.Size = New Size(158, 48)
@@ -116,7 +116,7 @@ Partial Class Dasboard
         ' btnDashboard
         ' 
         btnDashboard.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnDashboard.Location = New Point(472, 17)
+        btnDashboard.Location = New Point(382, 17)
         btnDashboard.Margin = New Padding(2)
         btnDashboard.Name = "btnDashboard"
         btnDashboard.Size = New Size(158, 48)
@@ -127,7 +127,7 @@ Partial Class Dasboard
         ' btnProfile
         ' 
         btnProfile.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnProfile.Location = New Point(1302, 17)
+        btnProfile.Location = New Point(1036, 17)
         btnProfile.Margin = New Padding(2)
         btnProfile.Name = "btnProfile"
         btnProfile.Size = New Size(132, 48)
@@ -150,7 +150,7 @@ Partial Class Dasboard
         ' btnUpdate
         ' 
         btnUpdate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnUpdate.Location = New Point(796, 17)
+        btnUpdate.Location = New Point(706, 17)
         btnUpdate.Margin = New Padding(2)
         btnUpdate.Name = "btnUpdate"
         btnUpdate.Size = New Size(158, 48)
@@ -162,7 +162,7 @@ Partial Class Dasboard
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        ClientSize = New Size(1622, 1050)
+        ClientSize = New Size(1423, 947)
         Controls.Add(pnlMenu)
         Controls.Add(Label25)
         Font = New Font("Segoe UI", 15.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
