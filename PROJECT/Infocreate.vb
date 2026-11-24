@@ -1,4 +1,5 @@
 ﻿Imports System.Data
+Imports System.Collections.Generic
 Imports MySql.Data.MySqlClient
 
 Public Class Infocreate
@@ -49,6 +50,7 @@ Public Class Infocreate
         End If
 
         Dim inventoryId As Long = 0
+        Dim pcNumber As Long = 0
         Dim insertSucceeded As Boolean = False
 
         Try
@@ -57,12 +59,15 @@ Public Class Infocreate
 
             Using transaction As MySqlTransaction = con.BeginTransaction()
                 Try
+                    RenumberLab(cblabnumber.Text.Trim(), transaction)
+                    pcNumber = GetNextPcNumber(cblabnumber.Text.Trim(), transaction)
                     Dim insertInventory As String =
-                        "INSERT INTO inventory_tbl (lab_number, motherboard, cpu, gpu, psu, chassis, monitor, keyboard, mouse) " &
-                        "VALUES (@lab_number, @motherboard, @cpu, @gpu, @psu, @chassis, @monitor, @keyboard, @mouse)"
+                        "INSERT INTO inventory_tbl (lab_number, pc_number, motherboard, cpu, gpu, psu, chassis, monitor, keyboard, mouse) " &
+                        "VALUES (@lab_number, @pc_number, @motherboard, @cpu, @gpu, @psu, @chassis, @monitor, @keyboard, @mouse)"
 
                     Using insertCommand As New MySqlCommand(insertInventory, con, transaction)
                         insertCommand.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = cblabnumber.Text.Trim()
+                        insertCommand.Parameters.AddWithValue("@pc_number", pcNumber)
                         insertCommand.Parameters.Add("@motherboard", MySqlDbType.VarChar).Value = txtMotherboard.Text.Trim()
                         insertCommand.Parameters.Add("@cpu", MySqlDbType.VarChar).Value = txtCPU.Text.Trim()
                         insertCommand.Parameters.Add("@gpu", MySqlDbType.VarChar).Value = txtGPU.Text.Trim()
@@ -125,13 +130,76 @@ Public Class Infocreate
         End Try
 
         If insertSucceeded Then
-            lblpcnumber.Text = "PC" & inventoryId.ToString()
+            lblpcnumber.Text = "PC" & pcNumber.ToString()
             Inventory.RefreshPcNumbers(inventoryId)
             ClearFormInputs()
             lblmessage.Text = "COMPLETE ADD"
             Timer1.Stop()
             Timer1.Start()
         End If
+    End Sub
+
+    Private Function GetNextPcNumber(labNumber As String, transaction As MySqlTransaction) As Long
+        Dim query As String =
+            "SELECT pc_number FROM inventory_tbl WHERE lab_number = @lab_number " &
+            "ORDER BY pc_number DESC LIMIT 1 FOR UPDATE"
+
+        Using selectCommand As New MySqlCommand(query, con, transaction)
+            selectCommand.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = labNumber
+            Using reader As MySqlDataReader = selectCommand.ExecuteReader()
+                If reader.Read() Then
+                    Return Convert.ToInt64(reader("pc_number")) + 1
+                End If
+            End Using
+        End Using
+
+        Return 1
+    End Function
+
+    Private Sub RenumberLab(labNumber As String, transaction As MySqlTransaction)
+        Dim inventoryIds As New List(Of Long)()
+        Dim maximumPcNumber As Long = 0
+
+        Using selectCommand As New MySqlCommand(
+            "SELECT inventory_id, pc_number FROM inventory_tbl " &
+            "WHERE lab_number = @lab_number ORDER BY pc_number FOR UPDATE", con, transaction)
+            selectCommand.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = labNumber
+            Using reader As MySqlDataReader = selectCommand.ExecuteReader()
+                While reader.Read()
+                    inventoryIds.Add(Convert.ToInt64(reader("inventory_id")))
+                    maximumPcNumber = Math.Max(maximumPcNumber, Convert.ToInt64(reader("pc_number")))
+                End While
+            End Using
+        End Using
+
+        If inventoryIds.Count = 0 Then Return
+
+        Dim offset As Long = maximumPcNumber + inventoryIds.Count + 1
+        If maximumPcNumber + offset > 4294967295L Then
+            Throw New InvalidOperationException("The PC number range for this laboratory is full.")
+        End If
+
+        Using temporaryUpdate As New MySqlCommand(
+            "UPDATE inventory_tbl SET pc_number = pc_number + @offset WHERE lab_number = @lab_number",
+            con,
+            transaction)
+            temporaryUpdate.Parameters.AddWithValue("@offset", offset)
+            temporaryUpdate.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = labNumber
+            temporaryUpdate.ExecuteNonQuery()
+        End Using
+
+        For index = 0 To inventoryIds.Count - 1
+            Using updateCommand As New MySqlCommand(
+                "UPDATE inventory_tbl SET pc_number = @pc_number " &
+                "WHERE inventory_id = @inventory_id AND lab_number = @lab_number",
+                con,
+                transaction)
+                updateCommand.Parameters.AddWithValue("@pc_number", index + 1)
+                updateCommand.Parameters.AddWithValue("@inventory_id", inventoryIds(index))
+                updateCommand.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = labNumber
+                updateCommand.ExecuteNonQuery()
+            End Using
+        Next
     End Sub
 
 

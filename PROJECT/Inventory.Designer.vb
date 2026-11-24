@@ -124,12 +124,12 @@ Partial Class Inventory
         ' Label2
         ' 
         Label2.BackColor = Color.Gold
-        Label2.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label2.ForeColor = Color.Black
-        Label2.Location = New Point(7, 30)
+        Label2.Location = New Point(34, 48)
         Label2.Margin = New Padding(2, 0, 2, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(145, 33)
+        Label2.Size = New Size(256, 46)
         Label2.TabIndex = 39
         Label2.Text = "MOTHER BOARD"
         Label2.TextAlign = ContentAlignment.MiddleLeft
@@ -137,12 +137,12 @@ Partial Class Inventory
         ' Label13
         ' 
         Label13.BackColor = Color.Gold
-        Label13.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label13.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label13.ForeColor = Color.Black
-        Label13.Location = New Point(7, 72)
+        Label13.Location = New Point(34, 104)
         Label13.Margin = New Padding(2, 0, 2, 0)
         Label13.Name = "Label13"
-        Label13.Size = New Size(145, 33)
+        Label13.Size = New Size(256, 46)
         Label13.TabIndex = 42
         Label13.Text = "CPU"
         Label13.TextAlign = ContentAlignment.MiddleLeft
@@ -150,12 +150,12 @@ Partial Class Inventory
         ' Label14
         ' 
         Label14.BackColor = Color.Gold
-        Label14.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label14.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label14.ForeColor = Color.Black
-        Label14.Location = New Point(7, 162)
+        Label14.Location = New Point(34, 216)
         Label14.Margin = New Padding(2, 0, 2, 0)
         Label14.Name = "Label14"
-        Label14.Size = New Size(145, 33)
+        Label14.Size = New Size(256, 46)
         Label14.TabIndex = 43
         Label14.Text = "PSU"
         Label14.TextAlign = ContentAlignment.MiddleLeft
@@ -163,12 +163,12 @@ Partial Class Inventory
         ' Label16
         ' 
         Label16.BackColor = Color.Gold
-        Label16.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label16.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label16.ForeColor = Color.Black
-        Label16.Location = New Point(7, 116)
+        Label16.Location = New Point(34, 160)
         Label16.Margin = New Padding(2, 0, 2, 0)
         Label16.Name = "Label16"
-        Label16.Size = New Size(145, 33)
+        Label16.Size = New Size(256, 46)
         Label16.TabIndex = 45
         Label16.Text = "GPU"
         Label16.TextAlign = ContentAlignment.MiddleLeft
@@ -187,11 +187,11 @@ Partial Class Inventory
         groupbox1.Controls.Add(Label9)
         groupbox1.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         groupbox1.ForeColor = Color.WhiteSmoke
-        groupbox1.Location = New Point(11, 15)
+        groupbox1.Location = New Point(125, 18)
         groupbox1.Margin = New Padding(2)
         groupbox1.Name = "groupbox1"
         groupbox1.Padding = New Padding(2)
-        groupbox1.Size = New Size(558, 258)
+        groupbox1.Size = New Size(1368, 350)
         groupbox1.TabIndex = 46
         groupbox1.TabStop = False
         groupbox1.Text = "SYSTEM UNIT"
@@ -199,72 +199,72 @@ Partial Class Inventory
         ' lblMotherboard
         ' 
         lblMotherboard.BackColor = SystemColors.AppWorkspace
-        lblMotherboard.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblMotherboard.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblMotherboard.ForeColor = Color.Black
-        lblMotherboard.Location = New Point(156, 30)
+        lblMotherboard.Location = New Point(294, 48)
         lblMotherboard.Margin = New Padding(2, 0, 2, 0)
         lblMotherboard.Name = "lblMotherboard"
-        lblMotherboard.Size = New Size(383, 33)
+        lblMotherboard.Size = New Size(1054, 46)
         lblMotherboard.TabIndex = 101
         lblMotherboard.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblGPU
         ' 
         lblGPU.BackColor = SystemColors.AppWorkspace
-        lblGPU.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblGPU.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblGPU.ForeColor = Color.Black
-        lblGPU.Location = New Point(156, 116)
+        lblGPU.Location = New Point(294, 160)
         lblGPU.Margin = New Padding(2, 0, 2, 0)
         lblGPU.Name = "lblGPU"
-        lblGPU.Size = New Size(383, 33)
+        lblGPU.Size = New Size(1054, 46)
         lblGPU.TabIndex = 99
         lblGPU.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblPSU
         ' 
         lblPSU.BackColor = Color.WhiteSmoke
-        lblPSU.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblPSU.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblPSU.ForeColor = Color.Black
-        lblPSU.Location = New Point(156, 162)
+        lblPSU.Location = New Point(294, 216)
         lblPSU.Margin = New Padding(2, 0, 2, 0)
         lblPSU.Name = "lblPSU"
-        lblPSU.Size = New Size(383, 33)
+        lblPSU.Size = New Size(1054, 46)
         lblPSU.TabIndex = 98
         lblPSU.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblChassis
         ' 
         lblChassis.BackColor = SystemColors.AppWorkspace
-        lblChassis.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblChassis.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblChassis.ForeColor = Color.Black
-        lblChassis.Location = New Point(156, 205)
+        lblChassis.Location = New Point(294, 272)
         lblChassis.Margin = New Padding(2, 0, 2, 0)
         lblChassis.Name = "lblChassis"
-        lblChassis.Size = New Size(383, 33)
+        lblChassis.Size = New Size(1054, 46)
         lblChassis.TabIndex = 97
         lblChassis.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblCPU
         ' 
         lblCPU.BackColor = Color.WhiteSmoke
-        lblCPU.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblCPU.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblCPU.ForeColor = Color.Black
-        lblCPU.Location = New Point(156, 72)
+        lblCPU.Location = New Point(294, 104)
         lblCPU.Margin = New Padding(2, 0, 2, 0)
         lblCPU.Name = "lblCPU"
-        lblCPU.Size = New Size(383, 33)
+        lblCPU.Size = New Size(1054, 46)
         lblCPU.TabIndex = 100
         lblCPU.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label9
         ' 
         Label9.BackColor = Color.Gold
-        Label9.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label9.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label9.ForeColor = Color.Black
-        Label9.Location = New Point(7, 205)
+        Label9.Location = New Point(34, 272)
         Label9.Margin = New Padding(2, 0, 2, 0)
         Label9.Name = "Label9"
-        Label9.Size = New Size(145, 33)
+        Label9.Size = New Size(256, 46)
         Label9.TabIndex = 68
         Label9.Text = "CHASSIS"
         Label9.TextAlign = ContentAlignment.MiddleLeft
@@ -272,96 +272,96 @@ Partial Class Inventory
         ' lblRamQty4
         ' 
         lblRamQty4.BackColor = Color.WhiteSmoke
-        lblRamQty4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamQty4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblRamQty4.ForeColor = Color.Black
-        lblRamQty4.Location = New Point(599, 330)
+        lblRamQty4.Location = New Point(1141, 453)
         lblRamQty4.Margin = New Padding(2, 0, 2, 0)
         lblRamQty4.Name = "lblRamQty4"
-        lblRamQty4.Size = New Size(71, 33)
+        lblRamQty4.Size = New Size(207, 46)
         lblRamQty4.TabIndex = 119
         lblRamQty4.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblRAM4
         ' 
         lblRAM4.BackColor = Color.WhiteSmoke
-        lblRAM4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRAM4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblRAM4.ForeColor = Color.Black
-        lblRAM4.Location = New Point(156, 330)
+        lblRAM4.Location = New Point(209, 453)
         lblRAM4.Margin = New Padding(2, 0, 2, 0)
         lblRAM4.Name = "lblRAM4"
-        lblRAM4.Size = New Size(195, 33)
+        lblRAM4.Size = New Size(530, 46)
         lblRAM4.TabIndex = 118
         lblRAM4.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblRamQty2
         ' 
         lblRamQty2.BackColor = Color.WhiteSmoke
-        lblRamQty2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamQty2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblRamQty2.ForeColor = Color.Black
-        lblRamQty2.Location = New Point(599, 246)
+        lblRamQty2.Location = New Point(1141, 341)
         lblRamQty2.Margin = New Padding(2, 0, 2, 0)
         lblRamQty2.Name = "lblRamQty2"
-        lblRamQty2.Size = New Size(71, 33)
+        lblRamQty2.Size = New Size(207, 46)
         lblRamQty2.TabIndex = 115
         lblRamQty2.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblRamQty3
         ' 
         lblRamQty3.BackColor = SystemColors.AppWorkspace
-        lblRamQty3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamQty3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblRamQty3.ForeColor = Color.Black
-        lblRamQty3.Location = New Point(599, 288)
+        lblRamQty3.Location = New Point(1141, 397)
         lblRamQty3.Margin = New Padding(2, 0, 2, 0)
         lblRamQty3.Name = "lblRamQty3"
-        lblRamQty3.Size = New Size(71, 33)
+        lblRamQty3.Size = New Size(207, 46)
         lblRamQty3.TabIndex = 117
         lblRamQty3.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblRAM2
         ' 
         lblRAM2.BackColor = Color.WhiteSmoke
-        lblRAM2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRAM2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblRAM2.ForeColor = Color.Black
-        lblRAM2.Location = New Point(156, 246)
+        lblRAM2.Location = New Point(209, 341)
         lblRAM2.Margin = New Padding(2, 0, 2, 0)
         lblRAM2.Name = "lblRAM2"
-        lblRAM2.Size = New Size(195, 33)
+        lblRAM2.Size = New Size(530, 46)
         lblRAM2.TabIndex = 114
         lblRAM2.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblRAM1
         ' 
         lblRAM1.BackColor = SystemColors.AppWorkspace
-        lblRAM1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRAM1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblRAM1.ForeColor = Color.Black
-        lblRAM1.Location = New Point(156, 204)
+        lblRAM1.Location = New Point(209, 285)
         lblRAM1.Margin = New Padding(2, 0, 2, 0)
         lblRAM1.Name = "lblRAM1"
-        lblRAM1.Size = New Size(195, 33)
+        lblRAM1.Size = New Size(530, 46)
         lblRAM1.TabIndex = 112
         lblRAM1.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblRAM3
         ' 
         lblRAM3.BackColor = SystemColors.AppWorkspace
-        lblRAM3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRAM3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblRAM3.ForeColor = Color.Black
-        lblRAM3.Location = New Point(156, 288)
+        lblRAM3.Location = New Point(209, 397)
         lblRAM3.Margin = New Padding(2, 0, 2, 0)
         lblRAM3.Name = "lblRAM3"
-        lblRAM3.Size = New Size(195, 33)
+        lblRAM3.Size = New Size(530, 46)
         lblRAM3.TabIndex = 116
         lblRAM3.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label27
         ' 
         Label27.BackColor = Color.Gold
-        Label27.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label27.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label27.ForeColor = Color.Black
-        Label27.Location = New Point(5, 204)
+        Label27.Location = New Point(34, 285)
         Label27.Margin = New Padding(2, 0, 2, 0)
         Label27.Name = "Label27"
-        Label27.Size = New Size(145, 33)
+        Label27.Size = New Size(171, 46)
         Label27.TabIndex = 110
         Label27.Text = "RAM"
         Label27.TextAlign = ContentAlignment.MiddleLeft
@@ -369,96 +369,96 @@ Partial Class Inventory
         ' lblRamQty1
         ' 
         lblRamQty1.BackColor = SystemColors.AppWorkspace
-        lblRamQty1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamQty1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblRamQty1.ForeColor = Color.Black
-        lblRamQty1.Location = New Point(599, 204)
+        lblRamQty1.Location = New Point(1141, 285)
         lblRamQty1.Margin = New Padding(2, 0, 2, 0)
         lblRamQty1.Name = "lblRamQty1"
-        lblRamQty1.Size = New Size(71, 33)
+        lblRamQty1.Size = New Size(207, 46)
         lblRamQty1.TabIndex = 113
         lblRamQty1.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorageQty4
         ' 
         lblStorageQty4.BackColor = Color.WhiteSmoke
-        lblStorageQty4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageQty4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblStorageQty4.ForeColor = Color.Black
-        lblStorageQty4.Location = New Point(769, 161)
+        lblStorageQty4.Location = New Point(1141, 224)
         lblStorageQty4.Margin = New Padding(2, 0, 2, 0)
         lblStorageQty4.Name = "lblStorageQty4"
-        lblStorageQty4.Size = New Size(71, 33)
+        lblStorageQty4.Size = New Size(207, 46)
         lblStorageQty4.TabIndex = 109
         lblStorageQty4.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorage4
         ' 
         lblStorage4.BackColor = Color.WhiteSmoke
-        lblStorage4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorage4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblStorage4.ForeColor = Color.Black
-        lblStorage4.Location = New Point(156, 161)
+        lblStorage4.Location = New Point(209, 224)
         lblStorage4.Margin = New Padding(2, 0, 2, 0)
         lblStorage4.Name = "lblStorage4"
-        lblStorage4.Size = New Size(195, 33)
+        lblStorage4.Size = New Size(340, 46)
         lblStorage4.TabIndex = 108
         lblStorage4.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorageQty2
         ' 
         lblStorageQty2.BackColor = Color.WhiteSmoke
-        lblStorageQty2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageQty2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblStorageQty2.ForeColor = Color.Black
-        lblStorageQty2.Location = New Point(769, 76)
+        lblStorageQty2.Location = New Point(1141, 112)
         lblStorageQty2.Margin = New Padding(2, 0, 2, 0)
         lblStorageQty2.Name = "lblStorageQty2"
-        lblStorageQty2.Size = New Size(71, 33)
+        lblStorageQty2.Size = New Size(207, 46)
         lblStorageQty2.TabIndex = 105
         lblStorageQty2.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorageQty3
         ' 
         lblStorageQty3.BackColor = SystemColors.AppWorkspace
-        lblStorageQty3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageQty3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblStorageQty3.ForeColor = Color.Black
-        lblStorageQty3.Location = New Point(769, 118)
+        lblStorageQty3.Location = New Point(1141, 168)
         lblStorageQty3.Margin = New Padding(2, 0, 2, 0)
         lblStorageQty3.Name = "lblStorageQty3"
-        lblStorageQty3.Size = New Size(71, 33)
+        lblStorageQty3.Size = New Size(207, 46)
         lblStorageQty3.TabIndex = 107
         lblStorageQty3.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorage2
         ' 
         lblStorage2.BackColor = Color.WhiteSmoke
-        lblStorage2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorage2.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblStorage2.ForeColor = Color.Black
-        lblStorage2.Location = New Point(156, 76)
+        lblStorage2.Location = New Point(209, 112)
         lblStorage2.Margin = New Padding(2, 0, 2, 0)
         lblStorage2.Name = "lblStorage2"
-        lblStorage2.Size = New Size(195, 33)
+        lblStorage2.Size = New Size(340, 46)
         lblStorage2.TabIndex = 104
         lblStorage2.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorage1
         ' 
         lblStorage1.BackColor = SystemColors.AppWorkspace
-        lblStorage1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorage1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblStorage1.ForeColor = Color.Black
-        lblStorage1.Location = New Point(156, 32)
+        lblStorage1.Location = New Point(209, 56)
         lblStorage1.Margin = New Padding(2, 0, 2, 0)
         lblStorage1.Name = "lblStorage1"
-        lblStorage1.Size = New Size(195, 33)
+        lblStorage1.Size = New Size(340, 46)
         lblStorage1.TabIndex = 102
         lblStorage1.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label3
         ' 
         Label3.BackColor = Color.Gold
-        Label3.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label3.ForeColor = Color.Black
-        Label3.Location = New Point(715, 32)
+        Label3.Location = New Point(1059, 56)
         Label3.Margin = New Padding(2, 0, 2, 0)
         Label3.Name = "Label3"
-        Label3.Size = New Size(50, 33)
+        Label3.Size = New Size(78, 46)
         Label3.TabIndex = 82
         Label3.Text = "QTY"
         Label3.TextAlign = ContentAlignment.MiddleLeft
@@ -466,24 +466,24 @@ Partial Class Inventory
         ' lblStorage3
         ' 
         lblStorage3.BackColor = SystemColors.AppWorkspace
-        lblStorage3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorage3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblStorage3.ForeColor = Color.Black
-        lblStorage3.Location = New Point(156, 118)
+        lblStorage3.Location = New Point(209, 168)
         lblStorage3.Margin = New Padding(2, 0, 2, 0)
         lblStorage3.Name = "lblStorage3"
-        lblStorage3.Size = New Size(195, 33)
+        lblStorage3.Size = New Size(340, 46)
         lblStorage3.TabIndex = 106
         lblStorage3.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label1
         ' 
         Label1.BackColor = Color.Gold
-        Label1.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label1.ForeColor = Color.Black
-        Label1.Location = New Point(5, 32)
+        Label1.Location = New Point(34, 56)
         Label1.Margin = New Padding(2, 0, 2, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(145, 33)
+        Label1.Size = New Size(171, 46)
         Label1.TabIndex = 81
         Label1.Text = "STORAGE"
         Label1.TextAlign = ContentAlignment.MiddleLeft
@@ -491,12 +491,12 @@ Partial Class Inventory
         ' lblStorageQty1
         ' 
         lblStorageQty1.BackColor = SystemColors.AppWorkspace
-        lblStorageQty1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageQty1.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblStorageQty1.ForeColor = Color.Black
-        lblStorageQty1.Location = New Point(769, 32)
+        lblStorageQty1.Location = New Point(1141, 56)
         lblStorageQty1.Margin = New Padding(2, 0, 2, 0)
         lblStorageQty1.Name = "lblStorageQty1"
-        lblStorageQty1.Size = New Size(71, 33)
+        lblStorageQty1.Size = New Size(207, 46)
         lblStorageQty1.TabIndex = 103
         lblStorageQty1.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -510,11 +510,11 @@ Partial Class Inventory
         GroupBox2.Controls.Add(lblMonitor)
         GroupBox2.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         GroupBox2.ForeColor = Color.WhiteSmoke
-        GroupBox2.Location = New Point(634, 68)
+        GroupBox2.Location = New Point(125, 902)
         GroupBox2.Margin = New Padding(2)
         GroupBox2.Name = "GroupBox2"
         GroupBox2.Padding = New Padding(2)
-        GroupBox2.Size = New Size(415, 169)
+        GroupBox2.Size = New Size(1368, 227)
         GroupBox2.TabIndex = 48
         GroupBox2.TabStop = False
         GroupBox2.Text = "PHERIPHERIALS"
@@ -522,24 +522,24 @@ Partial Class Inventory
         ' lblMouse
         ' 
         lblMouse.BackColor = SystemColors.AppWorkspace
-        lblMouse.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblMouse.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblMouse.ForeColor = Color.Black
-        lblMouse.Location = New Point(156, 120)
+        lblMouse.Location = New Point(209, 155)
         lblMouse.Margin = New Padding(2, 0, 2, 0)
         lblMouse.Name = "lblMouse"
-        lblMouse.Size = New Size(238, 33)
+        lblMouse.Size = New Size(1139, 46)
         lblMouse.TabIndex = 122
         lblMouse.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label5
         ' 
         Label5.BackColor = Color.Gold
-        Label5.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label5.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label5.ForeColor = Color.Black
-        Label5.Location = New Point(7, 34)
+        Label5.Location = New Point(34, 43)
         Label5.Margin = New Padding(2, 0, 2, 0)
         Label5.Name = "Label5"
-        Label5.Size = New Size(145, 33)
+        Label5.Size = New Size(171, 46)
         Label5.TabIndex = 92
         Label5.Text = "MONITOR"
         Label5.TextAlign = ContentAlignment.MiddleLeft
@@ -547,12 +547,12 @@ Partial Class Inventory
         ' Label6
         ' 
         Label6.BackColor = Color.Gold
-        Label6.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label6.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label6.ForeColor = Color.Black
-        Label6.Location = New Point(7, 78)
+        Label6.Location = New Point(34, 99)
         Label6.Margin = New Padding(2, 0, 2, 0)
         Label6.Name = "Label6"
-        Label6.Size = New Size(145, 33)
+        Label6.Size = New Size(171, 46)
         Label6.TabIndex = 91
         Label6.Text = "KEYBOARD"
         Label6.TextAlign = ContentAlignment.MiddleLeft
@@ -560,24 +560,24 @@ Partial Class Inventory
         ' lblKeyboard
         ' 
         lblKeyboard.BackColor = Color.WhiteSmoke
-        lblKeyboard.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblKeyboard.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblKeyboard.ForeColor = Color.Black
-        lblKeyboard.Location = New Point(156, 78)
+        lblKeyboard.Location = New Point(209, 99)
         lblKeyboard.Margin = New Padding(2, 0, 2, 0)
         lblKeyboard.Name = "lblKeyboard"
-        lblKeyboard.Size = New Size(238, 33)
+        lblKeyboard.Size = New Size(1139, 46)
         lblKeyboard.TabIndex = 121
         lblKeyboard.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label4
         ' 
         Label4.BackColor = Color.Gold
-        Label4.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label4.ForeColor = Color.Black
-        Label4.Location = New Point(7, 120)
+        Label4.Location = New Point(34, 155)
         Label4.Margin = New Padding(2, 0, 2, 0)
         Label4.Name = "Label4"
-        Label4.Size = New Size(145, 33)
+        Label4.Size = New Size(171, 46)
         Label4.TabIndex = 94
         Label4.Text = "MOUSE"
         Label4.TextAlign = ContentAlignment.MiddleLeft
@@ -585,12 +585,12 @@ Partial Class Inventory
         ' lblMonitor
         ' 
         lblMonitor.BackColor = SystemColors.AppWorkspace
-        lblMonitor.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblMonitor.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         lblMonitor.ForeColor = Color.Black
-        lblMonitor.Location = New Point(156, 34)
+        lblMonitor.Location = New Point(209, 43)
         lblMonitor.Margin = New Padding(2, 0, 2, 0)
         lblMonitor.Name = "lblMonitor"
-        lblMonitor.Size = New Size(238, 33)
+        lblMonitor.Size = New Size(1139, 46)
         lblMonitor.TabIndex = 120
         lblMonitor.TextAlign = ContentAlignment.MiddleLeft
         ' 
@@ -599,7 +599,7 @@ Partial Class Inventory
         btupdate.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
         btupdate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         btupdate.ForeColor = SystemColors.ControlDarkDark
-        btupdate.Location = New Point(913, 435)
+        btupdate.Location = New Point(1135, 1181)
         btupdate.Margin = New Padding(2)
         btupdate.Name = "btupdate"
         btupdate.Size = New Size(218, 53)
@@ -665,11 +665,11 @@ Partial Class Inventory
         GroupBox3.Controls.Add(lblStorageDriveType3)
         GroupBox3.Controls.Add(lblStorageDriveTypeCaption4)
         GroupBox3.Controls.Add(lblStorageDriveType4)
-        GroupBox3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        GroupBox3.Font = New Font("Segoe UI", 20.25F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         GroupBox3.ForeColor = Color.White
-        GroupBox3.Location = New Point(11, 287)
+        GroupBox3.Location = New Point(125, 373)
         GroupBox3.Name = "GroupBox3"
-        GroupBox3.Size = New Size(856, 389)
+        GroupBox3.Size = New Size(1368, 524)
         GroupBox3.TabIndex = 55
         GroupBox3.TabStop = False
         GroupBox3.Text = "RAM AND STORAGE"
@@ -677,12 +677,12 @@ Partial Class Inventory
         ' Label24
         ' 
         Label24.BackColor = Color.Gold
-        Label24.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label24.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label24.ForeColor = Color.Black
-        Label24.Location = New Point(545, 330)
+        Label24.Location = New Point(1059, 453)
         Label24.Margin = New Padding(2, 0, 2, 0)
         Label24.Name = "Label24"
-        Label24.Size = New Size(50, 33)
+        Label24.Size = New Size(78, 46)
         Label24.TabIndex = 126
         Label24.Text = "QTY"
         Label24.TextAlign = ContentAlignment.MiddleLeft
@@ -690,12 +690,12 @@ Partial Class Inventory
         ' Label23
         ' 
         Label23.BackColor = Color.Gold
-        Label23.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label23.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label23.ForeColor = Color.Black
-        Label23.Location = New Point(545, 288)
+        Label23.Location = New Point(1059, 397)
         Label23.Margin = New Padding(2, 0, 2, 0)
         Label23.Name = "Label23"
-        Label23.Size = New Size(50, 33)
+        Label23.Size = New Size(78, 46)
         Label23.TabIndex = 125
         Label23.Text = "QTY"
         Label23.TextAlign = ContentAlignment.MiddleLeft
@@ -703,12 +703,12 @@ Partial Class Inventory
         ' Label22
         ' 
         Label22.BackColor = Color.Gold
-        Label22.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label22.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label22.ForeColor = Color.Black
-        Label22.Location = New Point(545, 246)
+        Label22.Location = New Point(1059, 341)
         Label22.Margin = New Padding(2, 0, 2, 0)
         Label22.Name = "Label22"
-        Label22.Size = New Size(50, 33)
+        Label22.Size = New Size(78, 46)
         Label22.TabIndex = 124
         Label22.Text = "QTY"
         Label22.TextAlign = ContentAlignment.MiddleLeft
@@ -716,12 +716,12 @@ Partial Class Inventory
         ' Label21
         ' 
         Label21.BackColor = Color.Gold
-        Label21.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label21.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label21.ForeColor = Color.Black
-        Label21.Location = New Point(545, 204)
+        Label21.Location = New Point(1059, 285)
         Label21.Margin = New Padding(2, 0, 2, 0)
         Label21.Name = "Label21"
-        Label21.Size = New Size(50, 33)
+        Label21.Size = New Size(78, 46)
         Label21.TabIndex = 123
         Label21.Text = "QTY"
         Label21.TextAlign = ContentAlignment.MiddleLeft
@@ -729,12 +729,12 @@ Partial Class Inventory
         ' Label20
         ' 
         Label20.BackColor = Color.Gold
-        Label20.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label20.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label20.ForeColor = Color.Black
-        Label20.Location = New Point(715, 161)
+        Label20.Location = New Point(1059, 224)
         Label20.Margin = New Padding(2, 0, 2, 0)
         Label20.Name = "Label20"
-        Label20.Size = New Size(50, 33)
+        Label20.Size = New Size(78, 46)
         Label20.TabIndex = 122
         Label20.Text = "QTY"
         Label20.TextAlign = ContentAlignment.MiddleLeft
@@ -742,12 +742,12 @@ Partial Class Inventory
         ' Label19
         ' 
         Label19.BackColor = Color.Gold
-        Label19.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label19.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label19.ForeColor = Color.Black
-        Label19.Location = New Point(715, 118)
+        Label19.Location = New Point(1059, 168)
         Label19.Margin = New Padding(2, 0, 2, 0)
         Label19.Name = "Label19"
-        Label19.Size = New Size(50, 33)
+        Label19.Size = New Size(78, 46)
         Label19.TabIndex = 121
         Label19.Text = "QTY"
         Label19.TextAlign = ContentAlignment.MiddleLeft
@@ -755,12 +755,12 @@ Partial Class Inventory
         ' Label18
         ' 
         Label18.BackColor = Color.Gold
-        Label18.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label18.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label18.ForeColor = Color.Black
-        Label18.Location = New Point(715, 76)
+        Label18.Location = New Point(1059, 112)
         Label18.Margin = New Padding(2, 0, 2, 0)
         Label18.Name = "Label18"
-        Label18.Size = New Size(50, 33)
+        Label18.Size = New Size(78, 46)
         Label18.TabIndex = 120
         Label18.Text = "QTY"
         Label18.TextAlign = ContentAlignment.MiddleLeft
@@ -768,12 +768,12 @@ Partial Class Inventory
         ' Label17
         ' 
         Label17.BackColor = Color.Gold
-        Label17.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label17.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label17.ForeColor = Color.Black
-        Label17.Location = New Point(5, 330)
+        Label17.Location = New Point(34, 453)
         Label17.Margin = New Padding(2, 0, 2, 0)
         Label17.Name = "Label17"
-        Label17.Size = New Size(145, 33)
+        Label17.Size = New Size(171, 46)
         Label17.TabIndex = 113
         Label17.Text = "RAM"
         Label17.TextAlign = ContentAlignment.MiddleLeft
@@ -781,12 +781,12 @@ Partial Class Inventory
         ' Label15
         ' 
         Label15.BackColor = Color.Gold
-        Label15.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label15.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label15.ForeColor = Color.Black
-        Label15.Location = New Point(5, 288)
+        Label15.Location = New Point(34, 397)
         Label15.Margin = New Padding(2, 0, 2, 0)
         Label15.Name = "Label15"
-        Label15.Size = New Size(145, 33)
+        Label15.Size = New Size(171, 46)
         Label15.TabIndex = 112
         Label15.Text = "RAM"
         Label15.TextAlign = ContentAlignment.MiddleLeft
@@ -794,12 +794,12 @@ Partial Class Inventory
         ' Label12
         ' 
         Label12.BackColor = Color.Gold
-        Label12.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label12.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label12.ForeColor = Color.Black
-        Label12.Location = New Point(5, 246)
+        Label12.Location = New Point(34, 341)
         Label12.Margin = New Padding(2, 0, 2, 0)
         Label12.Name = "Label12"
-        Label12.Size = New Size(145, 33)
+        Label12.Size = New Size(171, 46)
         Label12.TabIndex = 111
         Label12.Text = "RAM"
         Label12.TextAlign = ContentAlignment.MiddleLeft
@@ -807,12 +807,12 @@ Partial Class Inventory
         ' Label11
         ' 
         Label11.BackColor = Color.Gold
-        Label11.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label11.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label11.ForeColor = Color.Black
-        Label11.Location = New Point(5, 161)
+        Label11.Location = New Point(34, 224)
         Label11.Margin = New Padding(2, 0, 2, 0)
         Label11.Name = "Label11"
-        Label11.Size = New Size(145, 33)
+        Label11.Size = New Size(171, 46)
         Label11.TabIndex = 105
         Label11.Text = "STORAGE"
         Label11.TextAlign = ContentAlignment.MiddleLeft
@@ -820,12 +820,12 @@ Partial Class Inventory
         ' Label10
         ' 
         Label10.BackColor = Color.Gold
-        Label10.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label10.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label10.ForeColor = Color.Black
-        Label10.Location = New Point(5, 118)
+        Label10.Location = New Point(34, 168)
         Label10.Margin = New Padding(2, 0, 2, 0)
         Label10.Name = "Label10"
-        Label10.Size = New Size(145, 33)
+        Label10.Size = New Size(171, 46)
         Label10.TabIndex = 104
         Label10.Text = "STORAGE"
         Label10.TextAlign = ContentAlignment.MiddleLeft
@@ -833,225 +833,25 @@ Partial Class Inventory
         ' Label8
         ' 
         Label8.BackColor = Color.Gold
-        Label8.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        Label8.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
         Label8.ForeColor = Color.Black
-        Label8.Location = New Point(5, 76)
+        Label8.Location = New Point(34, 112)
         Label8.Margin = New Padding(2, 0, 2, 0)
         Label8.Name = "Label8"
-        Label8.Size = New Size(145, 33)
+        Label8.Size = New Size(171, 46)
         Label8.TabIndex = 103
         Label8.Text = "STORAGE"
         Label8.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' lblStorageCapacityCaption1
-        ' 
-        lblStorageCapacityCaption1.BackColor = Color.Gold
-        lblStorageCapacityCaption1.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        lblStorageCapacityCaption1.ForeColor = Color.Black
-        lblStorageCapacityCaption1.Location = New Point(533, 32)
-        lblStorageCapacityCaption1.Margin = New Padding(2, 0, 2, 0)
-        lblStorageCapacityCaption1.Name = "lblStorageCapacityCaption1"
-        lblStorageCapacityCaption1.Size = New Size(104, 33)
-        lblStorageCapacityCaption1.TabIndex = 200
-        lblStorageCapacityCaption1.Text = "Capacity"
-        lblStorageCapacityCaption1.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblStorageCapacity1
-        ' 
-        lblStorageCapacity1.BackColor = SystemColors.AppWorkspace
-        lblStorageCapacity1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblStorageCapacity1.ForeColor = Color.Black
-        lblStorageCapacity1.Location = New Point(640, 32)
-        lblStorageCapacity1.Margin = New Padding(2, 0, 2, 0)
-        lblStorageCapacity1.Name = "lblStorageCapacity1"
-        lblStorageCapacity1.Size = New Size(71, 33)
-        lblStorageCapacity1.TabIndex = 201
-        lblStorageCapacity1.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblStorageCapacityCaption2
-        ' 
-        lblStorageCapacityCaption2.BackColor = Color.Gold
-        lblStorageCapacityCaption2.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        lblStorageCapacityCaption2.ForeColor = Color.Black
-        lblStorageCapacityCaption2.Location = New Point(533, 76)
-        lblStorageCapacityCaption2.Margin = New Padding(2, 0, 2, 0)
-        lblStorageCapacityCaption2.Name = "lblStorageCapacityCaption2"
-        lblStorageCapacityCaption2.Size = New Size(104, 33)
-        lblStorageCapacityCaption2.TabIndex = 202
-        lblStorageCapacityCaption2.Text = "Capacity"
-        lblStorageCapacityCaption2.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblStorageCapacity2
-        ' 
-        lblStorageCapacity2.BackColor = Color.WhiteSmoke
-        lblStorageCapacity2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblStorageCapacity2.ForeColor = Color.Black
-        lblStorageCapacity2.Location = New Point(640, 76)
-        lblStorageCapacity2.Margin = New Padding(2, 0, 2, 0)
-        lblStorageCapacity2.Name = "lblStorageCapacity2"
-        lblStorageCapacity2.Size = New Size(71, 33)
-        lblStorageCapacity2.TabIndex = 203
-        lblStorageCapacity2.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblStorageCapacityCaption3
-        ' 
-        lblStorageCapacityCaption3.BackColor = Color.Gold
-        lblStorageCapacityCaption3.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        lblStorageCapacityCaption3.ForeColor = Color.Black
-        lblStorageCapacityCaption3.Location = New Point(533, 118)
-        lblStorageCapacityCaption3.Margin = New Padding(2, 0, 2, 0)
-        lblStorageCapacityCaption3.Name = "lblStorageCapacityCaption3"
-        lblStorageCapacityCaption3.Size = New Size(104, 33)
-        lblStorageCapacityCaption3.TabIndex = 204
-        lblStorageCapacityCaption3.Text = "Capacity"
-        lblStorageCapacityCaption3.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblStorageCapacity3
-        ' 
-        lblStorageCapacity3.BackColor = SystemColors.AppWorkspace
-        lblStorageCapacity3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblStorageCapacity3.ForeColor = Color.Black
-        lblStorageCapacity3.Location = New Point(640, 118)
-        lblStorageCapacity3.Margin = New Padding(2, 0, 2, 0)
-        lblStorageCapacity3.Name = "lblStorageCapacity3"
-        lblStorageCapacity3.Size = New Size(71, 33)
-        lblStorageCapacity3.TabIndex = 205
-        lblStorageCapacity3.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblStorageCapacityCaption4
-        ' 
-        lblStorageCapacityCaption4.BackColor = Color.Gold
-        lblStorageCapacityCaption4.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        lblStorageCapacityCaption4.ForeColor = Color.Black
-        lblStorageCapacityCaption4.Location = New Point(533, 161)
-        lblStorageCapacityCaption4.Margin = New Padding(2, 0, 2, 0)
-        lblStorageCapacityCaption4.Name = "lblStorageCapacityCaption4"
-        lblStorageCapacityCaption4.Size = New Size(104, 33)
-        lblStorageCapacityCaption4.TabIndex = 206
-        lblStorageCapacityCaption4.Text = "Capacity"
-        lblStorageCapacityCaption4.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblStorageCapacity4
-        ' 
-        lblStorageCapacity4.BackColor = Color.WhiteSmoke
-        lblStorageCapacity4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblStorageCapacity4.ForeColor = Color.Black
-        lblStorageCapacity4.Location = New Point(640, 161)
-        lblStorageCapacity4.Margin = New Padding(2, 0, 2, 0)
-        lblStorageCapacity4.Name = "lblStorageCapacity4"
-        lblStorageCapacity4.Size = New Size(71, 33)
-        lblStorageCapacity4.TabIndex = 207
-        lblStorageCapacity4.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblRamCapacityCaption1
-        ' 
-        lblRamCapacityCaption1.BackColor = Color.Gold
-        lblRamCapacityCaption1.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        lblRamCapacityCaption1.ForeColor = Color.Black
-        lblRamCapacityCaption1.Location = New Point(362, 204)
-        lblRamCapacityCaption1.Margin = New Padding(2, 0, 2, 0)
-        lblRamCapacityCaption1.Name = "lblRamCapacityCaption1"
-        lblRamCapacityCaption1.Size = New Size(104, 33)
-        lblRamCapacityCaption1.TabIndex = 208
-        lblRamCapacityCaption1.Text = "Capacity"
-        lblRamCapacityCaption1.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblRamCapacity1
-        ' 
-        lblRamCapacity1.BackColor = SystemColors.AppWorkspace
-        lblRamCapacity1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblRamCapacity1.ForeColor = Color.Black
-        lblRamCapacity1.Location = New Point(470, 204)
-        lblRamCapacity1.Margin = New Padding(2, 0, 2, 0)
-        lblRamCapacity1.Name = "lblRamCapacity1"
-        lblRamCapacity1.Size = New Size(71, 33)
-        lblRamCapacity1.TabIndex = 209
-        lblRamCapacity1.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblRamCapacityCaption2
-        ' 
-        lblRamCapacityCaption2.BackColor = Color.Gold
-        lblRamCapacityCaption2.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        lblRamCapacityCaption2.ForeColor = Color.Black
-        lblRamCapacityCaption2.Location = New Point(362, 246)
-        lblRamCapacityCaption2.Margin = New Padding(2, 0, 2, 0)
-        lblRamCapacityCaption2.Name = "lblRamCapacityCaption2"
-        lblRamCapacityCaption2.Size = New Size(104, 33)
-        lblRamCapacityCaption2.TabIndex = 210
-        lblRamCapacityCaption2.Text = "Capacity"
-        lblRamCapacityCaption2.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblRamCapacity2
-        ' 
-        lblRamCapacity2.BackColor = Color.WhiteSmoke
-        lblRamCapacity2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblRamCapacity2.ForeColor = Color.Black
-        lblRamCapacity2.Location = New Point(470, 246)
-        lblRamCapacity2.Margin = New Padding(2, 0, 2, 0)
-        lblRamCapacity2.Name = "lblRamCapacity2"
-        lblRamCapacity2.Size = New Size(71, 33)
-        lblRamCapacity2.TabIndex = 211
-        lblRamCapacity2.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblRamCapacityCaption3
-        ' 
-        lblRamCapacityCaption3.BackColor = Color.Gold
-        lblRamCapacityCaption3.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        lblRamCapacityCaption3.ForeColor = Color.Black
-        lblRamCapacityCaption3.Location = New Point(362, 288)
-        lblRamCapacityCaption3.Margin = New Padding(2, 0, 2, 0)
-        lblRamCapacityCaption3.Name = "lblRamCapacityCaption3"
-        lblRamCapacityCaption3.Size = New Size(104, 33)
-        lblRamCapacityCaption3.TabIndex = 212
-        lblRamCapacityCaption3.Text = "Capacity"
-        lblRamCapacityCaption3.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblRamCapacity3
-        ' 
-        lblRamCapacity3.BackColor = SystemColors.AppWorkspace
-        lblRamCapacity3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblRamCapacity3.ForeColor = Color.Black
-        lblRamCapacity3.Location = New Point(470, 288)
-        lblRamCapacity3.Margin = New Padding(2, 0, 2, 0)
-        lblRamCapacity3.Name = "lblRamCapacity3"
-        lblRamCapacity3.Size = New Size(71, 33)
-        lblRamCapacity3.TabIndex = 213
-        lblRamCapacity3.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblRamCapacityCaption4
-        ' 
-        lblRamCapacityCaption4.BackColor = Color.Gold
-        lblRamCapacityCaption4.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        lblRamCapacityCaption4.ForeColor = Color.Black
-        lblRamCapacityCaption4.Location = New Point(362, 330)
-        lblRamCapacityCaption4.Margin = New Padding(2, 0, 2, 0)
-        lblRamCapacityCaption4.Name = "lblRamCapacityCaption4"
-        lblRamCapacityCaption4.Size = New Size(104, 33)
-        lblRamCapacityCaption4.TabIndex = 214
-        lblRamCapacityCaption4.Text = "Capacity"
-        lblRamCapacityCaption4.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblRamCapacity4
-        ' 
-        lblRamCapacity4.BackColor = Color.WhiteSmoke
-        lblRamCapacity4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblRamCapacity4.ForeColor = Color.Black
-        lblRamCapacity4.Location = New Point(470, 330)
-        lblRamCapacity4.Margin = New Padding(2, 0, 2, 0)
-        lblRamCapacity4.Name = "lblRamCapacity4"
-        lblRamCapacity4.Size = New Size(71, 33)
-        lblRamCapacity4.TabIndex = 215
-        lblRamCapacity4.TextAlign = ContentAlignment.MiddleLeft
-        ' 
         ' lblStorageDriveTypeCaption1
         ' 
         lblStorageDriveTypeCaption1.BackColor = Color.Gold
-        lblStorageDriveTypeCaption1.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption1.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
         lblStorageDriveTypeCaption1.ForeColor = Color.Black
-        lblStorageDriveTypeCaption1.Location = New Point(362, 32)
+        lblStorageDriveTypeCaption1.Location = New Point(558, 56)
         lblStorageDriveTypeCaption1.Margin = New Padding(2, 0, 2, 0)
         lblStorageDriveTypeCaption1.Name = "lblStorageDriveTypeCaption1"
-        lblStorageDriveTypeCaption1.Size = New Size(104, 33)
+        lblStorageDriveTypeCaption1.Size = New Size(100, 46)
         lblStorageDriveTypeCaption1.TabIndex = 216
         lblStorageDriveTypeCaption1.Text = "DRIVE TYPE"
         lblStorageDriveTypeCaption1.TextAlign = ContentAlignment.MiddleLeft
@@ -1059,24 +859,24 @@ Partial Class Inventory
         ' lblStorageDriveType1
         ' 
         lblStorageDriveType1.BackColor = SystemColors.AppWorkspace
-        lblStorageDriveType1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveType1.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
         lblStorageDriveType1.ForeColor = Color.Black
-        lblStorageDriveType1.Location = New Point(470, 32)
+        lblStorageDriveType1.Location = New Point(660, 56)
         lblStorageDriveType1.Margin = New Padding(2, 0, 2, 0)
         lblStorageDriveType1.Name = "lblStorageDriveType1"
-        lblStorageDriveType1.Size = New Size(59, 33)
+        lblStorageDriveType1.Size = New Size(100, 46)
         lblStorageDriveType1.TabIndex = 217
         lblStorageDriveType1.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorageDriveTypeCaption2
         ' 
         lblStorageDriveTypeCaption2.BackColor = Color.Gold
-        lblStorageDriveTypeCaption2.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption2.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
         lblStorageDriveTypeCaption2.ForeColor = Color.Black
-        lblStorageDriveTypeCaption2.Location = New Point(362, 76)
+        lblStorageDriveTypeCaption2.Location = New Point(558, 112)
         lblStorageDriveTypeCaption2.Margin = New Padding(2, 0, 2, 0)
         lblStorageDriveTypeCaption2.Name = "lblStorageDriveTypeCaption2"
-        lblStorageDriveTypeCaption2.Size = New Size(104, 33)
+        lblStorageDriveTypeCaption2.Size = New Size(100, 46)
         lblStorageDriveTypeCaption2.TabIndex = 218
         lblStorageDriveTypeCaption2.Text = "DRIVE TYPE"
         lblStorageDriveTypeCaption2.TextAlign = ContentAlignment.MiddleLeft
@@ -1084,24 +884,24 @@ Partial Class Inventory
         ' lblStorageDriveType2
         ' 
         lblStorageDriveType2.BackColor = Color.WhiteSmoke
-        lblStorageDriveType2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveType2.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
         lblStorageDriveType2.ForeColor = Color.Black
-        lblStorageDriveType2.Location = New Point(470, 76)
+        lblStorageDriveType2.Location = New Point(660, 112)
         lblStorageDriveType2.Margin = New Padding(2, 0, 2, 0)
         lblStorageDriveType2.Name = "lblStorageDriveType2"
-        lblStorageDriveType2.Size = New Size(59, 33)
+        lblStorageDriveType2.Size = New Size(100, 46)
         lblStorageDriveType2.TabIndex = 219
         lblStorageDriveType2.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorageDriveTypeCaption3
         ' 
         lblStorageDriveTypeCaption3.BackColor = Color.Gold
-        lblStorageDriveTypeCaption3.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption3.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
         lblStorageDriveTypeCaption3.ForeColor = Color.Black
-        lblStorageDriveTypeCaption3.Location = New Point(362, 118)
+        lblStorageDriveTypeCaption3.Location = New Point(558, 168)
         lblStorageDriveTypeCaption3.Margin = New Padding(2, 0, 2, 0)
         lblStorageDriveTypeCaption3.Name = "lblStorageDriveTypeCaption3"
-        lblStorageDriveTypeCaption3.Size = New Size(104, 33)
+        lblStorageDriveTypeCaption3.Size = New Size(100, 46)
         lblStorageDriveTypeCaption3.TabIndex = 220
         lblStorageDriveTypeCaption3.Text = "DRIVE TYPE"
         lblStorageDriveTypeCaption3.TextAlign = ContentAlignment.MiddleLeft
@@ -1109,24 +909,24 @@ Partial Class Inventory
         ' lblStorageDriveType3
         ' 
         lblStorageDriveType3.BackColor = SystemColors.AppWorkspace
-        lblStorageDriveType3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveType3.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
         lblStorageDriveType3.ForeColor = Color.Black
-        lblStorageDriveType3.Location = New Point(470, 118)
+        lblStorageDriveType3.Location = New Point(660, 168)
         lblStorageDriveType3.Margin = New Padding(2, 0, 2, 0)
         lblStorageDriveType3.Name = "lblStorageDriveType3"
-        lblStorageDriveType3.Size = New Size(59, 33)
+        lblStorageDriveType3.Size = New Size(100, 46)
         lblStorageDriveType3.TabIndex = 221
         lblStorageDriveType3.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblStorageDriveTypeCaption4
         ' 
         lblStorageDriveTypeCaption4.BackColor = Color.Gold
-        lblStorageDriveTypeCaption4.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveTypeCaption4.Font = New Font("Segoe UI", 12.5F, FontStyle.Bold Or FontStyle.Italic)
         lblStorageDriveTypeCaption4.ForeColor = Color.Black
-        lblStorageDriveTypeCaption4.Location = New Point(362, 161)
+        lblStorageDriveTypeCaption4.Location = New Point(558, 224)
         lblStorageDriveTypeCaption4.Margin = New Padding(2, 0, 2, 0)
         lblStorageDriveTypeCaption4.Name = "lblStorageDriveTypeCaption4"
-        lblStorageDriveTypeCaption4.Size = New Size(104, 33)
+        lblStorageDriveTypeCaption4.Size = New Size(100, 46)
         lblStorageDriveTypeCaption4.TabIndex = 222
         lblStorageDriveTypeCaption4.Text = "DRIVE TYPE"
         lblStorageDriveTypeCaption4.TextAlign = ContentAlignment.MiddleLeft
@@ -1134,14 +934,214 @@ Partial Class Inventory
         ' lblStorageDriveType4
         ' 
         lblStorageDriveType4.BackColor = Color.WhiteSmoke
-        lblStorageDriveType4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageDriveType4.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
         lblStorageDriveType4.ForeColor = Color.Black
-        lblStorageDriveType4.Location = New Point(470, 161)
+        lblStorageDriveType4.Location = New Point(660, 224)
         lblStorageDriveType4.Margin = New Padding(2, 0, 2, 0)
         lblStorageDriveType4.Name = "lblStorageDriveType4"
-        lblStorageDriveType4.Size = New Size(59, 33)
+        lblStorageDriveType4.Size = New Size(100, 46)
         lblStorageDriveType4.TabIndex = 223
         lblStorageDriveType4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacityCaption1
+        ' 
+        lblStorageCapacityCaption1.BackColor = Color.Gold
+        lblStorageCapacityCaption1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption1.ForeColor = Color.Black
+        lblStorageCapacityCaption1.Location = New Point(770, 56)
+        lblStorageCapacityCaption1.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption1.Name = "lblStorageCapacityCaption1"
+        lblStorageCapacityCaption1.Size = New Size(120, 46)
+        lblStorageCapacityCaption1.TabIndex = 200
+        lblStorageCapacityCaption1.Text = "Capacity"
+        lblStorageCapacityCaption1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacity1
+        ' 
+        lblStorageCapacity1.BackColor = SystemColors.AppWorkspace
+        lblStorageCapacity1.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageCapacity1.ForeColor = Color.Black
+        lblStorageCapacity1.Location = New Point(899, 56)
+        lblStorageCapacity1.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacity1.Name = "lblStorageCapacity1"
+        lblStorageCapacity1.Size = New Size(150, 46)
+        lblStorageCapacity1.TabIndex = 201
+        lblStorageCapacity1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacityCaption2
+        ' 
+        lblStorageCapacityCaption2.BackColor = Color.Gold
+        lblStorageCapacityCaption2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption2.ForeColor = Color.Black
+        lblStorageCapacityCaption2.Location = New Point(770, 112)
+        lblStorageCapacityCaption2.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption2.Name = "lblStorageCapacityCaption2"
+        lblStorageCapacityCaption2.Size = New Size(120, 46)
+        lblStorageCapacityCaption2.TabIndex = 202
+        lblStorageCapacityCaption2.Text = "Capacity"
+        lblStorageCapacityCaption2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacity2
+        ' 
+        lblStorageCapacity2.BackColor = Color.WhiteSmoke
+        lblStorageCapacity2.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageCapacity2.ForeColor = Color.Black
+        lblStorageCapacity2.Location = New Point(899, 112)
+        lblStorageCapacity2.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacity2.Name = "lblStorageCapacity2"
+        lblStorageCapacity2.Size = New Size(150, 46)
+        lblStorageCapacity2.TabIndex = 203
+        lblStorageCapacity2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacityCaption3
+        ' 
+        lblStorageCapacityCaption3.BackColor = Color.Gold
+        lblStorageCapacityCaption3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption3.ForeColor = Color.Black
+        lblStorageCapacityCaption3.Location = New Point(770, 168)
+        lblStorageCapacityCaption3.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption3.Name = "lblStorageCapacityCaption3"
+        lblStorageCapacityCaption3.Size = New Size(120, 46)
+        lblStorageCapacityCaption3.TabIndex = 204
+        lblStorageCapacityCaption3.Text = "Capacity"
+        lblStorageCapacityCaption3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacity3
+        ' 
+        lblStorageCapacity3.BackColor = SystemColors.AppWorkspace
+        lblStorageCapacity3.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageCapacity3.ForeColor = Color.Black
+        lblStorageCapacity3.Location = New Point(899, 168)
+        lblStorageCapacity3.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacity3.Name = "lblStorageCapacity3"
+        lblStorageCapacity3.Size = New Size(150, 46)
+        lblStorageCapacity3.TabIndex = 205
+        lblStorageCapacity3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacityCaption4
+        ' 
+        lblStorageCapacityCaption4.BackColor = Color.Gold
+        lblStorageCapacityCaption4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblStorageCapacityCaption4.ForeColor = Color.Black
+        lblStorageCapacityCaption4.Location = New Point(770, 224)
+        lblStorageCapacityCaption4.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacityCaption4.Name = "lblStorageCapacityCaption4"
+        lblStorageCapacityCaption4.Size = New Size(120, 46)
+        lblStorageCapacityCaption4.TabIndex = 206
+        lblStorageCapacityCaption4.Text = "Capacity"
+        lblStorageCapacityCaption4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblStorageCapacity4
+        ' 
+        lblStorageCapacity4.BackColor = Color.WhiteSmoke
+        lblStorageCapacity4.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblStorageCapacity4.ForeColor = Color.Black
+        lblStorageCapacity4.Location = New Point(899, 224)
+        lblStorageCapacity4.Margin = New Padding(2, 0, 2, 0)
+        lblStorageCapacity4.Name = "lblStorageCapacity4"
+        lblStorageCapacity4.Size = New Size(150, 46)
+        lblStorageCapacity4.TabIndex = 207
+        lblStorageCapacity4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacityCaption1
+        ' 
+        lblRamCapacityCaption1.BackColor = Color.Gold
+        lblRamCapacityCaption1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption1.ForeColor = Color.Black
+        lblRamCapacityCaption1.Location = New Point(754, 285)
+        lblRamCapacityCaption1.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption1.Name = "lblRamCapacityCaption1"
+        lblRamCapacityCaption1.Size = New Size(140, 46)
+        lblRamCapacityCaption1.TabIndex = 208
+        lblRamCapacityCaption1.Text = "Capacity"
+        lblRamCapacityCaption1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacity1
+        ' 
+        lblRamCapacity1.BackColor = SystemColors.AppWorkspace
+        lblRamCapacity1.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblRamCapacity1.ForeColor = Color.Black
+        lblRamCapacity1.Location = New Point(899, 285)
+        lblRamCapacity1.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacity1.Name = "lblRamCapacity1"
+        lblRamCapacity1.Size = New Size(150, 46)
+        lblRamCapacity1.TabIndex = 209
+        lblRamCapacity1.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacityCaption2
+        ' 
+        lblRamCapacityCaption2.BackColor = Color.Gold
+        lblRamCapacityCaption2.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption2.ForeColor = Color.Black
+        lblRamCapacityCaption2.Location = New Point(754, 341)
+        lblRamCapacityCaption2.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption2.Name = "lblRamCapacityCaption2"
+        lblRamCapacityCaption2.Size = New Size(140, 46)
+        lblRamCapacityCaption2.TabIndex = 210
+        lblRamCapacityCaption2.Text = "Capacity"
+        lblRamCapacityCaption2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacity2
+        ' 
+        lblRamCapacity2.BackColor = Color.WhiteSmoke
+        lblRamCapacity2.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblRamCapacity2.ForeColor = Color.Black
+        lblRamCapacity2.Location = New Point(899, 341)
+        lblRamCapacity2.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacity2.Name = "lblRamCapacity2"
+        lblRamCapacity2.Size = New Size(150, 46)
+        lblRamCapacity2.TabIndex = 211
+        lblRamCapacity2.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacityCaption3
+        ' 
+        lblRamCapacityCaption3.BackColor = Color.Gold
+        lblRamCapacityCaption3.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption3.ForeColor = Color.Black
+        lblRamCapacityCaption3.Location = New Point(754, 397)
+        lblRamCapacityCaption3.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption3.Name = "lblRamCapacityCaption3"
+        lblRamCapacityCaption3.Size = New Size(140, 46)
+        lblRamCapacityCaption3.TabIndex = 212
+        lblRamCapacityCaption3.Text = "Capacity"
+        lblRamCapacityCaption3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacity3
+        ' 
+        lblRamCapacity3.BackColor = SystemColors.AppWorkspace
+        lblRamCapacity3.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblRamCapacity3.ForeColor = Color.Black
+        lblRamCapacity3.Location = New Point(899, 397)
+        lblRamCapacity3.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacity3.Name = "lblRamCapacity3"
+        lblRamCapacity3.Size = New Size(150, 46)
+        lblRamCapacity3.TabIndex = 213
+        lblRamCapacity3.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacityCaption4
+        ' 
+        lblRamCapacityCaption4.BackColor = Color.Gold
+        lblRamCapacityCaption4.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblRamCapacityCaption4.ForeColor = Color.Black
+        lblRamCapacityCaption4.Location = New Point(754, 453)
+        lblRamCapacityCaption4.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacityCaption4.Name = "lblRamCapacityCaption4"
+        lblRamCapacityCaption4.Size = New Size(140, 46)
+        lblRamCapacityCaption4.TabIndex = 214
+        lblRamCapacityCaption4.Text = "Capacity"
+        lblRamCapacityCaption4.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblRamCapacity4
+        ' 
+        lblRamCapacity4.BackColor = Color.WhiteSmoke
+        lblRamCapacity4.Font = New Font("Segoe UI", 16F, FontStyle.Italic)
+        lblRamCapacity4.ForeColor = Color.Black
+        lblRamCapacity4.Location = New Point(899, 453)
+        lblRamCapacity4.Margin = New Padding(2, 0, 2, 0)
+        lblRamCapacity4.Name = "lblRamCapacity4"
+        lblRamCapacity4.Size = New Size(150, 46)
+        lblRamCapacity4.TabIndex = 215
+        lblRamCapacity4.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' pnlMenu
         ' 
@@ -1157,13 +1157,17 @@ Partial Class Inventory
         pnlMenu.Dock = DockStyle.Top
         pnlMenu.Location = New Point(0, 0)
         pnlMenu.Name = "pnlMenu"
+<<<<<<< Updated upstream
         pnlMenu.Size = New Size(1423, 84)
+=======
+        pnlMenu.Size = New Size(1629, 90)
+>>>>>>> Stashed changes
         pnlMenu.TabIndex = 145
         ' 
         ' btnCreate
         ' 
         btnCreate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnCreate.Location = New Point(870, 17)
+        btnCreate.Location = New Point(958, 17)
         btnCreate.Margin = New Padding(2)
         btnCreate.Name = "btnCreate"
         btnCreate.Size = New Size(158, 48)
@@ -1175,7 +1179,7 @@ Partial Class Inventory
         ' 
         btnLogout.BackColor = Color.FromArgb(CByte(255), CByte(128), CByte(128))
         btnLogout.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnLogout.Location = New Point(1191, 11)
+        btnLogout.Location = New Point(1438, 17)
         btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(132, 48)
@@ -1198,7 +1202,7 @@ Partial Class Inventory
         ' btnInventory
         ' 
         btnInventory.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnInventory.Location = New Point(546, 17)
+        btnInventory.Location = New Point(634, 17)
         btnInventory.Margin = New Padding(2)
         btnInventory.Name = "btnInventory"
         btnInventory.Size = New Size(158, 48)
@@ -1209,7 +1213,7 @@ Partial Class Inventory
         ' btnDashboard
         ' 
         btnDashboard.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnDashboard.Location = New Point(384, 17)
+        btnDashboard.Location = New Point(472, 17)
         btnDashboard.Margin = New Padding(2)
         btnDashboard.Name = "btnDashboard"
         btnDashboard.Size = New Size(158, 48)
@@ -1220,7 +1224,7 @@ Partial Class Inventory
         ' btnProfile
         ' 
         btnProfile.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnProfile.Location = New Point(1055, 11)
+        btnProfile.Location = New Point(1302, 17)
         btnProfile.Margin = New Padding(2)
         btnProfile.Name = "btnProfile"
         btnProfile.Size = New Size(132, 48)
@@ -1243,7 +1247,7 @@ Partial Class Inventory
         ' btnUpdate
         ' 
         btnUpdate.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        btnUpdate.Location = New Point(708, 17)
+        btnUpdate.Location = New Point(796, 17)
         btnUpdate.Margin = New Padding(2)
         btnUpdate.Name = "btnUpdate"
         btnUpdate.Size = New Size(158, 48)
@@ -1263,10 +1267,13 @@ Partial Class Inventory
         Panel1.Controls.Add(btupdate)
         Panel1.Controls.Add(GroupBox2)
         Panel1.Dock = DockStyle.Fill
-        Panel1.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        Panel1.Location = New Point(0, 84)
+        Panel1.Location = New Point(0, 90)
         Panel1.Name = "Panel1"
+<<<<<<< Updated upstream
         Panel1.Size = New Size(1423, 863)
+=======
+        Panel1.Size = New Size(1629, 971)
+>>>>>>> Stashed changes
         Panel1.TabIndex = 146
         ' 
         ' cbcomputernumber
@@ -1278,7 +1285,7 @@ Partial Class Inventory
         cbcomputernumber.IntegralHeight = False
         cbcomputernumber.ItemHeight = 45
         cbcomputernumber.Items.AddRange(New Object() {"1", "2", "3"})
-        cbcomputernumber.Location = New Point(1135, 363)
+        cbcomputernumber.Location = New Point(857, 1181)
         cbcomputernumber.Margin = New Padding(2)
         cbcomputernumber.MaxDropDownItems = 4
         cbcomputernumber.Name = "cbcomputernumber"
@@ -1290,7 +1297,7 @@ Partial Class Inventory
         Label7.BackColor = Color.Gold
         Label7.Font = New Font("Segoe UI", 20.25F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label7.ForeColor = Color.Black
-        Label7.Location = New Point(909, 363)
+        Label7.Location = New Point(631, 1181)
         Label7.Margin = New Padding(2, 0, 2, 0)
         Label7.Name = "Label7"
         Label7.Size = New Size(222, 52)
@@ -1303,7 +1310,7 @@ Partial Class Inventory
         Label25.BackColor = Color.Gold
         Label25.Font = New Font("Segoe UI", 20.25F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label25.ForeColor = Color.Black
-        Label25.Location = New Point(909, 305)
+        Label25.Location = New Point(176, 1181)
         Label25.Margin = New Padding(2, 0, 2, 0)
         Label25.Name = "Label25"
         Label25.Size = New Size(222, 52)
@@ -1320,7 +1327,7 @@ Partial Class Inventory
         cblabnumber.IntegralHeight = False
         cblabnumber.ItemHeight = 45
         cblabnumber.Items.AddRange(New Object() {"1", "2", "3"})
-        cblabnumber.Location = New Point(1135, 305)
+        cblabnumber.Location = New Point(402, 1181)
         cblabnumber.Margin = New Padding(2)
         cblabnumber.MaxDropDownItems = 4
         cblabnumber.Name = "cblabnumber"
@@ -1331,7 +1338,11 @@ Partial Class Inventory
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+<<<<<<< Updated upstream
         ClientSize = New Size(1423, 947)
+=======
+        ClientSize = New Size(1629, 1061)
+>>>>>>> Stashed changes
         Controls.Add(Panel1)
         Controls.Add(pnlMenu)
         FormBorderStyle = FormBorderStyle.FixedSingle

@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Nov 24, 2026 at 08:46 PM
+-- Generation Time: Nov 24, 2026 at 11:02 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -81,6 +81,7 @@ CREATE TABLE `inventory_storage` (
 CREATE TABLE `inventory_tbl` (
   `inventory_id` int(10) UNSIGNED NOT NULL,
   `lab_number` varchar(100) NOT NULL,
+  `pc_number` int(10) UNSIGNED NOT NULL,
   `motherboard` varchar(255) NOT NULL,
   `cpu` varchar(255) NOT NULL,
   `gpu` varchar(255) NOT NULL,
@@ -119,7 +120,8 @@ ALTER TABLE `inventory_storage`
 -- Indexes for table `inventory_tbl`
 --
 ALTER TABLE `inventory_tbl`
-  ADD PRIMARY KEY (`inventory_id`);
+  ADD PRIMARY KEY (`inventory_id`),
+  ADD UNIQUE KEY `uq_lab_pc_number` (`lab_number`,`pc_number`);
 
 --
 -- AUTO_INCREMENT for dumped tables

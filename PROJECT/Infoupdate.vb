@@ -1,4 +1,5 @@
 ﻿Imports System.Data
+Imports System.Collections.Generic
 Imports MySql.Data.MySqlClient
 
 Public Class Infoupdate
@@ -6,6 +7,7 @@ Public Class Infoupdate
     Private ramCapacityComboBoxes As ComboBox()
     Private storageDriveTypeComboBoxes As ComboBox()
     Private selectedInventoryId As Long
+    Private selectedPcNumber As Long
 
     Private Sub Infoupdate_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         InitializeCapacityControlsForDesigner()
@@ -30,8 +32,9 @@ Public Class Infoupdate
         selectedInventoryId = inventoryId
     End Sub
 
-    Public Sub SetPcNumberSelection(inventoryId As Long)
-        Dim pcLabel As String = "PC" & inventoryId.ToString()
+    Public Sub SetPcNumberSelection(pcNumber As Long)
+        selectedPcNumber = pcNumber
+        Dim pcLabel As String = "PC" & pcNumber.ToString()
         cbcomputernumber.Items.Clear()
         cbcomputernumber.Items.Add(pcLabel)
         cbcomputernumber.SelectedIndex = 0
@@ -93,6 +96,7 @@ Public Class Infoupdate
         End If
 
         Dim updateSucceeded As Boolean = False
+        Dim newPcNumber As Long = 0
 
         Try
             openCon()
@@ -100,6 +104,8 @@ Public Class Infoupdate
 
             Using transaction As MySqlTransaction = con.BeginTransaction()
                 Dim recordFound As Boolean
+                Dim currentLabNumber As String = ""
+                Dim currentPcNumber As Long = 0
                 Dim unchanged As Boolean = RecordIsUnchanged(
                     transaction,
                     storageCapacityGb,
@@ -108,7 +114,9 @@ Public Class Infoupdate
                     ramCapacityGb,
                     ramQuantities,
                     ramRows,
-                    recordFound)
+                    recordFound,
+                    currentLabNumber,
+                    currentPcNumber)
 
                 If Not recordFound Then
                     transaction.Rollback()
@@ -122,15 +130,24 @@ Public Class Infoupdate
                     Return
                 End If
 
+                Dim destinationLab As String = cblabnumber.Text.Trim()
+                newPcNumber = currentPcNumber
+                If Not String.Equals(destinationLab, currentLabNumber, StringComparison.Ordinal) Then
+                    RenumberLab(destinationLab, transaction)
+                    newPcNumber = GetNextPcNumber(destinationLab, transaction)
+                End If
+
                 Try
                     Dim updateInventory As String =
-                        "UPDATE inventory_tbl SET lab_number = @lab_number, motherboard = @motherboard, cpu = @cpu, " &
+                        "UPDATE inventory_tbl SET lab_number = @lab_number, pc_number = @pc_number, " &
+                        "motherboard = @motherboard, cpu = @cpu, " &
                         "gpu = @gpu, psu = @psu, chassis = @chassis, monitor = @monitor, keyboard = @keyboard, " &
                         "mouse = @mouse WHERE inventory_id = @inventory_id"
 
                     Using updateCommand As New MySqlCommand(updateInventory, con, transaction)
                         updateCommand.Parameters.AddWithValue("@inventory_id", selectedInventoryId)
-                        updateCommand.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = cblabnumber.Text.Trim()
+                        updateCommand.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = destinationLab
+                        updateCommand.Parameters.AddWithValue("@pc_number", newPcNumber)
                         updateCommand.Parameters.Add("@motherboard", MySqlDbType.VarChar).Value = txtMotherboard.Text.Trim()
                         updateCommand.Parameters.Add("@cpu", MySqlDbType.VarChar).Value = txtCPU.Text.Trim()
                         updateCommand.Parameters.Add("@gpu", MySqlDbType.VarChar).Value = txtGPU.Text.Trim()
@@ -141,6 +158,10 @@ Public Class Infoupdate
                         updateCommand.Parameters.Add("@mouse", MySqlDbType.VarChar).Value = DatabaseText(txtMouse.Text)
                         updateCommand.ExecuteNonQuery()
                     End Using
+
+                    If Not String.Equals(destinationLab, currentLabNumber, StringComparison.Ordinal) Then
+                        RenumberLab(currentLabNumber, transaction)
+                    End If
 
                     Using deleteStorage As New MySqlCommand(
                         "DELETE FROM inventory_storage WHERE inventory_id = @inventory_id", con, transaction)
@@ -190,6 +211,7 @@ Public Class Infoupdate
                     Next
 
                     transaction.Commit()
+                    selectedPcNumber = newPcNumber
                     updateSucceeded = True
                 Catch
                     transaction.Rollback()
@@ -203,6 +225,7 @@ Public Class Infoupdate
         End Try
 
         If updateSucceeded Then
+            SetPcNumberSelection(selectedPcNumber)
             Inventory.RefreshPcNumbers(selectedInventoryId)
             lblmessage.Text = "COMPLETE UPDATE"
             Timer1.Stop()
@@ -370,11 +393,15 @@ Public Class Infoupdate
                                        ramCapacityGb As Integer(),
                                        ramQuantities As Integer(),
                                        ramRows As Boolean(),
-                                       ByRef recordFound As Boolean) As Boolean
+                                       ByRef recordFound As Boolean,
+                                       ByRef currentLabNumber As String,
+                                       ByRef currentPcNumber As Long) As Boolean
         recordFound = False
+        currentLabNumber = ""
+        currentPcNumber = 0
 
         Dim selectInventory As String =
-            "SELECT lab_number, motherboard, cpu, gpu, psu, chassis, monitor, keyboard, mouse " &
+            "SELECT lab_number, pc_number, motherboard, cpu, gpu, psu, chassis, monitor, keyboard, mouse " &
             "FROM inventory_tbl WHERE inventory_id = @inventory_id"
 
         Using selectCommand As New MySqlCommand(selectInventory, con, transaction)
@@ -383,7 +410,9 @@ Public Class Infoupdate
                 If Not reader.Read() Then Return False
 
                 recordFound = True
-                If ReadDatabaseText(reader, "lab_number") <> cblabnumber.Text.Trim() OrElse
+                currentLabNumber = ReadDatabaseText(reader, "lab_number")
+                currentPcNumber = Convert.ToInt64(reader("pc_number"))
+                If currentLabNumber <> cblabnumber.Text.Trim() OrElse
                    ReadDatabaseText(reader, "motherboard") <> txtMotherboard.Text.Trim() OrElse
                    ReadDatabaseText(reader, "cpu") <> txtCPU.Text.Trim() OrElse
                    ReadDatabaseText(reader, "gpu") <> txtGPU.Text.Trim() OrElse
@@ -515,4 +544,67 @@ Public Class Infoupdate
         Dim numberText As String = value.Trim().ToLowerInvariant().TrimEnd("x"c)
         Return Integer.TryParse(numberText, quantity) AndAlso quantity >= 1 AndAlso quantity <= 4
     End Function
+
+    Private Function GetNextPcNumber(labNumber As String, transaction As MySqlTransaction) As Long
+        Dim query As String =
+            "SELECT pc_number FROM inventory_tbl WHERE lab_number = @lab_number " &
+            "ORDER BY pc_number DESC LIMIT 1 FOR UPDATE"
+
+        Using selectCommand As New MySqlCommand(query, con, transaction)
+            selectCommand.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = labNumber
+            Using reader As MySqlDataReader = selectCommand.ExecuteReader()
+                If reader.Read() Then
+                    Return Convert.ToInt64(reader("pc_number")) + 1
+                End If
+            End Using
+        End Using
+
+        Return 1
+    End Function
+
+    Private Sub RenumberLab(labNumber As String, transaction As MySqlTransaction)
+        Dim inventoryIds As New List(Of Long)()
+        Dim maximumPcNumber As Long = 0
+
+        Using selectCommand As New MySqlCommand(
+            "SELECT inventory_id, pc_number FROM inventory_tbl " &
+            "WHERE lab_number = @lab_number ORDER BY pc_number FOR UPDATE", con, transaction)
+            selectCommand.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = labNumber
+            Using reader As MySqlDataReader = selectCommand.ExecuteReader()
+                While reader.Read()
+                    inventoryIds.Add(Convert.ToInt64(reader("inventory_id")))
+                    maximumPcNumber = Math.Max(maximumPcNumber, Convert.ToInt64(reader("pc_number")))
+                End While
+            End Using
+        End Using
+
+        If inventoryIds.Count = 0 Then Return
+
+        Dim offset As Long = maximumPcNumber + inventoryIds.Count + 1
+        If maximumPcNumber + offset > 4294967295L Then
+            Throw New InvalidOperationException("The PC number range for this laboratory is full.")
+        End If
+
+        Using temporaryUpdate As New MySqlCommand(
+            "UPDATE inventory_tbl SET pc_number = pc_number + @offset WHERE lab_number = @lab_number",
+            con,
+            transaction)
+            temporaryUpdate.Parameters.AddWithValue("@offset", offset)
+            temporaryUpdate.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = labNumber
+            temporaryUpdate.ExecuteNonQuery()
+        End Using
+
+        For index = 0 To inventoryIds.Count - 1
+            Using updateCommand As New MySqlCommand(
+                "UPDATE inventory_tbl SET pc_number = @pc_number " &
+                "WHERE inventory_id = @inventory_id AND lab_number = @lab_number",
+                con,
+                transaction)
+                updateCommand.Parameters.AddWithValue("@pc_number", index + 1)
+                updateCommand.Parameters.AddWithValue("@inventory_id", inventoryIds(index))
+                updateCommand.Parameters.Add("@lab_number", MySqlDbType.VarChar).Value = labNumber
+                updateCommand.ExecuteNonQuery()
+            End Using
+        Next
+    End Sub
 End Class

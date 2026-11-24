@@ -9,6 +9,7 @@ Public Class Inventory
     Private ramCapacityValues As String() = {"", "", "", ""}
     Private storageDriveTypeValues As String() = {"", "", "", ""}
     Private selectedInventoryId As Long
+    Private selectedPcNumber As Long
     Private loadingPcNumbers As Boolean
 
     Private Sub Inventory_Load(sender As Object, e As EventArgs) Handles MyBase.Load
@@ -73,7 +74,8 @@ Public Class Inventory
             If con.State <> ConnectionState.Open Then Return
 
             Dim query As String =
-                "SELECT inventory_id, CONCAT('PC', inventory_id) AS pc_label " &
+                "SELECT inventory_id, lab_number, pc_number, " &
+                "CONCAT('Lab ', lab_number, ' - PC', pc_number) AS pc_label " &
                 "FROM inventory_tbl ORDER BY inventory_id"
             Using selectCommand As New MySqlCommand(query, con)
                 Using adapter As New MySqlDataAdapter(selectCommand)
@@ -146,7 +148,7 @@ Public Class Inventory
             If con.State <> ConnectionState.Open Then Return
 
             Dim parentQuery As String =
-                "SELECT lab_number, motherboard, cpu, gpu, psu, chassis, monitor, keyboard, mouse " &
+                "SELECT lab_number, pc_number, motherboard, cpu, gpu, psu, chassis, monitor, keyboard, mouse " &
                 "FROM inventory_tbl WHERE inventory_id = @inventory_id"
             Using selectCommand As New MySqlCommand(parentQuery, con)
                 selectCommand.Parameters.AddWithValue("@inventory_id", inventoryId)
@@ -157,6 +159,7 @@ Public Class Inventory
                     End If
 
                     SelectLabNumber(ReadDatabaseText(reader, "lab_number"))
+                    selectedPcNumber = Convert.ToInt64(reader("pc_number"))
                     lblMotherboard.Text = ReadDatabaseText(reader, "motherboard")
                     lblCPU.Text = ReadDatabaseText(reader, "cpu")
                     lblGPU.Text = ReadDatabaseText(reader, "gpu")
@@ -280,6 +283,7 @@ Public Class Inventory
         lblRamQty4.Text = ""
         SetCapacityValues({"", "", "", ""}, {"", "", "", ""})
         SetDriveTypeValues({"", "", "", ""})
+        selectedPcNumber = 0
         cblabnumber.SelectedIndex = -1
     End Sub
 
@@ -307,7 +311,7 @@ Public Class Inventory
         End If
 
         Infoupdate.SetInventoryId(selectedInventoryId)
-        Infoupdate.SetPcNumberSelection(selectedInventoryId)
+        Infoupdate.SetPcNumberSelection(selectedPcNumber)
         Infoupdate.SetLabSelection(cblabnumber.Text)
 
         Infoupdate.txtMotherboard.Text = lblMotherboard.Text
@@ -369,6 +373,4 @@ Public Class Inventory
         Me.Hide()
 
     End Sub
-
-
 End Class
