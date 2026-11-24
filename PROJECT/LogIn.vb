@@ -3,7 +3,7 @@ Imports MySql.Data.MySqlClient
 
 Public Class LogIn
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
-        Dim uname As String = txtusername.Text.Trim()   
+        Dim uname As String = txtusername.Text.Trim()
         Dim pword As String = txtpassword.Text
 
         If uname = "" And pword = "" Then

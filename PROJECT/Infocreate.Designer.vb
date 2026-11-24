@@ -200,7 +200,7 @@ Partial Class Infocreate
         btnLogout.Location = New Point(1438, 17)
         btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
-        btnLogout.Size = New Size(132, 48)
+        btnLogout.Size = New Size(141, 48)
         btnLogout.TabIndex = 116
         btnLogout.Text = "LOG OUT"
         btnLogout.UseVisualStyleBackColor = False
@@ -396,13 +396,13 @@ Partial Class Infocreate
         cmbRamQty4.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbRamQty4.FormattingEnabled = True
         cmbRamQty4.IntegralHeight = False
-        cmbRamQty4.ItemHeight = 38
+        cmbRamQty4.ItemHeight = 57
         cmbRamQty4.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
         cmbRamQty4.Location = New Point(1141, 453)
         cmbRamQty4.Margin = New Padding(2)
         cmbRamQty4.MaxDropDownItems = 5
         cmbRamQty4.Name = "cmbRamQty4"
-        cmbRamQty4.Size = New Size(207, 46)
+        cmbRamQty4.Size = New Size(207, 65)
         cmbRamQty4.TabIndex = 113
         ' 
         ' cmbRamQty2
@@ -411,13 +411,13 @@ Partial Class Infocreate
         cmbRamQty2.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbRamQty2.FormattingEnabled = True
         cmbRamQty2.IntegralHeight = False
-        cmbRamQty2.ItemHeight = 38
+        cmbRamQty2.ItemHeight = 57
         cmbRamQty2.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
         cmbRamQty2.Location = New Point(1141, 341)
         cmbRamQty2.Margin = New Padding(2)
         cmbRamQty2.MaxDropDownItems = 5
         cmbRamQty2.Name = "cmbRamQty2"
-        cmbRamQty2.Size = New Size(207, 46)
+        cmbRamQty2.Size = New Size(207, 65)
         cmbRamQty2.TabIndex = 111
         ' 
         ' cmbRamQty1
@@ -427,13 +427,13 @@ Partial Class Infocreate
         cmbRamQty1.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbRamQty1.FormattingEnabled = True
         cmbRamQty1.IntegralHeight = False
-        cmbRamQty1.ItemHeight = 38
+        cmbRamQty1.ItemHeight = 57
         cmbRamQty1.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
         cmbRamQty1.Location = New Point(1141, 285)
         cmbRamQty1.Margin = New Padding(2)
         cmbRamQty1.MaxDropDownItems = 5
         cmbRamQty1.Name = "cmbRamQty1"
-        cmbRamQty1.Size = New Size(207, 46)
+        cmbRamQty1.Size = New Size(207, 65)
         cmbRamQty1.TabIndex = 110
         ' 
         ' cmbRamQty3
@@ -443,13 +443,13 @@ Partial Class Infocreate
         cmbRamQty3.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbRamQty3.FormattingEnabled = True
         cmbRamQty3.IntegralHeight = False
-        cmbRamQty3.ItemHeight = 38
+        cmbRamQty3.ItemHeight = 57
         cmbRamQty3.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
         cmbRamQty3.Location = New Point(1141, 397)
         cmbRamQty3.Margin = New Padding(2)
         cmbRamQty3.MaxDropDownItems = 5
         cmbRamQty3.Name = "cmbRamQty3"
-        cmbRamQty3.Size = New Size(207, 46)
+        cmbRamQty3.Size = New Size(207, 65)
         cmbRamQty3.TabIndex = 112
         ' 
         ' Label24
@@ -472,13 +472,13 @@ Partial Class Infocreate
         cmbStorageQty1.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbStorageQty1.FormattingEnabled = True
         cmbStorageQty1.IntegralHeight = False
-        cmbStorageQty1.ItemHeight = 38
+        cmbStorageQty1.ItemHeight = 57
         cmbStorageQty1.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
         cmbStorageQty1.Location = New Point(1141, 56)
         cmbStorageQty1.Margin = New Padding(2)
         cmbStorageQty1.MaxDropDownItems = 5
         cmbStorageQty1.Name = "cmbStorageQty1"
-        cmbStorageQty1.Size = New Size(207, 46)
+        cmbStorageQty1.Size = New Size(207, 65)
         cmbStorageQty1.TabIndex = 130
         ' 
         ' txtStorage3
@@ -545,13 +545,13 @@ Partial Class Infocreate
         cmbStorageQty4.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         cmbStorageQty4.FormattingEnabled = True
         cmbStorageQty4.IntegralHeight = False
-        cmbStorageQty4.ItemHeight = 38
+        cmbStorageQty4.ItemHeight = 57
         cmbStorageQty4.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
         cmbStorageQty4.Location = New Point(1141, 224)
         cmbStorageQty4.Margin = New Padding(2)
         cmbStorageQty4.MaxDropDownItems = 5
         cmbStorageQty4.Name = "cmbStorageQty4"
-        cmbStorageQty4.Size = New Size(207, 46)
+        cmbStorageQty4.Size = New Size(207, 65)
         cmbStorageQty4.TabIndex = 133
         ' 
         ' txtRAM2
@@ -570,13 +570,13 @@ Partial Class Infocreate
         cmbStorageQty2.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbStorageQty2.FormattingEnabled = True
         cmbStorageQty2.IntegralHeight = False
-        cmbStorageQty2.ItemHeight = 38
+        cmbStorageQty2.ItemHeight = 57
         cmbStorageQty2.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
         cmbStorageQty2.Location = New Point(1141, 112)
         cmbStorageQty2.Margin = New Padding(2)
         cmbStorageQty2.MaxDropDownItems = 5
         cmbStorageQty2.Name = "cmbStorageQty2"
-        cmbStorageQty2.Size = New Size(207, 46)
+        cmbStorageQty2.Size = New Size(207, 65)
         cmbStorageQty2.TabIndex = 131
         ' 
         ' txtStorage1
@@ -680,13 +680,13 @@ Partial Class Infocreate
         cmbStorageQty3.Font = New Font("Segoe UI", 21F, FontStyle.Bold Or FontStyle.Italic)
         cmbStorageQty3.FormattingEnabled = True
         cmbStorageQty3.IntegralHeight = False
-        cmbStorageQty3.ItemHeight = 38
+        cmbStorageQty3.ItemHeight = 57
         cmbStorageQty3.Items.AddRange(New Object() {"N/A", "1x", "2x", "3x", "4x"})
         cmbStorageQty3.Location = New Point(1141, 168)
         cmbStorageQty3.Margin = New Padding(2)
         cmbStorageQty3.MaxDropDownItems = 5
         cmbStorageQty3.Name = "cmbStorageQty3"
-        cmbStorageQty3.Size = New Size(207, 46)
+        cmbStorageQty3.Size = New Size(207, 65)
         cmbStorageQty3.TabIndex = 132
         ' 
         ' Label9
@@ -903,13 +903,13 @@ Partial Class Infocreate
         cblabnumber.Font = New Font("Segoe UI", 25F, FontStyle.Bold Or FontStyle.Italic)
         cblabnumber.FormattingEnabled = True
         cblabnumber.IntegralHeight = False
-        cblabnumber.ItemHeight = 45
+        cblabnumber.ItemHeight = 67
         cblabnumber.Items.AddRange(New Object() {"1", "2", "3"})
         cblabnumber.Location = New Point(290, 1152)
         cblabnumber.Margin = New Padding(2)
         cblabnumber.MaxDropDownItems = 4
         cblabnumber.Name = "cblabnumber"
-        cblabnumber.Size = New Size(188, 53)
+        cblabnumber.Size = New Size(188, 75)
         cblabnumber.TabIndex = 36
         ' 
         ' Btclear
@@ -964,7 +964,7 @@ Partial Class Infocreate
         pnlDetails.Dock = DockStyle.Fill
         pnlDetails.Location = New Point(0, 90)
         pnlDetails.Name = "pnlDetails"
-        pnlDetails.Size = New Size(1633, 1297)
+        pnlDetails.Size = New Size(1633, 960)
         pnlDetails.TabIndex = 144
         ' 
         ' lblmessage
@@ -1027,7 +1027,7 @@ Partial Class Infocreate
         AutoScaleMode = AutoScaleMode.None
         AutoSizeMode = AutoSizeMode.GrowAndShrink
         BackColor = SystemColors.ControlLight
-        ClientSize = New Size(1633, 1387)
+        ClientSize = New Size(1633, 1050)
         Controls.Add(pnlDetails)
         Controls.Add(pnlMenu)
         FormBorderStyle = FormBorderStyle.FixedSingle

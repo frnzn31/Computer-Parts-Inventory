@@ -64,7 +64,7 @@ Partial Class Dasboard
         pnlMenu.Dock = DockStyle.Top
         pnlMenu.Location = New Point(0, 0)
         pnlMenu.Name = "pnlMenu"
-        pnlMenu.Size = New Size(1629, 90)
+        pnlMenu.Size = New Size(1622, 90)
         pnlMenu.TabIndex = 146
         ' 
         ' btnCreate
@@ -162,7 +162,7 @@ Partial Class Dasboard
         ' 
         AutoScaleMode = AutoScaleMode.None
         BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        ClientSize = New Size(1629, 1383)
+        ClientSize = New Size(1622, 1050)
         Controls.Add(pnlMenu)
         Controls.Add(Label25)
         Font = New Font("Segoe UI", 15.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))

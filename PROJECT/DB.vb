@@ -7,7 +7,7 @@ Module DB
     Public Sub openCon()
         Try
             If con.State <> ConnectionState.Open Then
-                con.ConnectionString = "server=localhost;user=root;password=;database=computer_parts_management;"
+                con.ConnectionString = "server=localhost;user=root;password=;database=computer-parts-management;"
                 con.Open()
             End If
         Catch ex As Exception

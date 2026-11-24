@@ -54,6 +54,7 @@ C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Infoupdate.resources
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.LogIn.resources
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Resources.resources
+C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.View.resources
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.GenerateResource.cache
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.AssemblyInfoInputs.cache
@@ -93,4 +94,40 @@ C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\bin\Debug\net10
 C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
 C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.AssemblyReference.cache
 C:\Users\Rodel\Documents\GitHub\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Inventory.resources
-C:\Users\ASUS\Documents\Github\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Inventory.resources
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\PROJECT.exe
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\PROJECT.deps.json
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\PROJECT.runtimeconfig.json
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\PROJECT.runtimeconfig.dev.json
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\PROJECT.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\PROJECT.pdb
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Dasboard.resources
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Infocreate.resources
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Infoupdate.resources
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Inventory.resources
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.LogIn.resources
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.Resources.resources
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.AssemblyInfo.vb
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.sourcelink.json
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.vbproj.Up2Date
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\refint\PROJECT.dll
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.pdb
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\PROJECT.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\New folder (2)\Computer-Parts-Inventory\PROJECT\obj\Debug\net10.0-windows\ref\PROJECT.dll
