@@ -67,11 +67,6 @@ Public Class Infoupdate
     End Sub
 
     Private Sub btsave_Click(sender As Object, e As EventArgs) Handles btsave.Click
-        If selectedInventoryId <= 0 Then
-            MessageBox.Show("Select a PC from Inventory before updating.")
-            Return
-        End If
-
         If Not ValidateRequiredFields() Then
             Return
         End If
