@@ -4,17 +4,14 @@
   "Documents": [
     {
 <<<<<<< Updated upstream
-=======
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\db.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:db.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
->>>>>>> Stashed changes
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-<<<<<<< Updated upstream
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infocreate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
@@ -23,20 +20,27 @@
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
+=======
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+>>>>>>> Stashed changes
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
+<<<<<<< Updated upstream
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\db.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:db.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
 =======
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:inventory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
@@ -49,10 +53,6 @@
     {
 <<<<<<< Updated upstream
 =======
-      "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:dasboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|c:\\it elective project\\computer-parts-inventory\\project\\infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5B7712AE-8D16-32DA-61E4-745B74BADB1F}|PROJECT.vbproj|solutionrelative:infoupdate.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
@@ -91,29 +91,38 @@
         {
           "DockedWidth": 200,
 <<<<<<< Updated upstream
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
 =======
-          "SelectedChildIndex": 2,
->>>>>>> Stashed changes
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 10,
+>>>>>>> Stashed changes
               "Title": "DB.vb",
               "DocumentMoniker": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\DB.vb",
               "RelativeDocumentMoniker": "DB.vb",
               "ToolTip": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\DB.vb",
               "RelativeToolTip": "DB.vb",
+<<<<<<< Updated upstream
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
+=======
               "ViewState": "AgIAAAgAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+>>>>>>> Stashed changes
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T05:12:17.592Z",
               "IsPinned": true,
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
 <<<<<<< Updated upstream
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
 =======
               "DocumentIndex": 9,
 >>>>>>> Stashed changes
@@ -126,15 +135,12 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-18T17:43:44.366Z",
               "IsPinned": true,
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-<<<<<<< Updated upstream
-              "DocumentIndex": 3,
-=======
-              "DocumentIndex": 0,
->>>>>>> Stashed changes
+              "DocumentIndex": 4,
               "Title": "LogIn.vb [Design]",
               "DocumentMoniker": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\LogIn.vb",
               "RelativeDocumentMoniker": "LogIn.vb",
@@ -148,11 +154,7 @@
             },
             {
               "$type": "Document",
-<<<<<<< Updated upstream
-              "DocumentIndex": 2,
-=======
-              "DocumentIndex": 4,
->>>>>>> Stashed changes
+              "DocumentIndex": 3,
               "Title": "Dasboard.vb [Design]",
               "DocumentMoniker": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
               "RelativeDocumentMoniker": "Dasboard.vb",
@@ -166,7 +168,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Dasboard.vb",
               "DocumentMoniker": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Dasboard.vb",
               "RelativeDocumentMoniker": "Dasboard.vb",
@@ -176,21 +178,17 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T13:59:59.812Z",
               "IsPinned": true,
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Inventory.vb",
               "DocumentMoniker": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
               "RelativeDocumentMoniker": "Inventory.vb",
-<<<<<<< Updated upstream
-              "ToolTip": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb*",
-              "RelativeToolTip": "Inventory.vb*",
-=======
               "ToolTip": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
               "RelativeToolTip": "Inventory.vb",
->>>>>>> Stashed changes
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:19.24Z",
@@ -201,20 +199,15 @@
             {
               "$type": "Document",
 <<<<<<< Updated upstream
-              "DocumentIndex": 0,
-              "Title": "Inventory.vb [Design]",
-              "DocumentMoniker": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
-              "RelativeDocumentMoniker": "Inventory.vb",
-              "ToolTip": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb [Design]*",
-              "RelativeToolTip": "Inventory.vb [Design]*",
-=======
               "DocumentIndex": 1,
+=======
+              "DocumentIndex": 0,
+>>>>>>> Stashed changes
               "Title": "Inventory.vb [Design]",
               "DocumentMoniker": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb",
               "RelativeDocumentMoniker": "Inventory.vb",
               "ToolTip": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Inventory.vb [Design]",
               "RelativeToolTip": "Inventory.vb [Design]",
->>>>>>> Stashed changes
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:16.953Z",
               "IsPinned": true,
@@ -233,11 +226,16 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-21T14:00:41.481Z",
               "IsPinned": true,
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
+<<<<<<< Updated upstream
+              "DocumentIndex": 6,
+=======
               "DocumentIndex": 5,
+>>>>>>> Stashed changes
               "Title": "Infoupdate.vb [Design]",
               "DocumentMoniker": "C:\\IT ELECTIVE PROJECT\\Computer-Parts-Inventory\\PROJECT\\Infoupdate.vb",
               "RelativeDocumentMoniker": "Infoupdate.vb",
@@ -283,7 +281,7 @@
             {
               "$type": "Document",
 <<<<<<< Updated upstream
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
 =======
               "DocumentIndex": 6,
 >>>>>>> Stashed changes
