@@ -37,12 +37,12 @@ Partial Class LogIn
         ' PictureBox1
         ' 
         PictureBox1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
-        PictureBox1.BackColor = Color.MidnightBlue
+        PictureBox1.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
         PictureBox1.Image = My.Resources.Resources._1000008604
         PictureBox1.Location = New Point(-26, 1)
         PictureBox1.Margin = New Padding(2)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(458, 544)
+        PictureBox1.Size = New Size(464, 544)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox1.TabIndex = 0
         PictureBox1.TabStop = False
@@ -109,7 +109,7 @@ Partial Class LogIn
         ' PictureBox2
         ' 
         PictureBox2.Image = My.Resources.Resources._1000008605
-        PictureBox2.Location = New Point(501, 67)
+        PictureBox2.Location = New Point(501, 48)
         PictureBox2.Margin = New Padding(2)
         PictureBox2.Name = "PictureBox2"
         PictureBox2.Size = New Size(313, 120)
@@ -134,7 +134,7 @@ Partial Class LogIn
         ' 
         AutoScaleMode = AutoScaleMode.None
         AutoSizeMode = AutoSizeMode.GrowAndShrink
-        BackColor = Color.Gray
+        BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
         ClientSize = New Size(877, 546)
         Controls.Add(Cbshowpass)
         Controls.Add(PictureBox2)

@@ -2,7 +2,7 @@
 Imports System.Collections.Generic
 Imports MySql.Data.MySqlClient
 
-Public Class InfoView
+Public Class Infoupdate
     Private storageCapacityComboBoxes As ComboBox()
     Private ramCapacityComboBoxes As ComboBox()
     Private storageDriveTypeComboBoxes As ComboBox()
@@ -233,9 +233,9 @@ Public Class InfoView
         End If
     End Sub
 
-    Private Sub btnDashboard_Click(sender As Object, e As EventArgs)
-        Dasboard.Show
-        Hide
+    Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
+        Dasboard.Show()
+        Me.Hide()
 
     End Sub
 
@@ -246,15 +246,15 @@ Public Class InfoView
     End Sub
 
 
-    Private Sub btnCreate_Click(sender As Object, e As EventArgs)
-        Infocreate.Show
-        Hide
+    Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
+        Infocreate.Show()
+        Me.Hide()
 
     End Sub
 
-    Private Sub btnLogout_Click(sender As Object, e As EventArgs)
-        LogIn.Show
-        Hide
+    Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
+        LogIn.Show()
+        Me.Hide()
 
     End Sub
 
