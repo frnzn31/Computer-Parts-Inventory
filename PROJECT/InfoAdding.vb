@@ -2,7 +2,7 @@
 Imports System.Collections.Generic
 Imports MySql.Data.MySqlClient
 
-Public Class Infocreate
+Public Class InfoAdding
     Private storageCapacityComboBoxes As ComboBox()
     Private ramCapacityComboBoxes As ComboBox()
     Private storageDriveTypeComboBoxes As ComboBox()
@@ -210,9 +210,9 @@ Public Class Infocreate
 
     End Sub
 
-    Private Sub Button5_Click(sender As Object, e As EventArgs) Handles btnUpdate.Click
-        Infoupdate.Show()
-        Me.Hide()
+    Private Sub Button5_Click(sender As Object, e As EventArgs)
+        Infoupdate.Show
+        Hide
 
     End Sub
 

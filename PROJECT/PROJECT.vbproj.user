@@ -7,10 +7,13 @@
     <Compile Update="Dasboard.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Infocreate.vb">
+    <Compile Update="InfoProfile.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Infoupdate.vb">
+    <Compile Update="InfoAdding.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InfoView.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Inventory.vb">
