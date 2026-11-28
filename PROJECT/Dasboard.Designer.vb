@@ -40,7 +40,7 @@ Partial Class Dasboard
         Label25.BackColor = SystemColors.GrayText
         Label25.Font = New Font("Segoe UI", 48F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         Label25.ForeColor = Color.WhiteSmoke
-        Label25.Location = New Point(685, 322)
+        Label25.Location = New Point(688, 272)
         Label25.Margin = New Padding(2, 0, 2, 0)
         Label25.Name = "Label25"
         Label25.Size = New Size(254, 135)
