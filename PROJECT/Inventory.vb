@@ -128,7 +128,7 @@ Public Class Inventory
         End If
     End Sub
 
-    Private Sub cbcomputernumber_SelectedIndexChanged(sender As Object, e As EventArgs)
+    Private Sub cbcomputernumber_SelectedIndexChanged(sender As Object, e As EventArgs) Handles cbcomputernumber.SelectedIndexChanged
         If loadingPcNumbers OrElse cbcomputernumber.SelectedIndex < 0 OrElse cbcomputernumber.SelectedValue Is Nothing Then
             Return
         End If
@@ -304,7 +304,7 @@ Public Class Inventory
         End Select
     End Function
 
-    Private Sub btupdate_Click(sender As Object, e As EventArgs)
+    Private Sub btupdate_Click(sender As Object, e As EventArgs) Handles btupdate.Click
         If selectedInventoryId <= 0 Then
             MessageBox.Show("Select a PC to update.")
             Return
@@ -312,7 +312,7 @@ Public Class Inventory
 
         Infoupdate.SetInventoryId(selectedInventoryId)
         Infoupdate.SetPcNumberSelection(selectedPcNumber)
-        InfoView.SetLabSelection(cblabnumber.Text)
+        Infoupdate.SetLabSelection(cblabnumber.Text)
 
         Infoupdate.txtMotherboard.Text = lblMotherboard.Text
         Infoupdate.txtCPU.Text = lblCPU.Text
@@ -340,15 +340,15 @@ Public Class Inventory
         Infoupdate.cmbRamQty3.Text = lblRamQty3.Text
         Infoupdate.cmbRamQty4.Text = lblRamQty4.Text
 
-        Infoupdate.SetCapacitySelections(GetStorageCapacityValues, GetRamCapacityValues)
-        Infoupdate.SetDriveTypeSelections(GetStorageDriveTypeValues)
+        Infoupdate.SetCapacitySelections(GetStorageCapacityValues(), GetRamCapacityValues())
+        Infoupdate.SetDriveTypeSelections(GetStorageDriveTypeValues())
 
         Infoupdate.txtMonitor.Text = lblMonitor.Text
         Infoupdate.txtKeyboard.Text = lblKeyboard.Text
         Infoupdate.txtMouse.Text = lblMouse.Text
 
-        Infoupdate.Show
-        Hide
+        Infoupdate.Show()
+        Hide()
     End Sub
 
     Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
@@ -357,14 +357,14 @@ Public Class Inventory
 
     End Sub
 
-    Private Sub btnUpdate_Click(sender As Object, e As EventArgs)
+    Private Sub btnUpdate_Click(sender As Object, e As EventArgs) Handles btnUpdate.Click
         btupdate_Click(sender, e)
 
     End Sub
 
-    Private Sub btnCreate_Click(sender As Object, e As EventArgs)
-        Infocreate.Show
-        Hide
+    Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
+        Infocreate.Show()
+        Me.Hide()
 
     End Sub
 
