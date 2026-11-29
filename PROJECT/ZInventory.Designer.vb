@@ -32,32 +32,32 @@ Partial Class ZInventory
         Panel2 = New Panel()
         gbComputer20 = New GroupBox()
         btnEdit20 = New Button()
-        PictureBox16 = New PictureBox()
+        PictureBox20 = New PictureBox()
         btnView20 = New Button()
         btnDelete20 = New Button()
         gbComputer15 = New GroupBox()
         btnEdit15 = New Button()
-        PictureBox11 = New PictureBox()
+        PictureBox15 = New PictureBox()
         btnView15 = New Button()
         btnDelete15 = New Button()
         gbComputer10 = New GroupBox()
         btnEdit10 = New Button()
-        PictureBox6 = New PictureBox()
+        PictureBox10 = New PictureBox()
         btnView10 = New Button()
         btnDelete10 = New Button()
         gbComputer14 = New GroupBox()
         btnEdit14 = New Button()
-        PictureBox12 = New PictureBox()
+        PictureBox14 = New PictureBox()
         btnView14 = New Button()
         btnDelete14 = New Button()
         gbComputer19 = New GroupBox()
         btnEdit19 = New Button()
-        PictureBox17 = New PictureBox()
+        PictureBox19 = New PictureBox()
         btnView19 = New Button()
         btnDelete19 = New Button()
         gbComputer17 = New GroupBox()
         btnEdit17 = New Button()
-        PictureBox19 = New PictureBox()
+        PictureBox17 = New PictureBox()
         btnView17 = New Button()
         btnDelete17 = New Button()
         gbComputer5 = New GroupBox()
@@ -67,7 +67,7 @@ Partial Class ZInventory
         btnDelete5 = New Button()
         gbComputer16 = New GroupBox()
         btnEdit16 = New Button()
-        PictureBox20 = New PictureBox()
+        PictureBox16 = New PictureBox()
         btnView16 = New Button()
         btnDelete16 = New Button()
         gbComputer18 = New GroupBox()
@@ -82,12 +82,12 @@ Partial Class ZInventory
         btnDelete13 = New Button()
         gbComputer9 = New GroupBox()
         btnEdit9 = New Button()
-        PictureBox7 = New PictureBox()
+        PictureBox9 = New PictureBox()
         btnView9 = New Button()
         btnDelete9 = New Button()
         gbComputer12 = New GroupBox()
         btnEdit12 = New Button()
-        PictureBox14 = New PictureBox()
+        PictureBox12 = New PictureBox()
         btnView12 = New Button()
         btnDelete12 = New Button()
         gbComputer4 = New GroupBox()
@@ -97,7 +97,7 @@ Partial Class ZInventory
         btnDelete4 = New Button()
         gbComputer11 = New GroupBox()
         btnEdit11 = New Button()
-        PictureBox15 = New PictureBox()
+        PictureBox11 = New PictureBox()
         btnView11 = New Button()
         btnDelete11 = New Button()
         gbComputer8 = New GroupBox()
@@ -112,7 +112,7 @@ Partial Class ZInventory
         btnDelete3 = New Button()
         gbComputer7 = New GroupBox()
         btnEdit7 = New Button()
-        PictureBox9 = New PictureBox()
+        PictureBox7 = New PictureBox()
         btnView7 = New Button()
         btnDelete7 = New Button()
         gbComputer2 = New GroupBox()
@@ -122,7 +122,7 @@ Partial Class ZInventory
         btnDelete2 = New Button()
         gbComputer6 = New GroupBox()
         btnEdit6 = New Button()
-        PictureBox10 = New PictureBox()
+        PictureBox6 = New PictureBox()
         btnView6 = New Button()
         btnDelete6 = New Button()
         gbAdd = New GroupBox()
@@ -141,43 +141,43 @@ Partial Class ZInventory
         CType(PictureBox21, ComponentModel.ISupportInitialize).BeginInit()
         Panel2.SuspendLayout()
         gbComputer20.SuspendLayout()
-        CType(PictureBox16, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox20, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer15.SuspendLayout()
-        CType(PictureBox11, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox15, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer10.SuspendLayout()
-        CType(PictureBox6, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox10, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer14.SuspendLayout()
-        CType(PictureBox12, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox14, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer19.SuspendLayout()
-        CType(PictureBox17, ComponentModel.ISupportInitialize).BeginInit()
-        gbComputer17.SuspendLayout()
         CType(PictureBox19, ComponentModel.ISupportInitialize).BeginInit()
+        gbComputer17.SuspendLayout()
+        CType(PictureBox17, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer5.SuspendLayout()
         CType(PictureBox5, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer16.SuspendLayout()
-        CType(PictureBox20, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox16, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer18.SuspendLayout()
         CType(PictureBox18, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer13.SuspendLayout()
         CType(PictureBox13, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer9.SuspendLayout()
-        CType(PictureBox7, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox9, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer12.SuspendLayout()
-        CType(PictureBox14, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox12, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer4.SuspendLayout()
         CType(PictureBox4, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer11.SuspendLayout()
-        CType(PictureBox15, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox11, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer8.SuspendLayout()
         CType(PictureBox8, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer3.SuspendLayout()
         CType(PictureBox3, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer7.SuspendLayout()
-        CType(PictureBox9, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox7, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer2.SuspendLayout()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
         gbComputer6.SuspendLayout()
-        CType(PictureBox10, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox6, ComponentModel.ISupportInitialize).BeginInit()
         gbAdd.SuspendLayout()
         gbComputer1.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
@@ -297,7 +297,7 @@ Partial Class ZInventory
         ' 
         gbComputer20.BackColor = Color.Transparent
         gbComputer20.Controls.Add(btnEdit20)
-        gbComputer20.Controls.Add(PictureBox16)
+        gbComputer20.Controls.Add(PictureBox20)
         gbComputer20.Controls.Add(btnView20)
         gbComputer20.Controls.Add(btnDelete20)
         gbComputer20.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -318,15 +318,15 @@ Partial Class ZInventory
         btnEdit20.Text = "EDIT"
         btnEdit20.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox16
+        ' PictureBox20
         ' 
-        PictureBox16.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox16.Location = New Point(0, 49)
-        PictureBox16.Name = "PictureBox16"
-        PictureBox16.Size = New Size(341, 289)
-        PictureBox16.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox16.TabIndex = 0
-        PictureBox16.TabStop = False
+        PictureBox20.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox20.Location = New Point(0, 49)
+        PictureBox20.Name = "PictureBox20"
+        PictureBox20.Size = New Size(341, 289)
+        PictureBox20.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox20.TabIndex = 0
+        PictureBox20.TabStop = False
         ' 
         ' btnView20
         ' 
@@ -352,7 +352,7 @@ Partial Class ZInventory
         ' 
         gbComputer15.BackColor = Color.Transparent
         gbComputer15.Controls.Add(btnEdit15)
-        gbComputer15.Controls.Add(PictureBox11)
+        gbComputer15.Controls.Add(PictureBox15)
         gbComputer15.Controls.Add(btnView15)
         gbComputer15.Controls.Add(btnDelete15)
         gbComputer15.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -373,15 +373,15 @@ Partial Class ZInventory
         btnEdit15.Text = "EDIT"
         btnEdit15.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox11
+        ' PictureBox15
         ' 
-        PictureBox11.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox11.Location = New Point(0, 49)
-        PictureBox11.Name = "PictureBox11"
-        PictureBox11.Size = New Size(341, 289)
-        PictureBox11.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox11.TabIndex = 0
-        PictureBox11.TabStop = False
+        PictureBox15.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox15.Location = New Point(0, 49)
+        PictureBox15.Name = "PictureBox15"
+        PictureBox15.Size = New Size(341, 289)
+        PictureBox15.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox15.TabIndex = 0
+        PictureBox15.TabStop = False
         ' 
         ' btnView15
         ' 
@@ -407,7 +407,7 @@ Partial Class ZInventory
         ' 
         gbComputer10.BackColor = Color.Transparent
         gbComputer10.Controls.Add(btnEdit10)
-        gbComputer10.Controls.Add(PictureBox6)
+        gbComputer10.Controls.Add(PictureBox10)
         gbComputer10.Controls.Add(btnView10)
         gbComputer10.Controls.Add(btnDelete10)
         gbComputer10.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -428,15 +428,15 @@ Partial Class ZInventory
         btnEdit10.Text = "EDIT"
         btnEdit10.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox6
+        ' PictureBox10
         ' 
-        PictureBox6.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox6.Location = New Point(0, 49)
-        PictureBox6.Name = "PictureBox6"
-        PictureBox6.Size = New Size(341, 289)
-        PictureBox6.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox6.TabIndex = 0
-        PictureBox6.TabStop = False
+        PictureBox10.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox10.Location = New Point(0, 49)
+        PictureBox10.Name = "PictureBox10"
+        PictureBox10.Size = New Size(341, 289)
+        PictureBox10.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox10.TabIndex = 0
+        PictureBox10.TabStop = False
         ' 
         ' btnView10
         ' 
@@ -462,7 +462,7 @@ Partial Class ZInventory
         ' 
         gbComputer14.BackColor = Color.Transparent
         gbComputer14.Controls.Add(btnEdit14)
-        gbComputer14.Controls.Add(PictureBox12)
+        gbComputer14.Controls.Add(PictureBox14)
         gbComputer14.Controls.Add(btnView14)
         gbComputer14.Controls.Add(btnDelete14)
         gbComputer14.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -483,15 +483,15 @@ Partial Class ZInventory
         btnEdit14.Text = "EDIT"
         btnEdit14.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox12
+        ' PictureBox14
         ' 
-        PictureBox12.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox12.Location = New Point(0, 49)
-        PictureBox12.Name = "PictureBox12"
-        PictureBox12.Size = New Size(341, 289)
-        PictureBox12.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox12.TabIndex = 0
-        PictureBox12.TabStop = False
+        PictureBox14.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox14.Location = New Point(0, 49)
+        PictureBox14.Name = "PictureBox14"
+        PictureBox14.Size = New Size(341, 289)
+        PictureBox14.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox14.TabIndex = 0
+        PictureBox14.TabStop = False
         ' 
         ' btnView14
         ' 
@@ -517,7 +517,7 @@ Partial Class ZInventory
         ' 
         gbComputer19.BackColor = Color.Transparent
         gbComputer19.Controls.Add(btnEdit19)
-        gbComputer19.Controls.Add(PictureBox17)
+        gbComputer19.Controls.Add(PictureBox19)
         gbComputer19.Controls.Add(btnView19)
         gbComputer19.Controls.Add(btnDelete19)
         gbComputer19.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -538,15 +538,15 @@ Partial Class ZInventory
         btnEdit19.Text = "EDIT"
         btnEdit19.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox17
+        ' PictureBox19
         ' 
-        PictureBox17.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox17.Location = New Point(0, 49)
-        PictureBox17.Name = "PictureBox17"
-        PictureBox17.Size = New Size(341, 289)
-        PictureBox17.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox17.TabIndex = 0
-        PictureBox17.TabStop = False
+        PictureBox19.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox19.Location = New Point(0, 49)
+        PictureBox19.Name = "PictureBox19"
+        PictureBox19.Size = New Size(341, 289)
+        PictureBox19.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox19.TabIndex = 0
+        PictureBox19.TabStop = False
         ' 
         ' btnView19
         ' 
@@ -572,7 +572,7 @@ Partial Class ZInventory
         ' 
         gbComputer17.BackColor = Color.Transparent
         gbComputer17.Controls.Add(btnEdit17)
-        gbComputer17.Controls.Add(PictureBox19)
+        gbComputer17.Controls.Add(PictureBox17)
         gbComputer17.Controls.Add(btnView17)
         gbComputer17.Controls.Add(btnDelete17)
         gbComputer17.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -593,15 +593,15 @@ Partial Class ZInventory
         btnEdit17.Text = "EDIT"
         btnEdit17.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox19
+        ' PictureBox17
         ' 
-        PictureBox19.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox19.Location = New Point(0, 49)
-        PictureBox19.Name = "PictureBox19"
-        PictureBox19.Size = New Size(341, 289)
-        PictureBox19.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox19.TabIndex = 0
-        PictureBox19.TabStop = False
+        PictureBox17.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox17.Location = New Point(0, 49)
+        PictureBox17.Name = "PictureBox17"
+        PictureBox17.Size = New Size(341, 289)
+        PictureBox17.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox17.TabIndex = 0
+        PictureBox17.TabStop = False
         ' 
         ' btnView17
         ' 
@@ -682,7 +682,7 @@ Partial Class ZInventory
         ' 
         gbComputer16.BackColor = Color.Transparent
         gbComputer16.Controls.Add(btnEdit16)
-        gbComputer16.Controls.Add(PictureBox20)
+        gbComputer16.Controls.Add(PictureBox16)
         gbComputer16.Controls.Add(btnView16)
         gbComputer16.Controls.Add(btnDelete16)
         gbComputer16.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -703,15 +703,15 @@ Partial Class ZInventory
         btnEdit16.Text = "EDIT"
         btnEdit16.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox20
+        ' PictureBox16
         ' 
-        PictureBox20.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox20.Location = New Point(0, 49)
-        PictureBox20.Name = "PictureBox20"
-        PictureBox20.Size = New Size(341, 289)
-        PictureBox20.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox20.TabIndex = 0
-        PictureBox20.TabStop = False
+        PictureBox16.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox16.Location = New Point(0, 49)
+        PictureBox16.Name = "PictureBox16"
+        PictureBox16.Size = New Size(341, 289)
+        PictureBox16.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox16.TabIndex = 0
+        PictureBox16.TabStop = False
         ' 
         ' btnView16
         ' 
@@ -847,7 +847,7 @@ Partial Class ZInventory
         ' 
         gbComputer9.BackColor = Color.Transparent
         gbComputer9.Controls.Add(btnEdit9)
-        gbComputer9.Controls.Add(PictureBox7)
+        gbComputer9.Controls.Add(PictureBox9)
         gbComputer9.Controls.Add(btnView9)
         gbComputer9.Controls.Add(btnDelete9)
         gbComputer9.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -868,15 +868,15 @@ Partial Class ZInventory
         btnEdit9.Text = "EDIT"
         btnEdit9.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox7
+        ' PictureBox9
         ' 
-        PictureBox7.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox7.Location = New Point(0, 49)
-        PictureBox7.Name = "PictureBox7"
-        PictureBox7.Size = New Size(341, 289)
-        PictureBox7.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox7.TabIndex = 0
-        PictureBox7.TabStop = False
+        PictureBox9.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox9.Location = New Point(0, 49)
+        PictureBox9.Name = "PictureBox9"
+        PictureBox9.Size = New Size(341, 289)
+        PictureBox9.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox9.TabIndex = 0
+        PictureBox9.TabStop = False
         ' 
         ' btnView9
         ' 
@@ -902,7 +902,7 @@ Partial Class ZInventory
         ' 
         gbComputer12.BackColor = Color.Transparent
         gbComputer12.Controls.Add(btnEdit12)
-        gbComputer12.Controls.Add(PictureBox14)
+        gbComputer12.Controls.Add(PictureBox12)
         gbComputer12.Controls.Add(btnView12)
         gbComputer12.Controls.Add(btnDelete12)
         gbComputer12.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -923,15 +923,15 @@ Partial Class ZInventory
         btnEdit12.Text = "EDIT"
         btnEdit12.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox14
+        ' PictureBox12
         ' 
-        PictureBox14.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox14.Location = New Point(0, 49)
-        PictureBox14.Name = "PictureBox14"
-        PictureBox14.Size = New Size(341, 289)
-        PictureBox14.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox14.TabIndex = 0
-        PictureBox14.TabStop = False
+        PictureBox12.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox12.Location = New Point(0, 49)
+        PictureBox12.Name = "PictureBox12"
+        PictureBox12.Size = New Size(341, 289)
+        PictureBox12.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox12.TabIndex = 0
+        PictureBox12.TabStop = False
         ' 
         ' btnView12
         ' 
@@ -1012,7 +1012,7 @@ Partial Class ZInventory
         ' 
         gbComputer11.BackColor = Color.Transparent
         gbComputer11.Controls.Add(btnEdit11)
-        gbComputer11.Controls.Add(PictureBox15)
+        gbComputer11.Controls.Add(PictureBox11)
         gbComputer11.Controls.Add(btnView11)
         gbComputer11.Controls.Add(btnDelete11)
         gbComputer11.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -1033,15 +1033,15 @@ Partial Class ZInventory
         btnEdit11.Text = "EDIT"
         btnEdit11.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox15
+        ' PictureBox11
         ' 
-        PictureBox15.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox15.Location = New Point(0, 49)
-        PictureBox15.Name = "PictureBox15"
-        PictureBox15.Size = New Size(341, 289)
-        PictureBox15.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox15.TabIndex = 0
-        PictureBox15.TabStop = False
+        PictureBox11.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox11.Location = New Point(0, 49)
+        PictureBox11.Name = "PictureBox11"
+        PictureBox11.Size = New Size(341, 289)
+        PictureBox11.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox11.TabIndex = 0
+        PictureBox11.TabStop = False
         ' 
         ' btnView11
         ' 
@@ -1177,7 +1177,7 @@ Partial Class ZInventory
         ' 
         gbComputer7.BackColor = Color.Transparent
         gbComputer7.Controls.Add(btnEdit7)
-        gbComputer7.Controls.Add(PictureBox9)
+        gbComputer7.Controls.Add(PictureBox7)
         gbComputer7.Controls.Add(btnView7)
         gbComputer7.Controls.Add(btnDelete7)
         gbComputer7.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -1198,15 +1198,15 @@ Partial Class ZInventory
         btnEdit7.Text = "EDIT"
         btnEdit7.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox9
+        ' PictureBox7
         ' 
-        PictureBox9.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox9.Location = New Point(0, 49)
-        PictureBox9.Name = "PictureBox9"
-        PictureBox9.Size = New Size(341, 289)
-        PictureBox9.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox9.TabIndex = 0
-        PictureBox9.TabStop = False
+        PictureBox7.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox7.Location = New Point(0, 49)
+        PictureBox7.Name = "PictureBox7"
+        PictureBox7.Size = New Size(341, 289)
+        PictureBox7.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox7.TabIndex = 0
+        PictureBox7.TabStop = False
         ' 
         ' btnView7
         ' 
@@ -1287,7 +1287,7 @@ Partial Class ZInventory
         ' 
         gbComputer6.BackColor = Color.Transparent
         gbComputer6.Controls.Add(btnEdit6)
-        gbComputer6.Controls.Add(PictureBox10)
+        gbComputer6.Controls.Add(PictureBox6)
         gbComputer6.Controls.Add(btnView6)
         gbComputer6.Controls.Add(btnDelete6)
         gbComputer6.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
@@ -1308,15 +1308,15 @@ Partial Class ZInventory
         btnEdit6.Text = "EDIT"
         btnEdit6.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox10
+        ' PictureBox6
         ' 
-        PictureBox10.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
-        PictureBox10.Location = New Point(0, 49)
-        PictureBox10.Name = "PictureBox10"
-        PictureBox10.Size = New Size(341, 289)
-        PictureBox10.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox10.TabIndex = 0
-        PictureBox10.TabStop = False
+        PictureBox6.Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase
+        PictureBox6.Location = New Point(0, 49)
+        PictureBox6.Name = "PictureBox6"
+        PictureBox6.Size = New Size(341, 289)
+        PictureBox6.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox6.TabIndex = 0
+        PictureBox6.TabStop = False
         ' 
         ' btnView6
         ' 
@@ -1472,7 +1472,6 @@ Partial Class ZInventory
         Controls.Add(Panel2)
         Controls.Add(Panel1)
         FormBorderStyle = FormBorderStyle.None
-        MaximumSize = New Size(2181, 1355)
         MinimumSize = New Size(2181, 1355)
         Name = "ZInventory"
         StartPosition = FormStartPosition.CenterScreen
@@ -1482,43 +1481,43 @@ Partial Class ZInventory
         CType(PictureBox21, ComponentModel.ISupportInitialize).EndInit()
         Panel2.ResumeLayout(False)
         gbComputer20.ResumeLayout(False)
-        CType(PictureBox16, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox20, ComponentModel.ISupportInitialize).EndInit()
         gbComputer15.ResumeLayout(False)
-        CType(PictureBox11, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox15, ComponentModel.ISupportInitialize).EndInit()
         gbComputer10.ResumeLayout(False)
-        CType(PictureBox6, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox10, ComponentModel.ISupportInitialize).EndInit()
         gbComputer14.ResumeLayout(False)
-        CType(PictureBox12, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox14, ComponentModel.ISupportInitialize).EndInit()
         gbComputer19.ResumeLayout(False)
-        CType(PictureBox17, ComponentModel.ISupportInitialize).EndInit()
-        gbComputer17.ResumeLayout(False)
         CType(PictureBox19, ComponentModel.ISupportInitialize).EndInit()
+        gbComputer17.ResumeLayout(False)
+        CType(PictureBox17, ComponentModel.ISupportInitialize).EndInit()
         gbComputer5.ResumeLayout(False)
         CType(PictureBox5, ComponentModel.ISupportInitialize).EndInit()
         gbComputer16.ResumeLayout(False)
-        CType(PictureBox20, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox16, ComponentModel.ISupportInitialize).EndInit()
         gbComputer18.ResumeLayout(False)
         CType(PictureBox18, ComponentModel.ISupportInitialize).EndInit()
         gbComputer13.ResumeLayout(False)
         CType(PictureBox13, ComponentModel.ISupportInitialize).EndInit()
         gbComputer9.ResumeLayout(False)
-        CType(PictureBox7, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox9, ComponentModel.ISupportInitialize).EndInit()
         gbComputer12.ResumeLayout(False)
-        CType(PictureBox14, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox12, ComponentModel.ISupportInitialize).EndInit()
         gbComputer4.ResumeLayout(False)
         CType(PictureBox4, ComponentModel.ISupportInitialize).EndInit()
         gbComputer11.ResumeLayout(False)
-        CType(PictureBox15, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox11, ComponentModel.ISupportInitialize).EndInit()
         gbComputer8.ResumeLayout(False)
         CType(PictureBox8, ComponentModel.ISupportInitialize).EndInit()
         gbComputer3.ResumeLayout(False)
         CType(PictureBox3, ComponentModel.ISupportInitialize).EndInit()
         gbComputer7.ResumeLayout(False)
-        CType(PictureBox9, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox7, ComponentModel.ISupportInitialize).EndInit()
         gbComputer2.ResumeLayout(False)
         CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
         gbComputer6.ResumeLayout(False)
-        CType(PictureBox10, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox6, ComponentModel.ISupportInitialize).EndInit()
         gbAdd.ResumeLayout(False)
         gbComputer1.ResumeLayout(False)
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
@@ -1557,12 +1556,12 @@ Partial Class ZInventory
     Friend WithEvents btnDelete2 As Button
     Friend WithEvents gbComputer10 As GroupBox
     Friend WithEvents btnEdit10 As Button
-    Friend WithEvents PictureBox6 As PictureBox
+    Friend WithEvents PictureBox10 As PictureBox
     Friend WithEvents btnView10 As Button
     Friend WithEvents btnDelete10 As Button
     Friend WithEvents gbComputer9 As GroupBox
     Friend WithEvents btnEdit9 As Button
-    Friend WithEvents PictureBox7 As PictureBox
+    Friend WithEvents PictureBox9 As PictureBox
     Friend WithEvents btnView9 As Button
     Friend WithEvents btnDelete9 As Button
     Friend WithEvents gbComputer8 As GroupBox
@@ -1572,27 +1571,27 @@ Partial Class ZInventory
     Friend WithEvents btnDelete8 As Button
     Friend WithEvents gbComputer7 As GroupBox
     Friend WithEvents btnEdit7 As Button
-    Friend WithEvents PictureBox9 As PictureBox
+    Friend WithEvents PictureBox7 As PictureBox
     Friend WithEvents btnView7 As Button
     Friend WithEvents btnDelete7 As Button
     Friend WithEvents gbComputer6 As GroupBox
     Friend WithEvents btnEdit6 As Button
-    Friend WithEvents PictureBox10 As PictureBox
+    Friend WithEvents PictureBox6 As PictureBox
     Friend WithEvents btnView6 As Button
     Friend WithEvents btnDelete6 As Button
     Friend WithEvents gbComputer20 As GroupBox
     Friend WithEvents btnEdit20 As Button
-    Friend WithEvents PictureBox16 As PictureBox
+    Friend WithEvents PictureBox20 As PictureBox
     Friend WithEvents btnView20 As Button
     Friend WithEvents btnDelete20 As Button
     Friend WithEvents gbComputer15 As GroupBox
     Friend WithEvents btnEdit15 As Button
-    Friend WithEvents PictureBox11 As PictureBox
+    Friend WithEvents PictureBox15 As PictureBox
     Friend WithEvents btnView15 As Button
     Friend WithEvents btnDelete15 As Button
     Friend WithEvents gbComputer19 As GroupBox
     Friend WithEvents btnEdit19 As Button
-    Friend WithEvents PictureBox17 As PictureBox
+    Friend WithEvents PictureBox19 As PictureBox
     Friend WithEvents btnView19 As Button
     Friend WithEvents btnDelete19 As Button
     Friend WithEvents gbComputer18 As GroupBox
@@ -1602,17 +1601,17 @@ Partial Class ZInventory
     Friend WithEvents btnDelete18 As Button
     Friend WithEvents gbComputer14 As GroupBox
     Friend WithEvents btnEdit14 As Button
-    Friend WithEvents PictureBox12 As PictureBox
+    Friend WithEvents PictureBox14 As PictureBox
     Friend WithEvents btnView14 As Button
     Friend WithEvents btnDelete14 As Button
     Friend WithEvents gbComputer17 As GroupBox
     Friend WithEvents btnEdit17 As Button
-    Friend WithEvents PictureBox19 As PictureBox
+    Friend WithEvents PictureBox17 As PictureBox
     Friend WithEvents btnView17 As Button
     Friend WithEvents btnDelete17 As Button
     Friend WithEvents gbComputer16 As GroupBox
     Friend WithEvents btnEdit16 As Button
-    Friend WithEvents PictureBox20 As PictureBox
+    Friend WithEvents PictureBox16 As PictureBox
     Friend WithEvents btnView16 As Button
     Friend WithEvents btnDelete16 As Button
     Friend WithEvents gbComputer13 As GroupBox
@@ -1622,12 +1621,12 @@ Partial Class ZInventory
     Friend WithEvents btnDelete13 As Button
     Friend WithEvents gbComputer12 As GroupBox
     Friend WithEvents btnEdit12 As Button
-    Friend WithEvents PictureBox14 As PictureBox
+    Friend WithEvents PictureBox12 As PictureBox
     Friend WithEvents btnView12 As Button
     Friend WithEvents btnDelete12 As Button
     Friend WithEvents gbComputer11 As GroupBox
     Friend WithEvents btnEdit11 As Button
-    Friend WithEvents PictureBox15 As PictureBox
+    Friend WithEvents PictureBox11 As PictureBox
     Friend WithEvents btnView11 As Button
     Friend WithEvents btnDelete11 As Button
     Friend WithEvents cbLaboratory As ComboBox
