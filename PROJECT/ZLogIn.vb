@@ -1,7 +1,7 @@
 ﻿Imports System.Windows.Forms.VisualStyles.VisualStyleElement
 Imports MySql.Data.MySqlClient
 
-Public Class LogIn
+Public Class ZLogIn
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
         Dim uname As String = txtusername.Text.Trim()
         Dim pword As String = txtpassword.Text
@@ -36,7 +36,7 @@ Public Class LogIn
                 txtusername.Focus()
 
             ElseIf result.ToString() = pword Then
-                Dasboard.Show()
+                ZDashboard.Show()
                 Me.Hide()
                 txtusername.Clear()
                 txtpassword.Clear()

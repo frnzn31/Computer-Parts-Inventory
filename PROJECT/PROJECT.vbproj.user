@@ -4,22 +4,25 @@
     <_LastSelectedProfileId>C:\Users\ASUS\.copilot\repos\copilot-worktrees\Computer-Parts-Inventory\fr3yz-ops-friendly-happiness\PROJECT\My Project\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Update="Dasboard.vb">
+    <Compile Update="ZAdding.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="InfoProfile.vb">
+    <Compile Update="ZDashboard.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="InfoAdding.vb">
+    <Compile Update="ZEdit.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="InfoView.vb">
+    <Compile Update="ZInventory.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Inventory.vb">
+    <Compile Update="ZLogIn.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="LogIn.vb">
+    <Compile Update="ZProfile.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ZView.vb">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>
