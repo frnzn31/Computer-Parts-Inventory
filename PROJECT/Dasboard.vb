@@ -5,15 +5,15 @@
 
     End Sub
 
-    Private Sub btnUpdate_Click(sender As Object, e As EventArgs) Handles btnUpdate.Click
-        Infoupdate.Show()
-        Me.Hide()
+    Private Sub btnUpdate_Click(sender As Object, e As EventArgs)
+        Infoupdate.Show
+        Hide
 
     End Sub
 
-    Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
-        Infocreate.Show()
-        Me.Hide()
+    Private Sub btnCreate_Click(sender As Object, e As EventArgs)
+        Infocreate.Show
+        Hide
 
     End Sub
 
