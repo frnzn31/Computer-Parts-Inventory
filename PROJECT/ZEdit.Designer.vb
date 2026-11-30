@@ -766,7 +766,7 @@ Partial Class ZEdit
         ' 
         cbDriveType4.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbDriveType4.FormattingEnabled = True
-        cbDriveType4.Items.AddRange(New Object() {"SDD", "HDD"})
+        cbDriveType4.Items.AddRange(New Object() {"SSD", "HDD"})
         cbDriveType4.Location = New Point(55, 403)
         cbDriveType4.Margin = New Padding(2, 2, 2, 2)
         cbDriveType4.Name = "cbDriveType4"
@@ -844,7 +844,7 @@ Partial Class ZEdit
         ' 
         cbDriveType1.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbDriveType1.FormattingEnabled = True
-        cbDriveType1.Items.AddRange(New Object() {"SDD", "HDD"})
+        cbDriveType1.Items.AddRange(New Object() {"SSD", "HDD"})
         cbDriveType1.Location = New Point(55, 113)
         cbDriveType1.Margin = New Padding(2, 2, 2, 2)
         cbDriveType1.Name = "cbDriveType1"
@@ -855,7 +855,7 @@ Partial Class ZEdit
         ' 
         cbDriveType3.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbDriveType3.FormattingEnabled = True
-        cbDriveType3.Items.AddRange(New Object() {"SDD", "HDD"})
+        cbDriveType3.Items.AddRange(New Object() {"SSD", "HDD"})
         cbDriveType3.Location = New Point(55, 306)
         cbDriveType3.Margin = New Padding(2, 2, 2, 2)
         cbDriveType3.Name = "cbDriveType3"
@@ -877,7 +877,7 @@ Partial Class ZEdit
         ' 
         cbDriveType2.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbDriveType2.FormattingEnabled = True
-        cbDriveType2.Items.AddRange(New Object() {"SDD", "HDD"})
+        cbDriveType2.Items.AddRange(New Object() {"SSD", "HDD"})
         cbDriveType2.Location = New Point(55, 209)
         cbDriveType2.Margin = New Padding(2, 2, 2, 2)
         cbDriveType2.Name = "cbDriveType2"

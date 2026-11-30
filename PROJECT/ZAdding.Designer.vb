@@ -115,7 +115,7 @@ Partial Class ZAdding
         btnLogout.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
         btnLogout.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnLogout.Location = New Point(597, 719)
-        btnLogout.Margin = New Padding(2, 2, 2, 2)
+        btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(170, 37)
         btnLogout.TabIndex = 2
@@ -135,7 +135,7 @@ Partial Class ZAdding
         Panel2.Controls.Add(GroupBox1)
         Panel2.Dock = DockStyle.Fill
         Panel2.Location = New Point(0, 0)
-        Panel2.Margin = New Padding(2, 2, 2, 2)
+        Panel2.Margin = New Padding(2)
         Panel2.Name = "Panel2"
         Panel2.Size = New Size(1035, 777)
         Panel2.TabIndex = 2
@@ -158,7 +158,7 @@ Partial Class ZAdding
         btnClear.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
         btnClear.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnClear.Location = New Point(806, 719)
-        btnClear.Margin = New Padding(2, 2, 2, 2)
+        btnClear.Margin = New Padding(2)
         btnClear.Name = "btnClear"
         btnClear.Size = New Size(170, 37)
         btnClear.TabIndex = 44
@@ -170,7 +170,7 @@ Partial Class ZAdding
         btnCreate.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
         btnCreate.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnCreate.Location = New Point(695, 668)
-        btnCreate.Margin = New Padding(2, 2, 2, 2)
+        btnCreate.Margin = New Padding(2)
         btnCreate.Name = "btnCreate"
         btnCreate.Size = New Size(189, 37)
         btnCreate.TabIndex = 3
@@ -206,9 +206,9 @@ Partial Class ZAdding
         GroupBox4.Controls.Add(Label20)
         GroupBox4.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         GroupBox4.Location = New Point(541, 47)
-        GroupBox4.Margin = New Padding(2, 2, 2, 2)
+        GroupBox4.Margin = New Padding(2)
         GroupBox4.Name = "GroupBox4"
-        GroupBox4.Padding = New Padding(2, 2, 2, 2)
+        GroupBox4.Padding = New Padding(2)
         GroupBox4.Size = New Size(480, 429)
         GroupBox4.TabIndex = 43
         GroupBox4.TabStop = False
@@ -312,11 +312,12 @@ Partial Class ZAdding
         ' 
         ' ComboBox1
         ' 
+        ComboBox1.DropDownStyle = ComboBoxStyle.DropDownList
         ComboBox1.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         ComboBox1.FormattingEnabled = True
         ComboBox1.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
         ComboBox1.Location = New Point(231, 396)
-        ComboBox1.Margin = New Padding(2, 2, 2, 2)
+        ComboBox1.Margin = New Padding(2)
         ComboBox1.Name = "ComboBox1"
         ComboBox1.Size = New Size(140, 25)
         ComboBox1.TabIndex = 42
@@ -325,7 +326,7 @@ Partial Class ZAdding
         ' 
         txtRAM1.Font = New Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         txtRAM1.Location = New Point(139, 37)
-        txtRAM1.Margin = New Padding(2, 2, 2, 2)
+        txtRAM1.Margin = New Padding(2)
         txtRAM1.Multiline = True
         txtRAM1.Name = "txtRAM1"
         txtRAM1.Size = New Size(328, 42)
@@ -359,7 +360,7 @@ Partial Class ZAdding
         ' 
         txtRAM2.Font = New Font("Segoe UI", 18F)
         txtRAM2.Location = New Point(139, 134)
-        txtRAM2.Margin = New Padding(2, 2, 2, 2)
+        txtRAM2.Margin = New Padding(2)
         txtRAM2.Multiline = True
         txtRAM2.Name = "txtRAM2"
         txtRAM2.Size = New Size(328, 42)
@@ -369,7 +370,7 @@ Partial Class ZAdding
         ' 
         txtRAM4.Font = New Font("Segoe UI", 18F)
         txtRAM4.Location = New Point(139, 327)
-        txtRAM4.Margin = New Padding(2, 2, 2, 2)
+        txtRAM4.Margin = New Padding(2)
         txtRAM4.Multiline = True
         txtRAM4.Name = "txtRAM4"
         txtRAM4.Size = New Size(328, 42)
@@ -377,44 +378,48 @@ Partial Class ZAdding
         ' 
         ' ComboBox2
         ' 
+        ComboBox2.DropDownStyle = ComboBoxStyle.DropDownList
         ComboBox2.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         ComboBox2.FormattingEnabled = True
         ComboBox2.Items.AddRange(New Object() {"250 GB", "500 GB", "1 TB"})
         ComboBox2.Location = New Point(88, 396)
-        ComboBox2.Margin = New Padding(2, 2, 2, 2)
+        ComboBox2.Margin = New Padding(2)
         ComboBox2.Name = "ComboBox2"
         ComboBox2.Size = New Size(140, 25)
         ComboBox2.TabIndex = 41
         ' 
         ' ComboBox9
         ' 
+        ComboBox9.DropDownStyle = ComboBoxStyle.DropDownList
         ComboBox9.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         ComboBox9.FormattingEnabled = True
         ComboBox9.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
         ComboBox9.Location = New Point(231, 106)
-        ComboBox9.Margin = New Padding(2, 2, 2, 2)
+        ComboBox9.Margin = New Padding(2)
         ComboBox9.Name = "ComboBox9"
         ComboBox9.Size = New Size(140, 25)
         ComboBox9.TabIndex = 25
         ' 
         ' ComboBox5
         ' 
+        ComboBox5.DropDownStyle = ComboBoxStyle.DropDownList
         ComboBox5.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         ComboBox5.FormattingEnabled = True
         ComboBox5.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
         ComboBox5.Location = New Point(231, 203)
-        ComboBox5.Margin = New Padding(2, 2, 2, 2)
+        ComboBox5.Margin = New Padding(2)
         ComboBox5.Name = "ComboBox5"
         ComboBox5.Size = New Size(140, 25)
         ComboBox5.TabIndex = 36
         ' 
         ' ComboBox3
         ' 
+        ComboBox3.DropDownStyle = ComboBoxStyle.DropDownList
         ComboBox3.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         ComboBox3.FormattingEnabled = True
         ComboBox3.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
         ComboBox3.Location = New Point(231, 299)
-        ComboBox3.Margin = New Padding(2, 2, 2, 2)
+        ComboBox3.Margin = New Padding(2)
         ComboBox3.Name = "ComboBox3"
         ComboBox3.Size = New Size(140, 25)
         ComboBox3.TabIndex = 39
@@ -423,7 +428,7 @@ Partial Class ZAdding
         ' 
         txtRAM3.Font = New Font("Segoe UI", 18F)
         txtRAM3.Location = New Point(139, 231)
-        txtRAM3.Margin = New Padding(2, 2, 2, 2)
+        txtRAM3.Margin = New Padding(2)
         txtRAM3.Multiline = True
         txtRAM3.Name = "txtRAM3"
         txtRAM3.Size = New Size(328, 42)
@@ -431,22 +436,24 @@ Partial Class ZAdding
         ' 
         ' ComboBox10
         ' 
+        ComboBox10.DropDownStyle = ComboBoxStyle.DropDownList
         ComboBox10.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         ComboBox10.FormattingEnabled = True
         ComboBox10.Items.AddRange(New Object() {"250 GB", "500 GB", "1 TB"})
         ComboBox10.Location = New Point(88, 106)
-        ComboBox10.Margin = New Padding(2, 2, 2, 2)
+        ComboBox10.Margin = New Padding(2)
         ComboBox10.Name = "ComboBox10"
         ComboBox10.Size = New Size(140, 25)
         ComboBox10.TabIndex = 23
         ' 
         ' ComboBox7
         ' 
+        ComboBox7.DropDownStyle = ComboBoxStyle.DropDownList
         ComboBox7.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         ComboBox7.FormattingEnabled = True
         ComboBox7.Items.AddRange(New Object() {"250 GB", "500 GB", "1 TB"})
         ComboBox7.Location = New Point(88, 203)
-        ComboBox7.Margin = New Padding(2, 2, 2, 2)
+        ComboBox7.Margin = New Padding(2)
         ComboBox7.Name = "ComboBox7"
         ComboBox7.Size = New Size(140, 25)
         ComboBox7.TabIndex = 35
@@ -465,11 +472,12 @@ Partial Class ZAdding
         ' 
         ' ComboBox6
         ' 
+        ComboBox6.DropDownStyle = ComboBoxStyle.DropDownList
         ComboBox6.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         ComboBox6.FormattingEnabled = True
         ComboBox6.Items.AddRange(New Object() {"250 GB", "500 GB", "1 TB"})
         ComboBox6.Location = New Point(88, 299)
-        ComboBox6.Margin = New Padding(2, 2, 2, 2)
+        ComboBox6.Margin = New Padding(2)
         ComboBox6.Name = "ComboBox6"
         ComboBox6.Size = New Size(140, 25)
         ComboBox6.TabIndex = 38
@@ -523,9 +531,9 @@ Partial Class ZAdding
         GroupBox3.Controls.Add(cbQuantityStorage1)
         GroupBox3.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         GroupBox3.Location = New Point(8, 316)
-        GroupBox3.Margin = New Padding(2, 2, 2, 2)
+        GroupBox3.Margin = New Padding(2)
         GroupBox3.Name = "GroupBox3"
-        GroupBox3.Padding = New Padding(2, 2, 2, 2)
+        GroupBox3.Padding = New Padding(2)
         GroupBox3.Size = New Size(529, 446)
         GroupBox3.TabIndex = 17
         GroupBox3.TabStop = False
@@ -665,11 +673,12 @@ Partial Class ZAdding
         ' 
         ' cbQuantityStorage4
         ' 
+        cbQuantityStorage4.DropDownStyle = ComboBoxStyle.DropDownList
         cbQuantityStorage4.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbQuantityStorage4.FormattingEnabled = True
         cbQuantityStorage4.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
         cbQuantityStorage4.Location = New Point(341, 403)
-        cbQuantityStorage4.Margin = New Padding(2, 2, 2, 2)
+        cbQuantityStorage4.Margin = New Padding(2)
         cbQuantityStorage4.Name = "cbQuantityStorage4"
         cbQuantityStorage4.Size = New Size(140, 25)
         cbQuantityStorage4.TabIndex = 42
@@ -678,7 +687,7 @@ Partial Class ZAdding
         ' 
         txtStorage1.Font = New Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         txtStorage1.Location = New Point(142, 44)
-        txtStorage1.Margin = New Padding(2, 2, 2, 2)
+        txtStorage1.Margin = New Padding(2)
         txtStorage1.Multiline = True
         txtStorage1.Name = "txtStorage1"
         txtStorage1.Size = New Size(384, 42)
@@ -698,11 +707,12 @@ Partial Class ZAdding
         ' 
         ' cbCapacityStorage4
         ' 
+        cbCapacityStorage4.DropDownStyle = ComboBoxStyle.DropDownList
         cbCapacityStorage4.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbCapacityStorage4.FormattingEnabled = True
         cbCapacityStorage4.Items.AddRange(New Object() {"200 GB", "500 GB", "1 TB"})
         cbCapacityStorage4.Location = New Point(198, 403)
-        cbCapacityStorage4.Margin = New Padding(2, 2, 2, 2)
+        cbCapacityStorage4.Margin = New Padding(2)
         cbCapacityStorage4.Name = "cbCapacityStorage4"
         cbCapacityStorage4.Size = New Size(140, 25)
         cbCapacityStorage4.TabIndex = 41
@@ -735,7 +745,7 @@ Partial Class ZAdding
         ' 
         txtStorage2.Font = New Font("Segoe UI", 18F)
         txtStorage2.Location = New Point(142, 141)
-        txtStorage2.Margin = New Padding(2, 2, 2, 2)
+        txtStorage2.Margin = New Padding(2)
         txtStorage2.Multiline = True
         txtStorage2.Name = "txtStorage2"
         txtStorage2.Size = New Size(384, 42)
@@ -745,7 +755,7 @@ Partial Class ZAdding
         ' 
         txtStorage4.Font = New Font("Segoe UI", 18F)
         txtStorage4.Location = New Point(142, 334)
-        txtStorage4.Margin = New Padding(2, 2, 2, 2)
+        txtStorage4.Margin = New Padding(2)
         txtStorage4.Multiline = True
         txtStorage4.Name = "txtStorage4"
         txtStorage4.Size = New Size(384, 42)
@@ -753,22 +763,24 @@ Partial Class ZAdding
         ' 
         ' cbQuantityStorage3
         ' 
+        cbQuantityStorage3.DropDownStyle = ComboBoxStyle.DropDownList
         cbQuantityStorage3.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbQuantityStorage3.FormattingEnabled = True
         cbQuantityStorage3.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
         cbQuantityStorage3.Location = New Point(341, 306)
-        cbQuantityStorage3.Margin = New Padding(2, 2, 2, 2)
+        cbQuantityStorage3.Margin = New Padding(2)
         cbQuantityStorage3.Name = "cbQuantityStorage3"
         cbQuantityStorage3.Size = New Size(140, 25)
         cbQuantityStorage3.TabIndex = 39
         ' 
         ' cbDriveType4
         ' 
+        cbDriveType4.DropDownStyle = ComboBoxStyle.DropDownList
         cbDriveType4.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbDriveType4.FormattingEnabled = True
-        cbDriveType4.Items.AddRange(New Object() {"SDD", "HDD"})
+        cbDriveType4.Items.AddRange(New Object() {"SSD", "HDD"})
         cbDriveType4.Location = New Point(55, 403)
-        cbDriveType4.Margin = New Padding(2, 2, 2, 2)
+        cbDriveType4.Margin = New Padding(2)
         cbDriveType4.Name = "cbDriveType4"
         cbDriveType4.Size = New Size(140, 25)
         cbDriveType4.TabIndex = 40
@@ -777,7 +789,7 @@ Partial Class ZAdding
         ' 
         txtStorage3.Font = New Font("Segoe UI", 18F)
         txtStorage3.Location = New Point(142, 237)
-        txtStorage3.Margin = New Padding(2, 2, 2, 2)
+        txtStorage3.Margin = New Padding(2)
         txtStorage3.Multiline = True
         txtStorage3.Name = "txtStorage3"
         txtStorage3.Size = New Size(384, 42)
@@ -809,88 +821,96 @@ Partial Class ZAdding
         ' 
         ' cbCapacityStorage1
         ' 
+        cbCapacityStorage1.DropDownStyle = ComboBoxStyle.DropDownList
         cbCapacityStorage1.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbCapacityStorage1.FormattingEnabled = True
         cbCapacityStorage1.Items.AddRange(New Object() {"200 GB", "500 GB", "1 TB"})
         cbCapacityStorage1.Location = New Point(198, 113)
-        cbCapacityStorage1.Margin = New Padding(2, 2, 2, 2)
+        cbCapacityStorage1.Margin = New Padding(2)
         cbCapacityStorage1.Name = "cbCapacityStorage1"
         cbCapacityStorage1.Size = New Size(140, 25)
         cbCapacityStorage1.TabIndex = 23
         ' 
         ' cbQuantityStorage2
         ' 
+        cbQuantityStorage2.DropDownStyle = ComboBoxStyle.DropDownList
         cbQuantityStorage2.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbQuantityStorage2.FormattingEnabled = True
         cbQuantityStorage2.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
         cbQuantityStorage2.Location = New Point(341, 209)
-        cbQuantityStorage2.Margin = New Padding(2, 2, 2, 2)
+        cbQuantityStorage2.Margin = New Padding(2)
         cbQuantityStorage2.Name = "cbQuantityStorage2"
         cbQuantityStorage2.Size = New Size(140, 25)
         cbQuantityStorage2.TabIndex = 36
         ' 
         ' cbCapacityStorage2
         ' 
+        cbCapacityStorage2.DropDownStyle = ComboBoxStyle.DropDownList
         cbCapacityStorage2.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbCapacityStorage2.FormattingEnabled = True
         cbCapacityStorage2.Items.AddRange(New Object() {"200 GB", "500 GB", "1 TB"})
         cbCapacityStorage2.Location = New Point(198, 209)
-        cbCapacityStorage2.Margin = New Padding(2, 2, 2, 2)
+        cbCapacityStorage2.Margin = New Padding(2)
         cbCapacityStorage2.Name = "cbCapacityStorage2"
         cbCapacityStorage2.Size = New Size(140, 25)
         cbCapacityStorage2.TabIndex = 35
         ' 
         ' cbDriveType1
         ' 
+        cbDriveType1.DropDownStyle = ComboBoxStyle.DropDownList
         cbDriveType1.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbDriveType1.FormattingEnabled = True
-        cbDriveType1.Items.AddRange(New Object() {"SDD", "HDD"})
+        cbDriveType1.Items.AddRange(New Object() {"SSD", "HDD"})
         cbDriveType1.Location = New Point(55, 113)
-        cbDriveType1.Margin = New Padding(2, 2, 2, 2)
+        cbDriveType1.Margin = New Padding(2)
         cbDriveType1.Name = "cbDriveType1"
         cbDriveType1.Size = New Size(140, 25)
         cbDriveType1.TabIndex = 21
         ' 
         ' cbDriveType3
         ' 
+        cbDriveType3.DropDownStyle = ComboBoxStyle.DropDownList
         cbDriveType3.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbDriveType3.FormattingEnabled = True
-        cbDriveType3.Items.AddRange(New Object() {"SDD", "HDD"})
+        cbDriveType3.Items.AddRange(New Object() {"SSD", "HDD"})
         cbDriveType3.Location = New Point(55, 306)
-        cbDriveType3.Margin = New Padding(2, 2, 2, 2)
+        cbDriveType3.Margin = New Padding(2)
         cbDriveType3.Name = "cbDriveType3"
         cbDriveType3.Size = New Size(140, 25)
         cbDriveType3.TabIndex = 37
         ' 
         ' cbCapacityStorage3
         ' 
+        cbCapacityStorage3.DropDownStyle = ComboBoxStyle.DropDownList
         cbCapacityStorage3.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbCapacityStorage3.FormattingEnabled = True
         cbCapacityStorage3.Items.AddRange(New Object() {"200 GB", "500 GB", "1 TB"})
         cbCapacityStorage3.Location = New Point(198, 306)
-        cbCapacityStorage3.Margin = New Padding(2, 2, 2, 2)
+        cbCapacityStorage3.Margin = New Padding(2)
         cbCapacityStorage3.Name = "cbCapacityStorage3"
         cbCapacityStorage3.Size = New Size(140, 25)
         cbCapacityStorage3.TabIndex = 38
         ' 
         ' cbDriveType2
         ' 
+        cbDriveType2.DropDownStyle = ComboBoxStyle.DropDownList
         cbDriveType2.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbDriveType2.FormattingEnabled = True
-        cbDriveType2.Items.AddRange(New Object() {"SDD", "HDD"})
+        cbDriveType2.Items.AddRange(New Object() {"SSD", "HDD"})
         cbDriveType2.Location = New Point(55, 209)
-        cbDriveType2.Margin = New Padding(2, 2, 2, 2)
+        cbDriveType2.Margin = New Padding(2)
         cbDriveType2.Name = "cbDriveType2"
         cbDriveType2.Size = New Size(140, 25)
         cbDriveType2.TabIndex = 34
         ' 
         ' cbQuantityStorage1
         ' 
+        cbQuantityStorage1.DropDownStyle = ComboBoxStyle.DropDownList
         cbQuantityStorage1.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
         cbQuantityStorage1.FormattingEnabled = True
         cbQuantityStorage1.Items.AddRange(New Object() {"1x", "2x", "3x", "4x"})
         cbQuantityStorage1.Location = New Point(341, 113)
-        cbQuantityStorage1.Margin = New Padding(2, 2, 2, 2)
+        cbQuantityStorage1.Margin = New Padding(2)
         cbQuantityStorage1.Name = "cbQuantityStorage1"
         cbQuantityStorage1.Size = New Size(140, 25)
         cbQuantityStorage1.TabIndex = 25
@@ -906,9 +926,9 @@ Partial Class ZAdding
         GroupBox2.Controls.Add(Label10)
         GroupBox2.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
         GroupBox2.Location = New Point(541, 481)
-        GroupBox2.Margin = New Padding(2, 2, 2, 2)
+        GroupBox2.Margin = New Padding(2)
         GroupBox2.Name = "GroupBox2"
-        GroupBox2.Padding = New Padding(2, 2, 2, 2)
+        GroupBox2.Padding = New Padding(2)
         GroupBox2.Size = New Size(481, 175)
         GroupBox2.TabIndex = 17
         GroupBox2.TabStop = False
@@ -918,7 +938,7 @@ Partial Class ZAdding
         ' 
         txtMonitor.Font = New Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         txtMonitor.Location = New Point(198, 36)
-        txtMonitor.Margin = New Padding(2, 2, 2, 2)
+        txtMonitor.Margin = New Padding(2)
         txtMonitor.Multiline = True
         txtMonitor.Name = "txtMonitor"
         txtMonitor.Size = New Size(268, 42)
@@ -940,7 +960,7 @@ Partial Class ZAdding
         ' 
         txtKeyboard.Font = New Font("Segoe UI", 18F)
         txtKeyboard.Location = New Point(198, 81)
-        txtKeyboard.Margin = New Padding(2, 2, 2, 2)
+        txtKeyboard.Margin = New Padding(2)
         txtKeyboard.Multiline = True
         txtKeyboard.Name = "txtKeyboard"
         txtKeyboard.Size = New Size(268, 42)
@@ -950,7 +970,7 @@ Partial Class ZAdding
         ' 
         txtMouse.Font = New Font("Segoe UI", 18F)
         txtMouse.Location = New Point(198, 125)
-        txtMouse.Margin = New Padding(2, 2, 2, 2)
+        txtMouse.Margin = New Padding(2)
         txtMouse.Multiline = True
         txtMouse.Name = "txtMouse"
         txtMouse.Size = New Size(268, 42)
@@ -995,9 +1015,9 @@ Partial Class ZAdding
         GroupBox1.Controls.Add(Label2)
         GroupBox1.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         GroupBox1.Location = New Point(8, 47)
-        GroupBox1.Margin = New Padding(2, 2, 2, 2)
+        GroupBox1.Margin = New Padding(2)
         GroupBox1.Name = "GroupBox1"
-        GroupBox1.Padding = New Padding(2, 2, 2, 2)
+        GroupBox1.Padding = New Padding(2)
         GroupBox1.Size = New Size(529, 265)
         GroupBox1.TabIndex = 10
         GroupBox1.TabStop = False
@@ -1019,7 +1039,7 @@ Partial Class ZAdding
         ' 
         txtMotherboard.Font = New Font("Segoe UI", 18F)
         txtMotherboard.Location = New Point(198, 36)
-        txtMotherboard.Margin = New Padding(2, 2, 2, 2)
+        txtMotherboard.Margin = New Padding(2)
         txtMotherboard.Multiline = True
         txtMotherboard.Name = "txtMotherboard"
         txtMotherboard.Size = New Size(328, 42)
@@ -1029,7 +1049,7 @@ Partial Class ZAdding
         ' 
         txtChassis.Font = New Font("Segoe UI", 18F)
         txtChassis.Location = New Point(198, 215)
-        txtChassis.Margin = New Padding(2, 2, 2, 2)
+        txtChassis.Margin = New Padding(2)
         txtChassis.Multiline = True
         txtChassis.Name = "txtChassis"
         txtChassis.Size = New Size(328, 42)
@@ -1063,7 +1083,7 @@ Partial Class ZAdding
         ' 
         txtCPU.Font = New Font("Segoe UI", 18F)
         txtCPU.Location = New Point(198, 81)
-        txtCPU.Margin = New Padding(2, 2, 2, 2)
+        txtCPU.Margin = New Padding(2)
         txtCPU.Multiline = True
         txtCPU.Name = "txtCPU"
         txtCPU.Size = New Size(328, 42)
@@ -1073,7 +1093,7 @@ Partial Class ZAdding
         ' 
         txtPSU.Font = New Font("Segoe UI", 18F)
         txtPSU.Location = New Point(198, 170)
-        txtPSU.Margin = New Padding(2, 2, 2, 2)
+        txtPSU.Margin = New Padding(2)
         txtPSU.Multiline = True
         txtPSU.Name = "txtPSU"
         txtPSU.Size = New Size(328, 42)
@@ -1083,7 +1103,7 @@ Partial Class ZAdding
         ' 
         txtGPU.Font = New Font("Segoe UI", 18F)
         txtGPU.Location = New Point(198, 125)
-        txtGPU.Margin = New Padding(2, 2, 2, 2)
+        txtGPU.Margin = New Padding(2)
         txtGPU.Multiline = True
         txtGPU.Name = "txtGPU"
         txtGPU.Size = New Size(328, 42)
@@ -1120,7 +1140,7 @@ Partial Class ZAdding
         ClientSize = New Size(1035, 777)
         Controls.Add(Panel2)
         FormBorderStyle = FormBorderStyle.None
-        Margin = New Padding(2, 2, 2, 2)
+        Margin = New Padding(2)
         Name = "ZAdding"
         StartPosition = FormStartPosition.CenterScreen
         Text = "ZAdding"
