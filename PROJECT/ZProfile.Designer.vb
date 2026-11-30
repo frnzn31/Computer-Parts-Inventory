@@ -81,7 +81,7 @@ Partial Class ZProfile
         ' 
         ' btnProfile
         ' 
-        btnProfile.BackColor = Color.White
+        btnProfile.BackColor = Color.LightSkyBlue
         btnProfile.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnProfile.Location = New Point(799, 10)
         btnProfile.Margin = New Padding(2)

@@ -225,7 +225,7 @@ Partial Class ZInventory
         ' 
         ' btnInventory
         ' 
-        btnInventory.BackColor = Color.White
+        btnInventory.BackColor = Color.LightSkyBlue
         btnInventory.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnInventory.Location = New Point(647, 10)
         btnInventory.Margin = New Padding(2)

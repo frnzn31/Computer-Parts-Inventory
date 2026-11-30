@@ -65,7 +65,7 @@ Partial Class ZDashboard
         Panel1.Controls.Add(btnLogout)
         Panel1.Dock = DockStyle.Top
         Panel1.Location = New Point(0, 0)
-        Panel1.Margin = New Padding(2, 2, 2, 2)
+        Panel1.Margin = New Padding(2)
         Panel1.Name = "Panel1"
         Panel1.Size = New Size(1448, 57)
         Panel1.TabIndex = 3
@@ -75,7 +75,7 @@ Partial Class ZDashboard
         btnProfile.BackColor = Color.White
         btnProfile.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnProfile.Location = New Point(797, 11)
-        btnProfile.Margin = New Padding(2, 2, 2, 2)
+        btnProfile.Margin = New Padding(2)
         btnProfile.Name = "btnProfile"
         btnProfile.Size = New Size(148, 37)
         btnProfile.TabIndex = 9
@@ -84,10 +84,10 @@ Partial Class ZDashboard
         ' 
         ' btnDashboard
         ' 
-        btnDashboard.BackColor = Color.White
+        btnDashboard.BackColor = Color.LightSkyBlue
         btnDashboard.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnDashboard.Location = New Point(493, 11)
-        btnDashboard.Margin = New Padding(2, 2, 2, 2)
+        btnDashboard.Margin = New Padding(2)
         btnDashboard.Name = "btnDashboard"
         btnDashboard.Size = New Size(148, 37)
         btnDashboard.TabIndex = 8
@@ -99,7 +99,7 @@ Partial Class ZDashboard
         btnInventory.BackColor = Color.White
         btnInventory.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnInventory.Location = New Point(645, 11)
-        btnInventory.Margin = New Padding(2, 2, 2, 2)
+        btnInventory.Margin = New Padding(2)
         btnInventory.Name = "btnInventory"
         btnInventory.Size = New Size(148, 37)
         btnInventory.TabIndex = 7
@@ -110,7 +110,7 @@ Partial Class ZDashboard
         ' 
         PictureBox22.Image = My.Resources.Resources._1000008605
         PictureBox22.Location = New Point(64, 8)
-        PictureBox22.Margin = New Padding(2, 2, 2, 2)
+        PictureBox22.Margin = New Padding(2)
         PictureBox22.Name = "PictureBox22"
         PictureBox22.Size = New Size(121, 40)
         PictureBox22.SizeMode = PictureBoxSizeMode.StretchImage
@@ -121,7 +121,7 @@ Partial Class ZDashboard
         ' 
         PictureBox21.Image = My.Resources.Resources._1000008604
         PictureBox21.Location = New Point(8, 3)
-        PictureBox21.Margin = New Padding(2, 2, 2, 2)
+        PictureBox21.Margin = New Padding(2)
         PictureBox21.Name = "PictureBox21"
         PictureBox21.Size = New Size(52, 50)
         PictureBox21.SizeMode = PictureBoxSizeMode.StretchImage
@@ -133,7 +133,7 @@ Partial Class ZDashboard
         btnLogout.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
         btnLogout.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnLogout.Location = New Point(1276, 8)
-        btnLogout.Margin = New Padding(2, 2, 2, 2)
+        btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(148, 37)
         btnLogout.TabIndex = 2
@@ -147,7 +147,7 @@ Partial Class ZDashboard
         Panel2.Controls.Add(GroupBox1)
         Panel2.Dock = DockStyle.Fill
         Panel2.Location = New Point(0, 57)
-        Panel2.Margin = New Padding(2, 2, 2, 2)
+        Panel2.Margin = New Padding(2)
         Panel2.Name = "Panel2"
         Panel2.Size = New Size(1448, 676)
         Panel2.TabIndex = 4
@@ -163,9 +163,9 @@ Partial Class ZDashboard
         GroupBox2.Controls.Add(Label4)
         GroupBox2.Controls.Add(Label3)
         GroupBox2.Location = New Point(148, 303)
-        GroupBox2.Margin = New Padding(2, 2, 2, 2)
+        GroupBox2.Margin = New Padding(2)
         GroupBox2.Name = "GroupBox2"
-        GroupBox2.Padding = New Padding(2, 2, 2, 2)
+        GroupBox2.Padding = New Padding(2)
         GroupBox2.Size = New Size(1133, 320)
         GroupBox2.TabIndex = 24
         GroupBox2.TabStop = False
@@ -214,7 +214,7 @@ Partial Class ZDashboard
         ComboBox1.FormattingEnabled = True
         ComboBox1.Items.AddRange(New Object() {"LABORATORY 1", "LABORATORY 2", "LABORATORY 3"})
         ComboBox1.Location = New Point(569, 261)
-        ComboBox1.Margin = New Padding(2, 2, 2, 2)
+        ComboBox1.Margin = New Padding(2)
         ComboBox1.Name = "ComboBox1"
         ComboBox1.Size = New Size(217, 43)
         ComboBox1.TabIndex = 9
@@ -277,9 +277,9 @@ Partial Class ZDashboard
         GroupBox1.Controls.Add(Label5)
         GroupBox1.Controls.Add(Label6)
         GroupBox1.Location = New Point(148, 17)
-        GroupBox1.Margin = New Padding(2, 2, 2, 2)
+        GroupBox1.Margin = New Padding(2)
         GroupBox1.Name = "GroupBox1"
-        GroupBox1.Padding = New Padding(2, 2, 2, 2)
+        GroupBox1.Padding = New Padding(2)
         GroupBox1.Size = New Size(1133, 282)
         GroupBox1.TabIndex = 13
         GroupBox1.TabStop = False
@@ -364,7 +364,7 @@ Partial Class ZDashboard
         Controls.Add(Panel2)
         Controls.Add(Panel1)
         FormBorderStyle = FormBorderStyle.None
-        Margin = New Padding(2, 2, 2, 2)
+        Margin = New Padding(2)
         MaximumSize = New Size(1454, 903)
         MinimumSize = New Size(1279, 687)
         Name = "ZDashboard"
