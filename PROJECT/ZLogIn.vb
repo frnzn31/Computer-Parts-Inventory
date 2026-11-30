@@ -26,7 +26,7 @@ Public Class ZLogIn
             openCon()
 
             cmd = New MySqlCommand(query, con)
-            cmd.Parameters.Add("@username", MySqlDbType.VarChar).Value = txtusername.Text
+            cmd.Parameters.Add("@username", MySqlDbType.VarChar).Value = txtusername.Text.Trim()
 
             Dim result = cmd.ExecuteScalar()
 
@@ -61,5 +61,9 @@ Public Class ZLogIn
         Else
             txtpassword.PasswordChar = "*"
         End If
+    End Sub
+
+    Private Sub Panel1_Paint(sender As Object, e As PaintEventArgs) Handles Panel1.Paint
+
     End Sub
 End Class

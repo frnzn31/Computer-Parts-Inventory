@@ -74,17 +74,19 @@ Partial Class ZProfile
         Panel1.Controls.Add(btnLogout)
         Panel1.Dock = DockStyle.Top
         Panel1.Location = New Point(0, 0)
+        Panel1.Margin = New Padding(2)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(2181, 86)
+        Panel1.Size = New Size(1447, 57)
         Panel1.TabIndex = 3
         ' 
         ' btnProfile
         ' 
         btnProfile.BackColor = Color.White
         btnProfile.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnProfile.Location = New Point(1198, 15)
+        btnProfile.Location = New Point(799, 10)
+        btnProfile.Margin = New Padding(2)
         btnProfile.Name = "btnProfile"
-        btnProfile.Size = New Size(222, 56)
+        btnProfile.Size = New Size(148, 37)
         btnProfile.TabIndex = 17
         btnProfile.Text = "PROFILE"
         btnProfile.UseVisualStyleBackColor = False
@@ -93,9 +95,10 @@ Partial Class ZProfile
         ' 
         btnDashboard.BackColor = Color.White
         btnDashboard.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnDashboard.Location = New Point(742, 15)
+        btnDashboard.Location = New Point(495, 10)
+        btnDashboard.Margin = New Padding(2)
         btnDashboard.Name = "btnDashboard"
-        btnDashboard.Size = New Size(222, 56)
+        btnDashboard.Size = New Size(148, 37)
         btnDashboard.TabIndex = 16
         btnDashboard.Text = "DASHBOARD"
         btnDashboard.UseVisualStyleBackColor = False
@@ -104,9 +107,10 @@ Partial Class ZProfile
         ' 
         btnInventory.BackColor = Color.White
         btnInventory.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnInventory.Location = New Point(970, 15)
+        btnInventory.Location = New Point(647, 10)
+        btnInventory.Margin = New Padding(2)
         btnInventory.Name = "btnInventory"
-        btnInventory.Size = New Size(222, 56)
+        btnInventory.Size = New Size(148, 37)
         btnInventory.TabIndex = 15
         btnInventory.Text = "INVENTORY"
         btnInventory.UseVisualStyleBackColor = False
@@ -114,9 +118,10 @@ Partial Class ZProfile
         ' PictureBox22
         ' 
         PictureBox22.Image = My.Resources.Resources._1000008605
-        PictureBox22.Location = New Point(96, 12)
+        PictureBox22.Location = New Point(64, 8)
+        PictureBox22.Margin = New Padding(2)
         PictureBox22.Name = "PictureBox22"
-        PictureBox22.Size = New Size(181, 60)
+        PictureBox22.Size = New Size(121, 40)
         PictureBox22.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox22.TabIndex = 14
         PictureBox22.TabStop = False
@@ -124,9 +129,10 @@ Partial Class ZProfile
         ' PictureBox21
         ' 
         PictureBox21.Image = My.Resources.Resources._1000008604
-        PictureBox21.Location = New Point(12, 5)
+        PictureBox21.Location = New Point(8, 3)
+        PictureBox21.Margin = New Padding(2)
         PictureBox21.Name = "PictureBox21"
-        PictureBox21.Size = New Size(78, 75)
+        PictureBox21.Size = New Size(52, 50)
         PictureBox21.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox21.TabIndex = 13
         PictureBox21.TabStop = False
@@ -135,9 +141,10 @@ Partial Class ZProfile
         ' 
         btnLogout.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
         btnLogout.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnLogout.Location = New Point(1914, 12)
+        btnLogout.Location = New Point(1276, 8)
+        btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
-        btnLogout.Size = New Size(222, 56)
+        btnLogout.Size = New Size(148, 37)
         btnLogout.TabIndex = 2
         btnLogout.Text = "LOG OUT"
         btnLogout.UseVisualStyleBackColor = False
@@ -150,18 +157,20 @@ Partial Class ZProfile
         Panel2.Controls.Add(GroupBox2)
         Panel2.Controls.Add(GroupBox1)
         Panel2.Dock = DockStyle.Fill
-        Panel2.Location = New Point(0, 86)
+        Panel2.Location = New Point(0, 57)
+        Panel2.Margin = New Padding(2)
         Panel2.Name = "Panel2"
-        Panel2.Size = New Size(2181, 1269)
+        Panel2.Size = New Size(1447, 726)
         Panel2.TabIndex = 4
         ' 
         ' btnSave
         ' 
         btnSave.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
         btnSave.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnSave.Location = New Point(908, 1012)
+        btnSave.Location = New Point(605, 675)
+        btnSave.Margin = New Padding(2)
         btnSave.Name = "btnSave"
-        btnSave.Size = New Size(255, 56)
+        btnSave.Size = New Size(170, 37)
         btnSave.TabIndex = 18
         btnSave.Text = "SAVE"
         btnSave.UseVisualStyleBackColor = False
@@ -173,9 +182,11 @@ Partial Class ZProfile
         GroupBox3.Controls.Add(Label9)
         GroupBox3.Controls.Add(txtOldusername)
         GroupBox3.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
-        GroupBox3.Location = New Point(279, 529)
+        GroupBox3.Location = New Point(186, 353)
+        GroupBox3.Margin = New Padding(2)
         GroupBox3.Name = "GroupBox3"
-        GroupBox3.Size = New Size(1597, 220)
+        GroupBox3.Padding = New Padding(2)
+        GroupBox3.Size = New Size(1065, 147)
         GroupBox3.TabIndex = 33
         GroupBox3.TabStop = False
         GroupBox3.Text = "USERNAME"
@@ -184,9 +195,10 @@ Partial Class ZProfile
         ' 
         Label8.BackColor = Color.DodgerBlue
         Label8.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label8.Location = New Point(284, 133)
+        Label8.Location = New Point(189, 89)
+        Label8.Margin = New Padding(2, 0, 2, 0)
         Label8.Name = "Label8"
-        Label8.Size = New Size(425, 61)
+        Label8.Size = New Size(283, 41)
         Label8.TabIndex = 30
         Label8.Text = "NEW USERNAME"
         Label8.TextAlign = ContentAlignment.MiddleCenter
@@ -194,19 +206,21 @@ Partial Class ZProfile
         ' txtNewusername
         ' 
         txtNewusername.Font = New Font("Segoe UI", 18F)
-        txtNewusername.Location = New Point(806, 133)
+        txtNewusername.Location = New Point(537, 89)
+        txtNewusername.Margin = New Padding(2)
         txtNewusername.Multiline = True
         txtNewusername.Name = "txtNewusername"
-        txtNewusername.Size = New Size(491, 62)
+        txtNewusername.Size = New Size(329, 43)
         txtNewusername.TabIndex = 29
         ' 
         ' Label9
         ' 
         Label9.BackColor = Color.DodgerBlue
         Label9.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label9.Location = New Point(284, 65)
+        Label9.Location = New Point(189, 43)
+        Label9.Margin = New Padding(2, 0, 2, 0)
         Label9.Name = "Label9"
-        Label9.Size = New Size(425, 61)
+        Label9.Size = New Size(283, 41)
         Label9.TabIndex = 28
         Label9.Text = "CURRENT USERNAME"
         Label9.TextAlign = ContentAlignment.MiddleCenter
@@ -214,10 +228,11 @@ Partial Class ZProfile
         ' txtOldusername
         ' 
         txtOldusername.Font = New Font("Segoe UI", 18F)
-        txtOldusername.Location = New Point(806, 65)
+        txtOldusername.Location = New Point(537, 43)
+        txtOldusername.Margin = New Padding(2)
         txtOldusername.Multiline = True
         txtOldusername.Name = "txtOldusername"
-        txtOldusername.Size = New Size(491, 62)
+        txtOldusername.Size = New Size(329, 43)
         txtOldusername.TabIndex = 27
         ' 
         ' GroupBox2
@@ -229,9 +244,11 @@ Partial Class ZProfile
         GroupBox2.Controls.Add(Label6)
         GroupBox2.Controls.Add(txtOldpassword)
         GroupBox2.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
-        GroupBox2.Location = New Point(279, 755)
+        GroupBox2.Location = New Point(186, 503)
+        GroupBox2.Margin = New Padding(2)
         GroupBox2.Name = "GroupBox2"
-        GroupBox2.Size = New Size(1597, 220)
+        GroupBox2.Padding = New Padding(2)
+        GroupBox2.Size = New Size(1065, 147)
         GroupBox2.TabIndex = 1
         GroupBox2.TabStop = False
         GroupBox2.Text = "PASSWORD"
@@ -240,10 +257,10 @@ Partial Class ZProfile
         ' 
         cbShowpassword2.Font = New Font("Verdana", 12F)
         cbShowpassword2.ForeColor = Color.WhiteSmoke
-        cbShowpassword2.Location = New Point(1319, 149)
-        cbShowpassword2.Margin = New Padding(2)
+        cbShowpassword2.Location = New Point(879, 99)
+        cbShowpassword2.Margin = New Padding(1)
         cbShowpassword2.Name = "cbShowpassword2"
-        cbShowpassword2.Size = New Size(256, 33)
+        cbShowpassword2.Size = New Size(171, 22)
         cbShowpassword2.TabIndex = 32
         cbShowpassword2.Text = "Show password"
         cbShowpassword2.UseVisualStyleBackColor = True
@@ -252,10 +269,10 @@ Partial Class ZProfile
         ' 
         cbShowpassword1.Font = New Font("Verdana", 12F)
         cbShowpassword1.ForeColor = Color.WhiteSmoke
-        cbShowpassword1.Location = New Point(1319, 81)
-        cbShowpassword1.Margin = New Padding(2)
+        cbShowpassword1.Location = New Point(879, 54)
+        cbShowpassword1.Margin = New Padding(1)
         cbShowpassword1.Name = "cbShowpassword1"
-        cbShowpassword1.Size = New Size(256, 33)
+        cbShowpassword1.Size = New Size(171, 22)
         cbShowpassword1.TabIndex = 31
         cbShowpassword1.Text = "Show password"
         cbShowpassword1.UseVisualStyleBackColor = True
@@ -264,9 +281,10 @@ Partial Class ZProfile
         ' 
         Label7.BackColor = Color.DodgerBlue
         Label7.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label7.Location = New Point(284, 133)
+        Label7.Location = New Point(189, 89)
+        Label7.Margin = New Padding(2, 0, 2, 0)
         Label7.Name = "Label7"
-        Label7.Size = New Size(425, 61)
+        Label7.Size = New Size(283, 41)
         Label7.TabIndex = 30
         Label7.Text = "NEW PASSWORD"
         Label7.TextAlign = ContentAlignment.MiddleCenter
@@ -274,19 +292,21 @@ Partial Class ZProfile
         ' txtNewpassword
         ' 
         txtNewpassword.Font = New Font("Segoe UI", 18F)
-        txtNewpassword.Location = New Point(806, 133)
+        txtNewpassword.Location = New Point(537, 89)
+        txtNewpassword.Margin = New Padding(2)
         txtNewpassword.Multiline = True
         txtNewpassword.Name = "txtNewpassword"
-        txtNewpassword.Size = New Size(491, 62)
+        txtNewpassword.Size = New Size(329, 43)
         txtNewpassword.TabIndex = 29
         ' 
         ' Label6
         ' 
         Label6.BackColor = Color.DodgerBlue
         Label6.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label6.Location = New Point(284, 65)
+        Label6.Location = New Point(189, 43)
+        Label6.Margin = New Padding(2, 0, 2, 0)
         Label6.Name = "Label6"
-        Label6.Size = New Size(425, 61)
+        Label6.Size = New Size(283, 41)
         Label6.TabIndex = 28
         Label6.Text = "CURRENT PASSWORD"
         Label6.TextAlign = ContentAlignment.MiddleCenter
@@ -294,10 +314,11 @@ Partial Class ZProfile
         ' txtOldpassword
         ' 
         txtOldpassword.Font = New Font("Segoe UI", 18F)
-        txtOldpassword.Location = New Point(806, 65)
+        txtOldpassword.Location = New Point(537, 43)
+        txtOldpassword.Margin = New Padding(2)
         txtOldpassword.Multiline = True
         txtOldpassword.Name = "txtOldpassword"
-        txtOldpassword.Size = New Size(491, 62)
+        txtOldpassword.Size = New Size(329, 43)
         txtOldpassword.TabIndex = 27
         ' 
         ' GroupBox1
@@ -313,9 +334,11 @@ Partial Class ZProfile
         GroupBox1.Controls.Add(Label3)
         GroupBox1.Controls.Add(Label2)
         GroupBox1.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
-        GroupBox1.Location = New Point(279, 17)
+        GroupBox1.Location = New Point(186, 11)
+        GroupBox1.Margin = New Padding(2)
         GroupBox1.Name = "GroupBox1"
-        GroupBox1.Size = New Size(1597, 506)
+        GroupBox1.Padding = New Padding(2)
+        GroupBox1.Size = New Size(1065, 337)
         GroupBox1.TabIndex = 0
         GroupBox1.TabStop = False
         GroupBox1.Text = "INFORMATION"
@@ -324,9 +347,10 @@ Partial Class ZProfile
         ' 
         lblIDNumber.BackColor = SystemColors.Window
         lblIDNumber.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        lblIDNumber.Location = New Point(807, 165)
+        lblIDNumber.Location = New Point(538, 110)
+        lblIDNumber.Margin = New Padding(2, 0, 2, 0)
         lblIDNumber.Name = "lblIDNumber"
-        lblIDNumber.Size = New Size(490, 61)
+        lblIDNumber.Size = New Size(327, 41)
         lblIDNumber.TabIndex = 28
         lblIDNumber.TextAlign = ContentAlignment.MiddleCenter
         ' 
@@ -334,9 +358,10 @@ Partial Class ZProfile
         ' 
         lblRole.BackColor = SystemColors.Window
         lblRole.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        lblRole.Location = New Point(807, 98)
+        lblRole.Location = New Point(538, 65)
+        lblRole.Margin = New Padding(2, 0, 2, 0)
         lblRole.Name = "lblRole"
-        lblRole.Size = New Size(490, 61)
+        lblRole.Size = New Size(327, 41)
         lblRole.TabIndex = 27
         lblRole.TextAlign = ContentAlignment.MiddleCenter
         ' 
@@ -344,9 +369,10 @@ Partial Class ZProfile
         ' 
         Label5.BackColor = Color.DodgerBlue
         Label5.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label5.Location = New Point(294, 366)
+        Label5.Location = New Point(196, 244)
+        Label5.Margin = New Padding(2, 0, 2, 0)
         Label5.Name = "Label5"
-        Label5.Size = New Size(425, 61)
+        Label5.Size = New Size(283, 41)
         Label5.TabIndex = 26
         Label5.Text = "LAST NAME"
         Label5.TextAlign = ContentAlignment.MiddleCenter
@@ -354,19 +380,21 @@ Partial Class ZProfile
         ' txtLastname
         ' 
         txtLastname.Font = New Font("Segoe UI", 18F)
-        txtLastname.Location = New Point(807, 366)
+        txtLastname.Location = New Point(538, 244)
+        txtLastname.Margin = New Padding(2)
         txtLastname.Multiline = True
         txtLastname.Name = "txtLastname"
-        txtLastname.Size = New Size(490, 61)
+        txtLastname.Size = New Size(328, 42)
         txtLastname.TabIndex = 25
         ' 
         ' Label1
         ' 
         Label1.BackColor = Color.DodgerBlue
         Label1.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label1.Location = New Point(294, 98)
+        Label1.Location = New Point(196, 65)
+        Label1.Margin = New Padding(2, 0, 2, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(425, 61)
+        Label1.Size = New Size(283, 41)
         Label1.TabIndex = 17
         Label1.Text = "ROLE"
         Label1.TextAlign = ContentAlignment.MiddleCenter
@@ -375,9 +403,10 @@ Partial Class ZProfile
         ' 
         Label4.BackColor = Color.DodgerBlue
         Label4.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label4.Location = New Point(294, 299)
+        Label4.Location = New Point(196, 199)
+        Label4.Margin = New Padding(2, 0, 2, 0)
         Label4.Name = "Label4"
-        Label4.Size = New Size(425, 61)
+        Label4.Size = New Size(283, 41)
         Label4.TabIndex = 24
         Label4.Text = "MIDDLE NAME"
         Label4.TextAlign = ContentAlignment.MiddleCenter
@@ -385,28 +414,31 @@ Partial Class ZProfile
         ' txtMiddlename
         ' 
         txtMiddlename.Font = New Font("Segoe UI", 18F)
-        txtMiddlename.Location = New Point(807, 299)
+        txtMiddlename.Location = New Point(538, 199)
+        txtMiddlename.Margin = New Padding(2)
         txtMiddlename.Multiline = True
         txtMiddlename.Name = "txtMiddlename"
-        txtMiddlename.Size = New Size(490, 61)
+        txtMiddlename.Size = New Size(328, 42)
         txtMiddlename.TabIndex = 23
         ' 
         ' txtFirstname
         ' 
         txtFirstname.Font = New Font("Segoe UI", 18F)
-        txtFirstname.Location = New Point(807, 232)
+        txtFirstname.Location = New Point(538, 155)
+        txtFirstname.Margin = New Padding(2)
         txtFirstname.Multiline = True
         txtFirstname.Name = "txtFirstname"
-        txtFirstname.Size = New Size(490, 61)
+        txtFirstname.Size = New Size(328, 42)
         txtFirstname.TabIndex = 20
         ' 
         ' Label3
         ' 
         Label3.BackColor = Color.DodgerBlue
         Label3.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label3.Location = New Point(294, 232)
+        Label3.Location = New Point(196, 155)
+        Label3.Margin = New Padding(2, 0, 2, 0)
         Label3.Name = "Label3"
-        Label3.Size = New Size(425, 61)
+        Label3.Size = New Size(283, 41)
         Label3.TabIndex = 22
         Label3.Text = "FIRST NAME"
         Label3.TextAlign = ContentAlignment.MiddleCenter
@@ -415,23 +447,25 @@ Partial Class ZProfile
         ' 
         Label2.BackColor = Color.DodgerBlue
         Label2.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label2.Location = New Point(294, 165)
+        Label2.Location = New Point(196, 110)
+        Label2.Margin = New Padding(2, 0, 2, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(425, 61)
+        Label2.Size = New Size(283, 41)
         Label2.TabIndex = 21
         Label2.Text = "ID NUMBER"
         Label2.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' ZProfile
         ' 
-        AutoScaleDimensions = New SizeF(144F, 144F)
+        AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
-        ClientSize = New Size(2159, 1299)
+        ClientSize = New Size(1447, 783)
         Controls.Add(Panel2)
         Controls.Add(Panel1)
         FormBorderStyle = FormBorderStyle.None
-        MaximumSize = New Size(2181, 1355)
-        MinimumSize = New Size(2181, 1355)
+        Margin = New Padding(2)
+        MaximumSize = New Size(1454, 903)
+        MinimumSize = New Size(1279, 687)
         Name = "ZProfile"
         StartPosition = FormStartPosition.CenterScreen
         Text = "ZProfile"

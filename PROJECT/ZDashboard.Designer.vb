@@ -65,17 +65,19 @@ Partial Class ZDashboard
         Panel1.Controls.Add(btnLogout)
         Panel1.Dock = DockStyle.Top
         Panel1.Location = New Point(0, 0)
+        Panel1.Margin = New Padding(2, 2, 2, 2)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(2181, 86)
+        Panel1.Size = New Size(1448, 57)
         Panel1.TabIndex = 3
         ' 
         ' btnProfile
         ' 
         btnProfile.BackColor = Color.White
         btnProfile.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnProfile.Location = New Point(1195, 16)
+        btnProfile.Location = New Point(797, 11)
+        btnProfile.Margin = New Padding(2, 2, 2, 2)
         btnProfile.Name = "btnProfile"
-        btnProfile.Size = New Size(222, 56)
+        btnProfile.Size = New Size(148, 37)
         btnProfile.TabIndex = 9
         btnProfile.Text = "PROFILE"
         btnProfile.UseVisualStyleBackColor = False
@@ -84,9 +86,10 @@ Partial Class ZDashboard
         ' 
         btnDashboard.BackColor = Color.White
         btnDashboard.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnDashboard.Location = New Point(739, 16)
+        btnDashboard.Location = New Point(493, 11)
+        btnDashboard.Margin = New Padding(2, 2, 2, 2)
         btnDashboard.Name = "btnDashboard"
-        btnDashboard.Size = New Size(222, 56)
+        btnDashboard.Size = New Size(148, 37)
         btnDashboard.TabIndex = 8
         btnDashboard.Text = "DASHBOARD"
         btnDashboard.UseVisualStyleBackColor = False
@@ -95,9 +98,10 @@ Partial Class ZDashboard
         ' 
         btnInventory.BackColor = Color.White
         btnInventory.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnInventory.Location = New Point(967, 16)
+        btnInventory.Location = New Point(645, 11)
+        btnInventory.Margin = New Padding(2, 2, 2, 2)
         btnInventory.Name = "btnInventory"
-        btnInventory.Size = New Size(222, 56)
+        btnInventory.Size = New Size(148, 37)
         btnInventory.TabIndex = 7
         btnInventory.Text = "INVENTORY"
         btnInventory.UseVisualStyleBackColor = False
@@ -105,9 +109,10 @@ Partial Class ZDashboard
         ' PictureBox22
         ' 
         PictureBox22.Image = My.Resources.Resources._1000008605
-        PictureBox22.Location = New Point(96, 12)
+        PictureBox22.Location = New Point(64, 8)
+        PictureBox22.Margin = New Padding(2, 2, 2, 2)
         PictureBox22.Name = "PictureBox22"
-        PictureBox22.Size = New Size(181, 60)
+        PictureBox22.Size = New Size(121, 40)
         PictureBox22.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox22.TabIndex = 6
         PictureBox22.TabStop = False
@@ -115,9 +120,10 @@ Partial Class ZDashboard
         ' PictureBox21
         ' 
         PictureBox21.Image = My.Resources.Resources._1000008604
-        PictureBox21.Location = New Point(12, 5)
+        PictureBox21.Location = New Point(8, 3)
+        PictureBox21.Margin = New Padding(2, 2, 2, 2)
         PictureBox21.Name = "PictureBox21"
-        PictureBox21.Size = New Size(78, 75)
+        PictureBox21.Size = New Size(52, 50)
         PictureBox21.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox21.TabIndex = 5
         PictureBox21.TabStop = False
@@ -126,9 +132,10 @@ Partial Class ZDashboard
         ' 
         btnLogout.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
         btnLogout.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnLogout.Location = New Point(1914, 12)
+        btnLogout.Location = New Point(1276, 8)
+        btnLogout.Margin = New Padding(2, 2, 2, 2)
         btnLogout.Name = "btnLogout"
-        btnLogout.Size = New Size(222, 56)
+        btnLogout.Size = New Size(148, 37)
         btnLogout.TabIndex = 2
         btnLogout.Text = "LOG OUT"
         btnLogout.UseVisualStyleBackColor = False
@@ -139,9 +146,10 @@ Partial Class ZDashboard
         Panel2.Controls.Add(GroupBox2)
         Panel2.Controls.Add(GroupBox1)
         Panel2.Dock = DockStyle.Fill
-        Panel2.Location = New Point(0, 86)
+        Panel2.Location = New Point(0, 57)
+        Panel2.Margin = New Padding(2, 2, 2, 2)
         Panel2.Name = "Panel2"
-        Panel2.Size = New Size(2181, 1269)
+        Panel2.Size = New Size(1448, 676)
         Panel2.TabIndex = 4
         ' 
         ' GroupBox2
@@ -154,9 +162,11 @@ Partial Class ZDashboard
         GroupBox2.Controls.Add(Label11)
         GroupBox2.Controls.Add(Label4)
         GroupBox2.Controls.Add(Label3)
-        GroupBox2.Location = New Point(222, 454)
+        GroupBox2.Location = New Point(148, 303)
+        GroupBox2.Margin = New Padding(2, 2, 2, 2)
         GroupBox2.Name = "GroupBox2"
-        GroupBox2.Size = New Size(1699, 480)
+        GroupBox2.Padding = New Padding(2, 2, 2, 2)
+        GroupBox2.Size = New Size(1133, 320)
         GroupBox2.TabIndex = 24
         GroupBox2.TabStop = False
         ' 
@@ -164,9 +174,10 @@ Partial Class ZDashboard
         ' 
         Label13.BackColor = Color.Transparent
         Label13.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label13.Location = New Point(551, 392)
+        Label13.Location = New Point(367, 261)
+        Label13.Margin = New Padding(2, 0, 2, 0)
         Label13.Name = "Label13"
-        Label13.Size = New Size(297, 59)
+        Label13.Size = New Size(198, 39)
         Label13.TabIndex = 24
         Label13.Text = "LABORATORY"
         Label13.TextAlign = ContentAlignment.MiddleCenter
@@ -175,9 +186,10 @@ Partial Class ZDashboard
         ' 
         Label2.BackColor = Color.White
         Label2.Font = New Font("Segoe UI", 72F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label2.Location = New Point(1277, 121)
+        Label2.Location = New Point(851, 81)
+        Label2.Margin = New Padding(2, 0, 2, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(399, 239)
+        Label2.Size = New Size(266, 159)
         Label2.TabIndex = 23
         Label2.Text = "#"
         Label2.TextAlign = ContentAlignment.MiddleCenter
@@ -186,9 +198,10 @@ Partial Class ZDashboard
         ' 
         Label1.BackColor = Color.White
         Label1.Font = New Font("Segoe UI", 72F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(431, 121)
+        Label1.Location = New Point(287, 81)
+        Label1.Margin = New Padding(2, 0, 2, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(399, 239)
+        Label1.Size = New Size(266, 159)
         Label1.TabIndex = 21
         Label1.Text = "#"
         Label1.TextAlign = ContentAlignment.MiddleCenter
@@ -200,18 +213,20 @@ Partial Class ZDashboard
         ComboBox1.Font = New Font("Segoe UI", 19F, FontStyle.Bold Or FontStyle.Italic)
         ComboBox1.FormattingEnabled = True
         ComboBox1.Items.AddRange(New Object() {"LABORATORY 1", "LABORATORY 2", "LABORATORY 3"})
-        ComboBox1.Location = New Point(854, 392)
+        ComboBox1.Location = New Point(569, 261)
+        ComboBox1.Margin = New Padding(2, 2, 2, 2)
         ComboBox1.Name = "ComboBox1"
-        ComboBox1.Size = New Size(324, 59)
+        ComboBox1.Size = New Size(217, 43)
         ComboBox1.TabIndex = 9
         ' 
         ' Label12
         ' 
         Label12.BackColor = Color.White
         Label12.Font = New Font("Segoe UI", 72F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label12.Location = New Point(872, 121)
+        Label12.Location = New Point(581, 81)
+        Label12.Margin = New Padding(2, 0, 2, 0)
         Label12.Name = "Label12"
-        Label12.Size = New Size(399, 239)
+        Label12.Size = New Size(266, 159)
         Label12.TabIndex = 22
         Label12.Text = "PC "
         Label12.TextAlign = ContentAlignment.MiddleCenter
@@ -220,9 +235,10 @@ Partial Class ZDashboard
         ' 
         Label11.BackColor = Color.White
         Label11.Font = New Font("Segoe UI", 72F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label11.Location = New Point(26, 121)
+        Label11.Location = New Point(17, 81)
+        Label11.Margin = New Padding(2, 0, 2, 0)
         Label11.Name = "Label11"
-        Label11.Size = New Size(399, 239)
+        Label11.Size = New Size(266, 159)
         Label11.TabIndex = 20
         Label11.Text = "PC "
         Label11.TextAlign = ContentAlignment.MiddleCenter
@@ -231,9 +247,10 @@ Partial Class ZDashboard
         ' 
         Label4.BackColor = Color.Transparent
         Label4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label4.Location = New Point(992, 29)
+        Label4.Location = New Point(661, 19)
+        Label4.Margin = New Padding(2, 0, 2, 0)
         Label4.Name = "Label4"
-        Label4.Size = New Size(576, 92)
+        Label4.Size = New Size(384, 61)
         Label4.TabIndex = 12
         Label4.Text = "COMPUTER SLOT AVAILABLE"
         Label4.TextAlign = ContentAlignment.MiddleCenter
@@ -242,9 +259,10 @@ Partial Class ZDashboard
         ' 
         Label3.BackColor = Color.Transparent
         Label3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label3.Location = New Point(192, 29)
+        Label3.Location = New Point(128, 19)
+        Label3.Margin = New Padding(2, 0, 2, 0)
         Label3.Name = "Label3"
-        Label3.Size = New Size(481, 92)
+        Label3.Size = New Size(321, 61)
         Label3.TabIndex = 11
         Label3.Text = "COMPUTER DEPLOYED"
         Label3.TextAlign = ContentAlignment.MiddleCenter
@@ -258,9 +276,11 @@ Partial Class ZDashboard
         GroupBox1.Controls.Add(Label7)
         GroupBox1.Controls.Add(Label5)
         GroupBox1.Controls.Add(Label6)
-        GroupBox1.Location = New Point(222, 25)
+        GroupBox1.Location = New Point(148, 17)
+        GroupBox1.Margin = New Padding(2, 2, 2, 2)
         GroupBox1.Name = "GroupBox1"
-        GroupBox1.Size = New Size(1699, 423)
+        GroupBox1.Padding = New Padding(2, 2, 2, 2)
+        GroupBox1.Size = New Size(1133, 282)
         GroupBox1.TabIndex = 13
         GroupBox1.TabStop = False
         ' 
@@ -268,9 +288,10 @@ Partial Class ZDashboard
         ' 
         Label8.BackColor = Color.White
         Label8.Font = New Font("Segoe UI", 72F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label8.Location = New Point(1277, 121)
+        Label8.Location = New Point(851, 81)
+        Label8.Margin = New Padding(2, 0, 2, 0)
         Label8.Name = "Label8"
-        Label8.Size = New Size(399, 239)
+        Label8.Size = New Size(266, 159)
         Label8.TabIndex = 19
         Label8.Text = "#"
         Label8.TextAlign = ContentAlignment.MiddleCenter
@@ -279,9 +300,10 @@ Partial Class ZDashboard
         ' 
         Label10.BackColor = Color.White
         Label10.Font = New Font("Segoe UI", 72F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label10.Location = New Point(872, 121)
+        Label10.Location = New Point(581, 81)
+        Label10.Margin = New Padding(2, 0, 2, 0)
         Label10.Name = "Label10"
-        Label10.Size = New Size(399, 239)
+        Label10.Size = New Size(266, 159)
         Label10.TabIndex = 18
         Label10.Text = "PC "
         Label10.TextAlign = ContentAlignment.MiddleCenter
@@ -290,9 +312,10 @@ Partial Class ZDashboard
         ' 
         Label9.BackColor = Color.White
         Label9.Font = New Font("Segoe UI", 72F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label9.Location = New Point(430, 121)
+        Label9.Location = New Point(287, 81)
+        Label9.Margin = New Padding(2, 0, 2, 0)
         Label9.Name = "Label9"
-        Label9.Size = New Size(399, 239)
+        Label9.Size = New Size(266, 159)
         Label9.TabIndex = 17
         Label9.Text = "#"
         Label9.TextAlign = ContentAlignment.MiddleCenter
@@ -301,9 +324,10 @@ Partial Class ZDashboard
         ' 
         Label7.BackColor = Color.Transparent
         Label7.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label7.Location = New Point(921, 29)
+        Label7.Location = New Point(614, 19)
+        Label7.Margin = New Padding(2, 0, 2, 0)
         Label7.Name = "Label7"
-        Label7.Size = New Size(703, 92)
+        Label7.Size = New Size(469, 61)
         Label7.TabIndex = 16
         Label7.Text = "TOTAL COMPUTER SLOT AVAILABLE"
         Label7.TextAlign = ContentAlignment.MiddleCenter
@@ -312,9 +336,10 @@ Partial Class ZDashboard
         ' 
         Label5.BackColor = Color.White
         Label5.Font = New Font("Segoe UI", 72F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label5.Location = New Point(25, 121)
+        Label5.Location = New Point(17, 81)
+        Label5.Margin = New Padding(2, 0, 2, 0)
         Label5.Name = "Label5"
-        Label5.Size = New Size(399, 239)
+        Label5.Size = New Size(266, 159)
         Label5.TabIndex = 13
         Label5.Text = "PC "
         Label5.TextAlign = ContentAlignment.MiddleCenter
@@ -323,23 +348,25 @@ Partial Class ZDashboard
         ' 
         Label6.BackColor = Color.Transparent
         Label6.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label6.Location = New Point(125, 29)
+        Label6.Location = New Point(83, 19)
+        Label6.Margin = New Padding(2, 0, 2, 0)
         Label6.Name = "Label6"
-        Label6.Size = New Size(602, 92)
+        Label6.Size = New Size(401, 61)
         Label6.TabIndex = 14
         Label6.Text = "TOTAL COMPUTER DEPLOYED"
         Label6.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' ZDashboard
         ' 
-        AutoScaleDimensions = New SizeF(144F, 144F)
+        AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
-        ClientSize = New Size(2159, 1299)
+        ClientSize = New Size(1448, 733)
         Controls.Add(Panel2)
         Controls.Add(Panel1)
         FormBorderStyle = FormBorderStyle.None
-        MaximumSize = New Size(2181, 1355)
-        MinimumSize = New Size(2181, 1355)
+        Margin = New Padding(2, 2, 2, 2)
+        MaximumSize = New Size(1454, 903)
+        MinimumSize = New Size(1279, 687)
         Name = "ZDashboard"
         StartPosition = FormStartPosition.CenterScreen
         Text = "ZDashboard"

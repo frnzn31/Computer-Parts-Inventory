@@ -56,12 +56,6 @@
 
         ZAdding.ShowDialog()
 
-
-
-
-
-
-
     End Sub
 
     Private Sub btnView1_Click(sender As Object, e As EventArgs) Handles btnView1.Click
@@ -327,5 +321,9 @@
             MessageBox.Show("Laboratory deleted successfully!")
 
         End If
+    End Sub
+
+    Private Sub PictureBox1_Click(sender As Object, e As EventArgs) Handles PictureBox1.Click
+
     End Sub
 End Class
