@@ -246,28 +246,6 @@
 
     End Sub
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
         ZLogIn.Show()
         Me.Hide()
@@ -287,11 +265,6 @@
     End Sub
 
     Private Sub btnAddlaboratory_Click(sender As Object, e As EventArgs) Handles btnAddlaboratory.Click
-        If cbLaboratory.Text = "" Then
-            MessageBox.Show("Please enter a course.")
-            Exit Sub
-        End If
-
         If Not cbLaboratory.Items.Contains(cbLaboratory.Text) Then
             cbLaboratory.Items.Add(cbLaboratory.Text)
             MessageBox.Show("Laboratory added successfully.")
