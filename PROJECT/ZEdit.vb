@@ -260,6 +260,14 @@ Public Class ZEdit
         DialogResult = DialogResult.Cancel
         Close()
     End Sub
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+
+
+End Class
+=======
+>>>>>>> Stashed changes
     Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
         For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse, txtRAM1, txtRAM2, txtRAM3, txtRAM4, txtStorage1, txtStorage2, txtStorage3, txtStorage4}
             field.Clear()
@@ -270,3 +278,7 @@ Public Class ZEdit
         Next
     End Sub
 End Class
+<<<<<<< Updated upstream
+=======
+>>>>>>> b7d7d06f46339081a468e5fb56f19acf9c1c8986
+>>>>>>> Stashed changes

@@ -107,10 +107,10 @@ Partial Class ZLogIn
         ' 
         Cbshowpass.Font = New Font("Verdana", 12F)
         Cbshowpass.ForeColor = Color.WhiteSmoke
-        Cbshowpass.Location = New Point(501, 373)
+        Cbshowpass.Location = New Point(663, 373)
         Cbshowpass.Margin = New Padding(2)
         Cbshowpass.Name = "Cbshowpass"
-        Cbshowpass.Size = New Size(228, 35)
+        Cbshowpass.Size = New Size(160, 35)
         Cbshowpass.TabIndex = 7
         Cbshowpass.Text = "Show password"
         Cbshowpass.UseVisualStyleBackColor = True
@@ -123,7 +123,7 @@ Partial Class ZLogIn
         Panel1.Dock = DockStyle.Left
         Panel1.Location = New Point(0, 0)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(437, 546)
+        Panel1.Size = New Size(432, 546)
         Panel1.TabIndex = 8
         ' 
         ' ZLogIn
