@@ -4,6 +4,77 @@ Public Class ZAdding
     <ComponentModel.DesignerSerializationVisibility(ComponentModel.DesignerSerializationVisibility.Hidden)>
     Public Property LaboratoryId As Integer
 
+    Private Sub ZAdding_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        ConfigureRowInteractions()
+    End Sub
+
+    Private Sub ConfigureRowInteractions()
+        Dim ramDescriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
+        Dim ramCapacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
+        Dim ramQuantities As ComboBox() = {ComboBox9, ComboBox5, ComboBox3, ComboBox1}
+        Dim storageDescriptions As TextBox() = {txtStorage1, txtStorage2, txtStorage3, txtStorage4}
+        Dim storageTypes As ComboBox() = {cbDriveType1, cbDriveType2, cbDriveType3, cbDriveType4}
+        Dim storageCapacities As ComboBox() = {cbCapacityStorage1, cbCapacityStorage2, cbCapacityStorage3, cbCapacityStorage4}
+        Dim storageQuantities As ComboBox() = {cbQuantityStorage1, cbQuantityStorage2, cbQuantityStorage3, cbQuantityStorage4}
+
+        For i As Integer = 0 To 3
+            Dim row = i
+            AddHandler ramDescriptions(i).TextChanged, Sub() RowInputsChanged(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramCapacities(i).SelectedIndexChanged, Sub() RowInputsChanged(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramQuantities(i).SelectedIndexChanged, Sub() RowInputsChanged(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageDescriptions(i).TextChanged, Sub() DescriptionChanged(storageDescriptions(row), storageTypes(row), storageCapacities(row), storageQuantities(row), ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageDescriptions(i).TextChanged, Sub() RowInputsChanged(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageTypes(i).SelectedIndexChanged, Sub() RowInputsChanged(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageCapacities(i).SelectedIndexChanged, Sub() RowInputsChanged(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageQuantities(i).SelectedIndexChanged, Sub() RowInputsChanged(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+        Next
+        For i As Integer = 0 To 3
+            Dim row = i
+            AddHandler ramDescriptions(row).TextChanged, Sub() DescriptionChanged(ramDescriptions(row), Nothing, ramCapacities(row), ramQuantities(row), ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+        Next
+        RowInputsChanged(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+    End Sub
+
+    Private Sub DescriptionChanged(description As TextBox, driveType As ComboBox, capacity As ComboBox, quantity As ComboBox,
+                                  ramDescriptions As TextBox(), ramCapacities As ComboBox(), ramQuantities As ComboBox(),
+                                  storageDescriptions As TextBox(), storageTypes As ComboBox(), storageCapacities As ComboBox(), storageQuantities As ComboBox())
+        If String.IsNullOrWhiteSpace(description.Text) Then
+            If driveType IsNot Nothing Then driveType.SelectedIndex = -1
+            capacity.SelectedIndex = -1
+            quantity.SelectedIndex = -1
+        End If
+        RowInputsChanged(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+    End Sub
+
+    Private Sub RowInputsChanged(ramDescriptions As TextBox(), ramCapacities As ComboBox(), ramQuantities As ComboBox(),
+                                 storageDescriptions As TextBox(), storageTypes As ComboBox(), storageCapacities As ComboBox(), storageQuantities As ComboBox())
+        For i As Integer = 0 To 3
+            Dim ramEnabled = i <= 1 OrElse (i = 2 AndAlso RamRowComplete(0, ramDescriptions, ramCapacities, ramQuantities)) OrElse (i = 3 AndAlso RamRowComplete(1, ramDescriptions, ramCapacities, ramQuantities))
+            SetRowState(ramEnabled, ramDescriptions(i), ramCapacities(i), ramQuantities(i))
+            Dim storageEnabled = i = 0 OrElse (i > 0 AndAlso StorageRowComplete(i - 1, storageDescriptions, storageTypes, storageCapacities, storageQuantities))
+            SetRowState(storageEnabled, storageDescriptions(i), storageTypes(i), storageCapacities(i), storageQuantities(i))
+        Next
+    End Sub
+
+    Private Shared Function RamRowComplete(i As Integer, descriptions As TextBox(), capacities As ComboBox(), quantities As ComboBox()) As Boolean
+        Dim capacityValue As UInteger, quantityValue As Integer
+        Return Not String.IsNullOrWhiteSpace(descriptions(i).Text) AndAlso TryCapacity(capacities(i).Text, capacityValue) AndAlso TryQuantity(quantities(i).Text, quantityValue)
+    End Function
+
+    Private Shared Function StorageRowComplete(i As Integer, descriptions As TextBox(), types As ComboBox(), capacities As ComboBox(), quantities As ComboBox()) As Boolean
+        Dim capacityValue As UInteger, quantityValue As Integer
+        Dim drive = types(i).Text.Trim().ToUpperInvariant()
+        Return Not String.IsNullOrWhiteSpace(descriptions(i).Text) AndAlso (drive = "SSD" OrElse drive = "HDD") AndAlso TryCapacity(capacities(i).Text, capacityValue) AndAlso TryQuantity(quantities(i).Text, quantityValue)
+    End Function
+
+    Private Shared Sub SetRowState(enabled As Boolean, ParamArray controls As Control())
+        For Each control In controls
+            control.Enabled = enabled
+            control.BackColor = If(enabled, Color.White, Color.Gainsboro)
+            control.ForeColor = If(enabled, Color.Black, Color.DimGray)
+        Next
+    End Sub
+
     Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
         DialogResult = DialogResult.Cancel
         Close()
@@ -98,9 +169,9 @@ Public Class ZAdding
                     transaction.Commit()
                 End Using
             End Using
+            Close()
             MessageBox.Show("Computer information saved successfully.", "Saved", MessageBoxButtons.OK, MessageBoxIcon.Information)
             DialogResult = DialogResult.OK
-            Close()
         Catch ex As MySqlException When ex.Number = 1062
             MessageBox.Show("A computer with that number already exists in this laboratory. Try again.", "Duplicate computer", MessageBoxButtons.OK, MessageBoxIcon.Warning)
         Catch ex As Exception
@@ -188,5 +259,9 @@ Public Class ZAdding
             choice.SelectedIndex = -1
             choice.Text = ""
         Next
+    End Sub
+
+    Private Sub txtRAM1_TextChanged(sender As Object, e As EventArgs) Handles txtRAM1.TextChanged
+
     End Sub
 End Class

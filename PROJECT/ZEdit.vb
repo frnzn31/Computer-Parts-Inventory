@@ -14,6 +14,7 @@ Public Class ZEdit
                 Return
             End If
             PopulateForm(record)
+            ConfigureRowInteractions()
             Text = $"Edit Computer {record.PcNumber} — Laboratory {record.LabNumber}"
         Catch ex As Exception
             MessageBox.Show("Could not load this computer: " & ex.Message, "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error)
@@ -50,6 +51,72 @@ Public Class ZEdit
             storageTypes(index).Text = row.DriveType
             storageCapacities(index).Text = row.CapacityGb.ToString() & " GB"
             storageQuantities(index).Text = row.Quantity.ToString() & "x"
+        Next
+    End Sub
+
+    Private Sub ConfigureRowInteractions()
+        Dim ramDescriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
+        Dim ramCapacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
+        Dim ramQuantities As ComboBox() = {ComboBox9, ComboBox5, ComboBox3, ComboBox1}
+        Dim storageDescriptions As TextBox() = {txtStorage1, txtStorage2, txtStorage3, txtStorage4}
+        Dim storageTypes As ComboBox() = {cbDriveType1, cbDriveType2, cbDriveType3, cbDriveType4}
+        Dim storageCapacities As ComboBox() = {cbCapacityStorage1, cbCapacityStorage2, cbCapacityStorage3, cbCapacityStorage4}
+        Dim storageQuantities As ComboBox() = {cbQuantityStorage1, cbQuantityStorage2, cbQuantityStorage3, cbQuantityStorage4}
+
+        For i As Integer = 0 To 3
+            Dim row = i
+            AddHandler ramDescriptions(row).TextChanged, Sub() RamDescriptionChanged(row, ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramCapacities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramQuantities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageDescriptions(row).TextChanged, Sub() StorageDescriptionChanged(row, ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageTypes(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageCapacities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageQuantities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+        Next
+        UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+    End Sub
+
+    Private Sub RamDescriptionChanged(row As Integer, rd As TextBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
+        If String.IsNullOrWhiteSpace(rd(row).Text) Then
+            rc(row).SelectedIndex = -1
+            rq(row).SelectedIndex = -1
+        End If
+        UpdateRowStates(rd, rc, rq, sd, st, sc, sq)
+    End Sub
+
+    Private Sub StorageDescriptionChanged(row As Integer, rd As TextBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
+        If String.IsNullOrWhiteSpace(sd(row).Text) Then
+            st(row).SelectedIndex = -1
+            sc(row).SelectedIndex = -1
+            sq(row).SelectedIndex = -1
+        End If
+        UpdateRowStates(rd, rc, rq, sd, st, sc, sq)
+    End Sub
+
+    Private Sub UpdateRowStates(rd As TextBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
+        For row As Integer = 0 To 3
+            Dim ramUnlocked = row <= 1 OrElse (row = 2 AndAlso RamRowComplete(0, rd, rc, rq)) OrElse (row = 3 AndAlso RamRowComplete(1, rd, rc, rq))
+            SetInputRowState(ramUnlocked, rd(row), rc(row), rq(row))
+            Dim storageUnlocked = row = 0 OrElse StorageRowComplete(row - 1, sd, st, sc, sq)
+            SetInputRowState(storageUnlocked, sd(row), st(row), sc(row), sq(row))
+        Next
+    End Sub
+
+    Private Shared Function RamRowComplete(row As Integer, descriptions As TextBox(), capacities As ComboBox(), quantities As ComboBox()) As Boolean
+        Dim cap As UInteger, qty As Integer
+        Return Not String.IsNullOrWhiteSpace(descriptions(row).Text) AndAlso TryCapacity(capacities(row).Text, cap) AndAlso TryQuantity(quantities(row).Text, qty)
+    End Function
+
+    Private Shared Function StorageRowComplete(row As Integer, descriptions As TextBox(), types As ComboBox(), capacities As ComboBox(), quantities As ComboBox()) As Boolean
+        Dim cap As UInteger, qty As Integer, driveType = types(row).Text.Trim().ToUpperInvariant()
+        Return Not String.IsNullOrWhiteSpace(descriptions(row).Text) AndAlso (driveType = "SSD" OrElse driveType = "HDD") AndAlso TryCapacity(capacities(row).Text, cap) AndAlso TryQuantity(quantities(row).Text, qty)
+    End Function
+
+    Private Shared Sub SetInputRowState(enabled As Boolean, ParamArray controls As Control())
+        For Each control As Control In controls
+            control.Enabled = enabled
+            control.BackColor = If(enabled, Color.White, Color.Gainsboro)
+            control.ForeColor = If(enabled, Color.Black, Color.DimGray)
         Next
     End Sub
 
@@ -144,9 +211,9 @@ Public Class ZEdit
                     transaction.Commit()
                 End Using
             End Using
+            Close()
             MessageBox.Show("Computer information updated successfully.", "Updated", MessageBoxButtons.OK, MessageBoxIcon.Information)
             DialogResult = DialogResult.OK
-            Close()
         Catch ex As MySqlException
             MessageBox.Show("Could not update this computer: " & ex.Message, "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error)
         Catch ex As Exception
@@ -154,9 +221,7 @@ Public Class ZEdit
         End Try
     End Sub
 
-    Private Function FormMatchesRecord(record As InventoryComputer,
-                                       ramRows As List(Of InventoryRamRow),
-                                       storageRows As List(Of InventoryStorageRow)) As Boolean
+    Private Function FormMatchesRecord(record As InventoryComputer, ramRows As List(Of InventoryRamRow), storageRows As List(Of InventoryStorageRow)) As Boolean
         If Not SameText(record.Motherboard, txtMotherboard.Text) OrElse
            Not SameText(record.Cpu, txtCPU.Text) OrElse
            Not SameText(record.Gpu, txtGPU.Text) OrElse
@@ -260,14 +325,6 @@ Public Class ZEdit
         DialogResult = DialogResult.Cancel
         Close()
     End Sub
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
-
-
-End Class
-=======
->>>>>>> Stashed changes
     Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
         For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse, txtRAM1, txtRAM2, txtRAM3, txtRAM4, txtStorage1, txtStorage2, txtStorage3, txtStorage4}
             field.Clear()
@@ -278,7 +335,3 @@ End Class
         Next
     End Sub
 End Class
-<<<<<<< Updated upstream
-=======
->>>>>>> b7d7d06f46339081a468e5fb56f19acf9c1c8986
->>>>>>> Stashed changes

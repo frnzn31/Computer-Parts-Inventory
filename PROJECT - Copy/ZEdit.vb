@@ -1,0 +1,337 @@
+Imports MySql.Data.MySqlClient
+
+Public Class ZEdit
+    <ComponentModel.DesignerSerializationVisibility(ComponentModel.DesignerSerializationVisibility.Hidden)>
+    Public Property InventoryId As Integer
+
+    Private Sub ZEdit_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Try
+            Dim record = InventoryDatabase.LoadComputer(InventoryId)
+            If record Is Nothing Then
+                MessageBox.Show("This computer no longer exists.", "Computer not found", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                DialogResult = DialogResult.Cancel
+                Close()
+                Return
+            End If
+            PopulateForm(record)
+            ConfigureRowInteractions()
+            Text = $"Edit Computer {record.PcNumber} — Laboratory {record.LabNumber}"
+        Catch ex As Exception
+            MessageBox.Show("Could not load this computer: " & ex.Message, "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error)
+            DialogResult = DialogResult.Cancel
+            Close()
+        End Try
+    End Sub
+
+    Private Sub PopulateForm(record As InventoryComputer)
+        txtMotherboard.Text = record.Motherboard
+        txtCPU.Text = record.Cpu
+        txtGPU.Text = record.Gpu
+        txtPSU.Text = record.Psu
+        txtChassis.Text = record.Chassis
+        txtMonitor.Text = record.Monitor
+        txtKeyboard.Text = record.Keyboard
+        txtMouse.Text = record.Mouse
+        Dim ramDescriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
+        Dim ramCapacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
+        Dim ramQuantities As ComboBox() = {ComboBox9, ComboBox5, ComboBox3, ComboBox1}
+        For Each row In record.RamRows
+            Dim index = row.RowNo - 1
+            ramDescriptions(index).Text = row.Description
+            ramCapacities(index).Text = row.CapacityGb.ToString() & " GB"
+            ramQuantities(index).Text = row.Quantity.ToString() & "x"
+        Next
+        Dim storageDescriptions As TextBox() = {txtStorage1, txtStorage2, txtStorage3, txtStorage4}
+        Dim storageTypes As ComboBox() = {cbDriveType1, cbDriveType2, cbDriveType3, cbDriveType4}
+        Dim storageCapacities As ComboBox() = {cbCapacityStorage1, cbCapacityStorage2, cbCapacityStorage3, cbCapacityStorage4}
+        Dim storageQuantities As ComboBox() = {cbQuantityStorage1, cbQuantityStorage2, cbQuantityStorage3, cbQuantityStorage4}
+        For Each row In record.StorageRows
+            Dim index = row.RowNo - 1
+            storageDescriptions(index).Text = row.Description
+            storageTypes(index).Text = row.DriveType
+            storageCapacities(index).Text = row.CapacityGb.ToString() & " GB"
+            storageQuantities(index).Text = row.Quantity.ToString() & "x"
+        Next
+    End Sub
+
+    Private Sub ConfigureRowInteractions()
+        Dim ramDescriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
+        Dim ramCapacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
+        Dim ramQuantities As ComboBox() = {ComboBox9, ComboBox5, ComboBox3, ComboBox1}
+        Dim storageDescriptions As TextBox() = {txtStorage1, txtStorage2, txtStorage3, txtStorage4}
+        Dim storageTypes As ComboBox() = {cbDriveType1, cbDriveType2, cbDriveType3, cbDriveType4}
+        Dim storageCapacities As ComboBox() = {cbCapacityStorage1, cbCapacityStorage2, cbCapacityStorage3, cbCapacityStorage4}
+        Dim storageQuantities As ComboBox() = {cbQuantityStorage1, cbQuantityStorage2, cbQuantityStorage3, cbQuantityStorage4}
+
+        For i As Integer = 0 To 3
+            Dim row = i
+            AddHandler ramDescriptions(row).TextChanged, Sub() RamDescriptionChanged(row, ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramCapacities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramQuantities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageDescriptions(row).TextChanged, Sub() StorageDescriptionChanged(row, ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageTypes(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageCapacities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageQuantities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+        Next
+        UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+    End Sub
+
+    Private Sub RamDescriptionChanged(row As Integer, rd As TextBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
+        If String.IsNullOrWhiteSpace(rd(row).Text) Then
+            rc(row).SelectedIndex = -1
+            rq(row).SelectedIndex = -1
+        End If
+        UpdateRowStates(rd, rc, rq, sd, st, sc, sq)
+    End Sub
+
+    Private Sub StorageDescriptionChanged(row As Integer, rd As TextBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
+        If String.IsNullOrWhiteSpace(sd(row).Text) Then
+            st(row).SelectedIndex = -1
+            sc(row).SelectedIndex = -1
+            sq(row).SelectedIndex = -1
+        End If
+        UpdateRowStates(rd, rc, rq, sd, st, sc, sq)
+    End Sub
+
+    Private Sub UpdateRowStates(rd As TextBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
+        For row As Integer = 0 To 3
+            Dim ramUnlocked = row <= 1 OrElse (row = 2 AndAlso RamRowComplete(0, rd, rc, rq)) OrElse (row = 3 AndAlso RamRowComplete(1, rd, rc, rq))
+            SetInputRowState(ramUnlocked, rd(row), rc(row), rq(row))
+            Dim storageUnlocked = row = 0 OrElse StorageRowComplete(row - 1, sd, st, sc, sq)
+            SetInputRowState(storageUnlocked, sd(row), st(row), sc(row), sq(row))
+        Next
+    End Sub
+
+    Private Shared Function RamRowComplete(row As Integer, descriptions As TextBox(), capacities As ComboBox(), quantities As ComboBox()) As Boolean
+        Dim cap As UInteger, qty As Integer
+        Return Not String.IsNullOrWhiteSpace(descriptions(row).Text) AndAlso TryCapacity(capacities(row).Text, cap) AndAlso TryQuantity(quantities(row).Text, qty)
+    End Function
+
+    Private Shared Function StorageRowComplete(row As Integer, descriptions As TextBox(), types As ComboBox(), capacities As ComboBox(), quantities As ComboBox()) As Boolean
+        Dim cap As UInteger, qty As Integer, driveType = types(row).Text.Trim().ToUpperInvariant()
+        Return Not String.IsNullOrWhiteSpace(descriptions(row).Text) AndAlso (driveType = "SSD" OrElse driveType = "HDD") AndAlso TryCapacity(capacities(row).Text, cap) AndAlso TryQuantity(quantities(row).Text, qty)
+    End Function
+
+    Private Shared Sub SetInputRowState(enabled As Boolean, ParamArray controls As Control())
+        For Each control As Control In controls
+            control.Enabled = enabled
+            control.BackColor = If(enabled, Color.White, Color.Gainsboro)
+            control.ForeColor = If(enabled, Color.Black, Color.DimGray)
+        Next
+    End Sub
+
+    Private Sub btnSave_Click(sender As Object, e As EventArgs) Handles btnSave.Click
+        For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse}
+            If String.IsNullOrWhiteSpace(field.Text) Then
+                MessageBox.Show("Complete every System Unit and Peripheral field before saving.", "Missing required information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                field.Focus()
+                Return
+            End If
+        Next
+        Dim ramRows = ReadRamRows()
+        If ramRows Is Nothing Then Return
+        If ramRows.Count = 0 Then
+            MessageBox.Show("Enter at least one RAM row, including its capacity and quantity.", "RAM required", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            txtRAM1.Focus()
+            Return
+        End If
+        Dim storageRows = ReadStorageRows()
+        If storageRows Is Nothing Then Return
+        If storageRows.Count = 0 Then
+            MessageBox.Show("Enter at least one storage row, including its drive type, capacity, and quantity.", "Storage required", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            txtStorage1.Focus()
+            Return
+        End If
+
+        Dim original As InventoryComputer
+        Try
+            original = InventoryDatabase.LoadComputer(InventoryId)
+        Catch ex As MySqlException
+            MessageBox.Show("Could not check the current computer information: " & ex.Message, "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error)
+            Return
+        Catch ex As Exception
+            MessageBox.Show("Could not check the current computer information: " & ex.Message, "Load error", MessageBoxButtons.OK, MessageBoxIcon.Error)
+            Return
+        End Try
+        If original Is Nothing Then
+            MessageBox.Show("This computer no longer exists. The changes were not saved.", "Computer not found", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Return
+        End If
+        If FormMatchesRecord(original, ramRows, storageRows) Then
+            MessageBox.Show("No changes have been made to this computer.", "No changes", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            Return
+        End If
+
+        Try
+            Using connection As New MySqlConnection(InventoryDatabase.ConnectionString)
+                connection.Open()
+                Using transaction = connection.BeginTransaction()
+                    Dim sql = "UPDATE inventory_tbl SET motherboard=@motherboard, cpu=@cpu, gpu=@gpu, psu=@psu, chassis=@chassis, monitor=@monitor, keyboard=@keyboard, mouse=@mouse WHERE inventory_id=@inventory_id"
+                    Using command As New MySqlCommand(sql, connection, transaction)
+                        command.Parameters.Add("@motherboard", MySqlDbType.VarChar, 255).Value = txtMotherboard.Text.Trim()
+                        command.Parameters.Add("@cpu", MySqlDbType.VarChar, 255).Value = txtCPU.Text.Trim()
+                        command.Parameters.Add("@gpu", MySqlDbType.VarChar, 255).Value = txtGPU.Text.Trim()
+                        command.Parameters.Add("@psu", MySqlDbType.VarChar, 255).Value = txtPSU.Text.Trim()
+                        command.Parameters.Add("@chassis", MySqlDbType.VarChar, 255).Value = txtChassis.Text.Trim()
+                        command.Parameters.Add("@monitor", MySqlDbType.VarChar, 255).Value = DbValue(txtMonitor.Text)
+                        command.Parameters.Add("@keyboard", MySqlDbType.VarChar, 255).Value = DbValue(txtKeyboard.Text)
+                        command.Parameters.Add("@mouse", MySqlDbType.VarChar, 255).Value = DbValue(txtMouse.Text)
+                        command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = InventoryId
+                        If command.ExecuteNonQuery() = 0 Then Throw New InvalidOperationException("The computer no longer exists.")
+                    End Using
+                    Using command As New MySqlCommand("DELETE FROM inventory_ram WHERE inventory_id=@inventory_id", connection, transaction)
+                        command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = InventoryId
+                        command.ExecuteNonQuery()
+                    End Using
+                    Using command As New MySqlCommand("DELETE FROM inventory_storage WHERE inventory_id=@inventory_id", connection, transaction)
+                        command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = InventoryId
+                        command.ExecuteNonQuery()
+                    End Using
+                    For Each row In ramRows
+                        Using command As New MySqlCommand("INSERT INTO inventory_ram (inventory_id, ram_row_no, description, capacity_gb, quantity) VALUES (@inventory, @row, @description, @capacity, @quantity)", connection, transaction)
+                            command.Parameters.Add("@inventory", MySqlDbType.UInt32).Value = InventoryId
+                            command.Parameters.Add("@row", MySqlDbType.UByte).Value = row.RowNo
+                            command.Parameters.Add("@description", MySqlDbType.VarChar, 255).Value = DbValue(row.Description)
+                            command.Parameters.Add("@capacity", MySqlDbType.UInt32).Value = row.CapacityGb
+                            command.Parameters.Add("@quantity", MySqlDbType.UByte).Value = row.Quantity
+                            command.ExecuteNonQuery()
+                        End Using
+                    Next
+                    For Each row In storageRows
+                        Using command As New MySqlCommand("INSERT INTO inventory_storage (inventory_id, storage_row_no, drive_type, description, capacity_gb, quantity) VALUES (@inventory, @row, @type, @description, @capacity, @quantity)", connection, transaction)
+                            command.Parameters.Add("@inventory", MySqlDbType.UInt32).Value = InventoryId
+                            command.Parameters.Add("@row", MySqlDbType.UByte).Value = row.RowNo
+                            command.Parameters.Add("@type", MySqlDbType.VarChar, 3).Value = row.DriveType
+                            command.Parameters.Add("@description", MySqlDbType.VarChar, 255).Value = DbValue(row.Description)
+                            command.Parameters.Add("@capacity", MySqlDbType.UInt32).Value = row.CapacityGb
+                            command.Parameters.Add("@quantity", MySqlDbType.UByte).Value = row.Quantity
+                            command.ExecuteNonQuery()
+                        End Using
+                    Next
+                    transaction.Commit()
+                End Using
+            End Using
+            Close()
+            MessageBox.Show("Computer information updated successfully.", "Updated", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            DialogResult = DialogResult.OK
+        Catch ex As MySqlException
+            MessageBox.Show("Could not update this computer: " & ex.Message, "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        Catch ex As Exception
+            MessageBox.Show("Could not save changes: " & ex.Message, "Save error", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+
+    Private Function FormMatchesRecord(record As InventoryComputer, ramRows As List(Of InventoryRamRow), storageRows As List(Of InventoryStorageRow)) As Boolean
+        If Not SameText(record.Motherboard, txtMotherboard.Text) OrElse
+           Not SameText(record.Cpu, txtCPU.Text) OrElse
+           Not SameText(record.Gpu, txtGPU.Text) OrElse
+           Not SameText(record.Psu, txtPSU.Text) OrElse
+           Not SameText(record.Chassis, txtChassis.Text) OrElse
+           Not SameText(record.Monitor, txtMonitor.Text) OrElse
+           Not SameText(record.Keyboard, txtKeyboard.Text) OrElse
+           Not SameText(record.Mouse, txtMouse.Text) Then Return False
+
+        If record.RamRows.Count <> ramRows.Count OrElse record.StorageRows.Count <> storageRows.Count Then Return False
+        For i As Integer = 0 To ramRows.Count - 1
+            Dim oldRow = record.RamRows(i)
+            Dim newRow = ramRows(i)
+            If oldRow.RowNo <> newRow.RowNo OrElse oldRow.CapacityGb <> newRow.CapacityGb OrElse
+               oldRow.Quantity <> newRow.Quantity OrElse Not SameText(oldRow.Description, newRow.Description) Then Return False
+        Next
+        For i As Integer = 0 To storageRows.Count - 1
+            Dim oldRow = record.StorageRows(i)
+            Dim newRow = storageRows(i)
+            If oldRow.RowNo <> newRow.RowNo OrElse oldRow.CapacityGb <> newRow.CapacityGb OrElse
+               oldRow.Quantity <> newRow.Quantity OrElse
+               Not String.Equals(oldRow.DriveType, newRow.DriveType, StringComparison.OrdinalIgnoreCase) OrElse
+               Not SameText(oldRow.Description, newRow.Description) Then Return False
+        Next
+        Return True
+    End Function
+
+    Private Shared Function SameText(first As String, second As String) As Boolean
+        Return String.Equals(If(first, "").Trim(), If(second, "").Trim(), StringComparison.Ordinal)
+    End Function
+
+    Private Function ReadRamRows() As List(Of InventoryRamRow)
+        Dim rows As New List(Of InventoryRamRow)
+        Dim descriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
+        Dim capacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
+        Dim quantities As ComboBox() = {ComboBox9, ComboBox5, ComboBox3, ComboBox1}
+        For i = 0 To 3
+            Dim description = descriptions(i).Text.Trim()
+            If description = "" AndAlso capacities(i).Text.Trim() = "" AndAlso quantities(i).Text.Trim() = "" Then Continue For
+            Dim capacity As UInteger, quantity As Integer
+            If Not TryCapacity(capacities(i).Text, capacity) OrElse Not TryQuantity(quantities(i).Text, quantity) Then
+                MessageBox.Show($"RAM row {i + 1} needs a positive capacity and a quantity from 1 to 4.", "Invalid RAM information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                Return Nothing
+            End If
+            rows.Add(New InventoryRamRow With {.RowNo = i + 1, .Description = description, .CapacityGb = capacity, .Quantity = quantity})
+        Next
+        If rows.Sum(Function(row) row.Quantity) > 4 Then
+            MessageBox.Show("The total RAM quantity for one PC cannot exceed 4.", "RAM quantity limit", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Return Nothing
+        End If
+        Return rows
+    End Function
+
+    Private Function ReadStorageRows() As List(Of InventoryStorageRow)
+        Dim rows As New List(Of InventoryStorageRow)
+        Dim descriptions As TextBox() = {txtStorage1, txtStorage2, txtStorage3, txtStorage4}
+        Dim types As ComboBox() = {cbDriveType1, cbDriveType2, cbDriveType3, cbDriveType4}
+        Dim capacities As ComboBox() = {cbCapacityStorage1, cbCapacityStorage2, cbCapacityStorage3, cbCapacityStorage4}
+        Dim quantities As ComboBox() = {cbQuantityStorage1, cbQuantityStorage2, cbQuantityStorage3, cbQuantityStorage4}
+        For i = 0 To 3
+            Dim description = descriptions(i).Text.Trim()
+            If description = "" AndAlso types(i).Text.Trim() = "" AndAlso capacities(i).Text.Trim() = "" AndAlso quantities(i).Text.Trim() = "" Then Continue For
+            Dim capacity As UInteger, quantity As Integer
+            Dim driveType = types(i).Text.Trim().ToUpperInvariant()
+            If (driveType <> "SSD" AndAlso driveType <> "HDD") OrElse Not TryCapacity(capacities(i).Text, capacity) OrElse Not TryQuantity(quantities(i).Text, quantity) Then
+                MessageBox.Show($"Storage row {i + 1} needs SSD/HDD, a positive capacity, and a quantity from 1 to 4.", "Invalid storage information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                Return Nothing
+            End If
+            rows.Add(New InventoryStorageRow With {.RowNo = i + 1, .DriveType = driveType, .Description = description, .CapacityGb = capacity, .Quantity = quantity})
+        Next
+        If rows.Sum(Function(row) row.Quantity) > 4 Then
+            MessageBox.Show("The total storage quantity for one PC cannot exceed 4.", "Storage quantity limit", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Return Nothing
+        End If
+        Return rows
+    End Function
+
+    Private Shared Function TryCapacity(text As String, ByRef capacityGb As UInteger) As Boolean
+        Dim value = text.Trim().ToUpperInvariant().Replace(" ", "")
+        Dim multiplier As Decimal = 1D
+        If value.EndsWith("TB") Then
+            multiplier = 1024D
+            value = value.Substring(0, value.Length - 2)
+        ElseIf value.EndsWith("GB") Then
+            value = value.Substring(0, value.Length - 2)
+        End If
+        Dim number As Decimal
+        If Not Decimal.TryParse(value, number) OrElse number <= 0 OrElse number * multiplier > UInteger.MaxValue OrElse Decimal.Truncate(number * multiplier) <> number * multiplier Then Return False
+        capacityGb = CUInt(number * multiplier)
+        Return True
+    End Function
+    Private Shared Function TryQuantity(text As String, ByRef quantity As Integer) As Boolean
+        Return Integer.TryParse(text.Trim().ToLowerInvariant().Replace("x", "").Trim(), quantity) AndAlso quantity >= 1 AndAlso quantity <= 4
+    End Function
+    Private Shared Function DbValue(value As String) As Object
+        If String.IsNullOrWhiteSpace(value) Then Return DBNull.Value
+        Return value.Trim()
+    End Function
+
+    Private Sub btnBack_Click(sender As Object, e As EventArgs) Handles btnBack.Click
+        DialogResult = DialogResult.Cancel
+        Close()
+    End Sub
+    Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
+        For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse, txtRAM1, txtRAM2, txtRAM3, txtRAM4, txtStorage1, txtStorage2, txtStorage3, txtStorage4}
+            field.Clear()
+        Next
+        For Each choice As ComboBox In {ComboBox1, ComboBox2, ComboBox3, ComboBox5, ComboBox6, ComboBox7, ComboBox9, ComboBox10, cbCapacityStorage1, cbCapacityStorage2, cbCapacityStorage3, cbCapacityStorage4, cbQuantityStorage1, cbQuantityStorage2, cbQuantityStorage3, cbQuantityStorage4, cbDriveType1, cbDriveType2, cbDriveType3, cbDriveType4}
+            choice.SelectedIndex = -1
+            choice.Text = ""
+        Next
+    End Sub
+End Class

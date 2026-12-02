@@ -1,0 +1,167 @@
+Imports MySql.Data.MySqlClient
+
+Public Class InventoryLaboratory
+    Public Property LaboratoryId As Integer
+    Public Property LabNumber As Integer
+    Public ReadOnly Property DisplayName As String
+        Get
+            Return "Laboratory " & LabNumber.ToString()
+        End Get
+    End Property
+End Class
+
+Public Class InventoryComputer
+    Public Property InventoryId As Integer
+    Public Property LaboratoryId As Integer
+    Public Property LabNumber As Integer
+    Public Property PcNumber As Integer
+    Public Property Motherboard As String
+    Public Property Cpu As String
+    Public Property Gpu As String
+    Public Property Psu As String
+    Public Property Chassis As String
+    Public Property Monitor As String
+    Public Property Keyboard As String
+    Public Property Mouse As String
+    Public Property RamRows As New List(Of InventoryRamRow)
+    Public Property StorageRows As New List(Of InventoryStorageRow)
+End Class
+
+Public Class InventoryRamRow
+    Public Property RowNo As Integer
+    Public Property Description As String
+    Public Property CapacityGb As UInteger
+    Public Property Quantity As Integer
+End Class
+
+Public Class InventoryStorageRow
+    Public Property RowNo As Integer
+    Public Property DriveType As String
+    Public Property Description As String
+    Public Property CapacityGb As UInteger
+    Public Property Quantity As Integer
+End Class
+
+Public Module InventoryDatabase
+    Public Const ConnectionString As String = "server=localhost;user=root;password=;database=computer_parts_management;"
+
+    Public Function LoadLaboratories() As List(Of InventoryLaboratory)
+        Dim result As New List(Of InventoryLaboratory)
+        Using connection As New MySqlConnection(ConnectionString),
+              command As New MySqlCommand("SELECT laboratory_id, lab_number FROM laboratory_tbl ORDER BY lab_number", connection)
+            connection.Open()
+            Using reader = command.ExecuteReader()
+                While reader.Read()
+                    result.Add(New InventoryLaboratory With {.LaboratoryId = Convert.ToInt32(reader("laboratory_id")), .LabNumber = Convert.ToInt32(reader("lab_number"))})
+                End While
+            End Using
+        End Using
+        Return result
+    End Function
+
+    Public Function LoadComputers(laboratoryId As Integer) As List(Of InventoryComputer)
+        Dim result As New List(Of InventoryComputer)
+        Using connection As New MySqlConnection(ConnectionString),
+              command As New MySqlCommand("SELECT i.inventory_id, i.laboratory_id, l.lab_number, i.pc_number, i.motherboard, i.cpu, i.gpu, i.psu, i.chassis, i.monitor, i.keyboard, i.mouse FROM inventory_tbl i INNER JOIN laboratory_tbl l ON l.laboratory_id = i.laboratory_id WHERE i.laboratory_id = @laboratory_id ORDER BY i.pc_number", connection)
+            command.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = laboratoryId
+            connection.Open()
+            Using reader = command.ExecuteReader()
+                While reader.Read()
+                    result.Add(ReadComputer(reader))
+                End While
+            End Using
+        End Using
+        Return result
+    End Function
+
+    Public Function LoadComputer(inventoryId As Integer) As InventoryComputer
+        Dim record As InventoryComputer = Nothing
+        Using connection As New MySqlConnection(ConnectionString)
+            connection.Open()
+            Using command As New MySqlCommand("SELECT i.inventory_id, i.laboratory_id, l.lab_number, i.pc_number, i.motherboard, i.cpu, i.gpu, i.psu, i.chassis, i.monitor, i.keyboard, i.mouse FROM inventory_tbl i INNER JOIN laboratory_tbl l ON l.laboratory_id = i.laboratory_id WHERE i.inventory_id = @inventory_id", connection)
+                command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = inventoryId
+                Using reader = command.ExecuteReader()
+                    If reader.Read() Then record = ReadComputer(reader)
+                End Using
+            End Using
+            If record Is Nothing Then Return Nothing
+            Using command As New MySqlCommand("SELECT ram_row_no, description, capacity_gb, quantity FROM inventory_ram WHERE inventory_id = @inventory_id ORDER BY ram_row_no", connection)
+                command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = inventoryId
+                Using reader = command.ExecuteReader()
+                    While reader.Read()
+                        record.RamRows.Add(New InventoryRamRow With {.RowNo = Convert.ToInt32(reader("ram_row_no")), .Description = DbString(reader("description")), .CapacityGb = Convert.ToUInt32(reader("capacity_gb")), .Quantity = Convert.ToInt32(reader("quantity"))})
+                    End While
+                End Using
+            End Using
+            Using command As New MySqlCommand("SELECT storage_row_no, drive_type, description, capacity_gb, quantity FROM inventory_storage WHERE inventory_id = @inventory_id ORDER BY storage_row_no", connection)
+                command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = inventoryId
+                Using reader = command.ExecuteReader()
+                    While reader.Read()
+                        record.StorageRows.Add(New InventoryStorageRow With {.RowNo = Convert.ToInt32(reader("storage_row_no")), .DriveType = Convert.ToString(reader("drive_type")), .Description = DbString(reader("description")), .CapacityGb = Convert.ToUInt32(reader("capacity_gb")), .Quantity = Convert.ToInt32(reader("quantity"))})
+                    End While
+                End Using
+            End Using
+        End Using
+        Return record
+    End Function
+
+    Private Function ReadComputer(reader As MySqlDataReader) As InventoryComputer
+        Return New InventoryComputer With {
+            .InventoryId = Convert.ToInt32(reader("inventory_id")), .LaboratoryId = Convert.ToInt32(reader("laboratory_id")),
+            .LabNumber = Convert.ToInt32(reader("lab_number")), .PcNumber = Convert.ToInt32(reader("pc_number")),
+            .Motherboard = Convert.ToString(reader("motherboard")), .Cpu = Convert.ToString(reader("cpu")), .Gpu = Convert.ToString(reader("gpu")),
+            .Psu = Convert.ToString(reader("psu")), .Chassis = Convert.ToString(reader("chassis")), .Monitor = DbString(reader("monitor")),
+            .Keyboard = DbString(reader("keyboard")), .Mouse = DbString(reader("mouse"))
+        }
+    End Function
+
+    Private Function DbString(value As Object) As String
+        If value Is Nothing OrElse value Is DBNull.Value Then Return ""
+        Return Convert.ToString(value)
+    End Function
+
+    Public Sub AddLaboratory(labNumber As Integer)
+        Using connection As New MySqlConnection(ConnectionString),
+              command As New MySqlCommand("INSERT INTO laboratory_tbl (lab_number) VALUES (@lab_number)", connection)
+            command.Parameters.Add("@lab_number", MySqlDbType.UInt16).Value = labNumber
+            connection.Open()
+            command.ExecuteNonQuery()
+        End Using
+    End Sub
+
+    Public Sub DeleteLaboratory(laboratoryId As Integer)
+        Using connection As New MySqlConnection(ConnectionString)
+            connection.Open()
+            Using transaction = connection.BeginTransaction()
+                Using countCommand As New MySqlCommand("SELECT COUNT(*) FROM inventory_tbl WHERE laboratory_id = @laboratory_id", connection, transaction)
+                    countCommand.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = laboratoryId
+                    If Convert.ToInt32(countCommand.ExecuteScalar()) > 0 Then Throw New InvalidOperationException("This laboratory still has computers. Delete or move those computers before deleting the laboratory.")
+                End Using
+                Using deleteCommand As New MySqlCommand("DELETE FROM laboratory_tbl WHERE laboratory_id = @laboratory_id", connection, transaction)
+                    deleteCommand.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = laboratoryId
+                    If deleteCommand.ExecuteNonQuery() = 0 Then Throw New InvalidOperationException("The laboratory no longer exists.")
+                End Using
+                transaction.Commit()
+            End Using
+        End Using
+    End Sub
+
+    Public Sub DeleteComputer(inventoryId As Integer)
+        Using connection As New MySqlConnection(ConnectionString)
+            connection.Open()
+            Using transaction = connection.BeginTransaction()
+                For Each tableName As String In {"inventory_ram", "inventory_storage"}
+                    Using command As New MySqlCommand($"DELETE FROM {tableName} WHERE inventory_id = @inventory_id", connection, transaction)
+                        command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = inventoryId
+                        command.ExecuteNonQuery()
+                    End Using
+                Next
+                Using command As New MySqlCommand("DELETE FROM inventory_tbl WHERE inventory_id = @inventory_id", connection, transaction)
+                    command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = inventoryId
+                    If command.ExecuteNonQuery() = 0 Then Throw New InvalidOperationException("The computer no longer exists.")
+                End Using
+                transaction.Commit()
+            End Using
+        End Using
+    End Sub
+End Module
