@@ -5,6 +5,7 @@ Public Class ZEdit
     Public Property InventoryId As Integer
 
     Private Sub ZEdit_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        ConfigureLifecycleControls()
         Try
             Dim record = InventoryDatabase.LoadComputer(InventoryId)
             If record Is Nothing Then
@@ -15,7 +16,9 @@ Public Class ZEdit
             End If
             PopulateForm(record)
             ConfigureRowInteractions()
-            Text = $"Edit Computer {record.PcNumber} — Laboratory {record.LabNumber}"
+            Text = $"Edit — Laboratory {record.LabNumber} / Computer {record.PcNumber}"
+            Label37.Text = $"LABORATORY {record.LabNumber} / COMPUTER {record.PcNumber}"
+            Label37.Width = 500
         Catch ex As Exception
             MessageBox.Show("Could not load this computer: " & ex.Message, "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error)
             DialogResult = DialogResult.Cancel
@@ -32,12 +35,21 @@ Public Class ZEdit
         txtMonitor.Text = record.Monitor
         txtKeyboard.Text = record.Keyboard
         txtMouse.Text = record.Mouse
+        cbLifecycleStatus.SelectedItem = record.Status
+        SetPickerDate(dtPurchase, record.PurchaseDate)
+        SetPickerDate(dtWarranty, record.WarrantyEndDate)
+        SetPickerDate(dtMaintenance, record.LastMaintenanceDate)
         Dim ramDescriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
+        Dim ramTypes As ComboBox() = {cbRamType1, cbRamType2, cbRamType3, cbRamType4}
         Dim ramCapacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
         Dim ramQuantities As ComboBox() = {ComboBox9, ComboBox5, ComboBox3, ComboBox1}
         For Each row In record.RamRows
             Dim index = row.RowNo - 1
             ramDescriptions(index).Text = row.Description
+            If Not String.IsNullOrWhiteSpace(row.RamType) AndAlso Not ramTypes(index).Items.Contains(row.RamType) Then
+                ramTypes(index).Items.Add(row.RamType)
+            End If
+            ramTypes(index).Text = row.RamType
             ramCapacities(index).Text = row.CapacityGb.ToString() & " GB"
             ramQuantities(index).Text = row.Quantity.ToString() & "x"
         Next
@@ -54,8 +66,36 @@ Public Class ZEdit
         Next
     End Sub
 
+    Private Sub ConfigureLifecycleControls()
+        AddHandler dtPurchase.ValueChanged, AddressOf ValidateLifecycleDates
+        AddHandler dtWarranty.ValueChanged, AddressOf ValidateLifecycleDates
+    End Sub
+
+    Private Shared Sub SetPickerDate(picker As DateTimePicker, value As DateTime?)
+        picker.Checked = value.HasValue
+        If value.HasValue Then picker.Value = value.Value
+    End Sub
+
+    Private Sub ValidateLifecycleDates(sender As Object, e As EventArgs)
+        Dim invalid = dtPurchase.Checked AndAlso dtWarranty.Checked AndAlso dtWarranty.Value.Date < dtPurchase.Value.Date
+        lblDateValidation.Text = If(invalid, "Warranty end date must be on or after purchase date.", "")
+    End Sub
+
+    Private Function NullableDate(picker As DateTimePicker) As Object
+        If Not picker.Checked Then Return DBNull.Value
+        Return picker.Value.Date
+    End Function
+
+    Private Function LifecycleDatesValid() As Boolean
+        ValidateLifecycleDates(Nothing, EventArgs.Empty)
+        If lblDateValidation.Text = "" Then Return True
+        dtWarranty.Focus()
+        Return False
+    End Function
+
     Private Sub ConfigureRowInteractions()
         Dim ramDescriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
+        Dim ramTypes As ComboBox() = {cbRamType1, cbRamType2, cbRamType3, cbRamType4}
         Dim ramCapacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
         Dim ramQuantities As ComboBox() = {ComboBox9, ComboBox5, ComboBox3, ComboBox1}
         Dim storageDescriptions As TextBox() = {txtStorage1, txtStorage2, txtStorage3, txtStorage4}
@@ -65,38 +105,40 @@ Public Class ZEdit
 
         For i As Integer = 0 To 3
             Dim row = i
-            AddHandler ramDescriptions(row).TextChanged, Sub() RamDescriptionChanged(row, ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
-            AddHandler ramCapacities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
-            AddHandler ramQuantities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
-            AddHandler storageDescriptions(row).TextChanged, Sub() StorageDescriptionChanged(row, ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
-            AddHandler storageTypes(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
-            AddHandler storageCapacities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
-            AddHandler storageQuantities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramDescriptions(row).TextChanged, Sub() RamDescriptionChanged(row, ramDescriptions, ramTypes, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramTypes(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramTypes, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramCapacities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramTypes, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler ramQuantities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramTypes, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageDescriptions(row).TextChanged, Sub() StorageDescriptionChanged(row, ramDescriptions, ramTypes, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageTypes(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramTypes, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageCapacities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramTypes, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+            AddHandler storageQuantities(row).SelectedIndexChanged, Sub() UpdateRowStates(ramDescriptions, ramTypes, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
         Next
-        UpdateRowStates(ramDescriptions, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
+        UpdateRowStates(ramDescriptions, ramTypes, ramCapacities, ramQuantities, storageDescriptions, storageTypes, storageCapacities, storageQuantities)
     End Sub
 
-    Private Sub RamDescriptionChanged(row As Integer, rd As TextBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
+    Private Sub RamDescriptionChanged(row As Integer, rd As TextBox(), rt As ComboBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
         If String.IsNullOrWhiteSpace(rd(row).Text) Then
+            rt(row).SelectedIndex = -1
             rc(row).SelectedIndex = -1
             rq(row).SelectedIndex = -1
         End If
-        UpdateRowStates(rd, rc, rq, sd, st, sc, sq)
+        UpdateRowStates(rd, rt, rc, rq, sd, st, sc, sq)
     End Sub
 
-    Private Sub StorageDescriptionChanged(row As Integer, rd As TextBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
+    Private Sub StorageDescriptionChanged(row As Integer, rd As TextBox(), rt As ComboBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
         If String.IsNullOrWhiteSpace(sd(row).Text) Then
             st(row).SelectedIndex = -1
             sc(row).SelectedIndex = -1
             sq(row).SelectedIndex = -1
         End If
-        UpdateRowStates(rd, rc, rq, sd, st, sc, sq)
+        UpdateRowStates(rd, rt, rc, rq, sd, st, sc, sq)
     End Sub
 
-    Private Sub UpdateRowStates(rd As TextBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
+    Private Sub UpdateRowStates(rd As TextBox(), rt As ComboBox(), rc As ComboBox(), rq As ComboBox(), sd As TextBox(), st As ComboBox(), sc As ComboBox(), sq As ComboBox())
         For row As Integer = 0 To 3
             Dim ramUnlocked = row <= 1 OrElse (row = 2 AndAlso RamRowComplete(0, rd, rc, rq)) OrElse (row = 3 AndAlso RamRowComplete(1, rd, rc, rq))
-            SetInputRowState(ramUnlocked, rd(row), rc(row), rq(row))
+            SetInputRowState(ramUnlocked, rd(row), rt(row), rc(row), rq(row))
             Dim storageUnlocked = row = 0 OrElse StorageRowComplete(row - 1, sd, st, sc, sq)
             SetInputRowState(storageUnlocked, sd(row), st(row), sc(row), sq(row))
         Next
@@ -121,6 +163,7 @@ Public Class ZEdit
     End Sub
 
     Private Sub btnSave_Click(sender As Object, e As EventArgs) Handles btnSave.Click
+        If Not LifecycleDatesValid() Then Return
         For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse}
             If String.IsNullOrWhiteSpace(field.Text) Then
                 MessageBox.Show("Complete every System Unit and Peripheral field before saving.", "Missing required information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
@@ -166,8 +209,12 @@ Public Class ZEdit
             Using connection As New MySqlConnection(InventoryDatabase.ConnectionString)
                 connection.Open()
                 Using transaction = connection.BeginTransaction()
-                    Dim sql = "UPDATE inventory_tbl SET motherboard=@motherboard, cpu=@cpu, gpu=@gpu, psu=@psu, chassis=@chassis, monitor=@monitor, keyboard=@keyboard, mouse=@mouse WHERE inventory_id=@inventory_id"
+                    Dim sql = "UPDATE inventory_tbl SET status=@status, purchase_date=@purchase_date, warranty_end_date=@warranty_end_date, last_maintenance_date=@last_maintenance_date, motherboard=@motherboard, cpu=@cpu, gpu=@gpu, psu=@psu, chassis=@chassis, monitor=@monitor, keyboard=@keyboard, mouse=@mouse WHERE inventory_id=@inventory_id"
                     Using command As New MySqlCommand(sql, connection, transaction)
+                        command.Parameters.Add("@status", MySqlDbType.Enum).Value = cbLifecycleStatus.Text
+                        command.Parameters.Add("@purchase_date", MySqlDbType.Date).Value = NullableDate(dtPurchase)
+                        command.Parameters.Add("@warranty_end_date", MySqlDbType.Date).Value = NullableDate(dtWarranty)
+                        command.Parameters.Add("@last_maintenance_date", MySqlDbType.Date).Value = NullableDate(dtMaintenance)
                         command.Parameters.Add("@motherboard", MySqlDbType.VarChar, 255).Value = txtMotherboard.Text.Trim()
                         command.Parameters.Add("@cpu", MySqlDbType.VarChar, 255).Value = txtCPU.Text.Trim()
                         command.Parameters.Add("@gpu", MySqlDbType.VarChar, 255).Value = txtGPU.Text.Trim()
@@ -188,9 +235,10 @@ Public Class ZEdit
                         command.ExecuteNonQuery()
                     End Using
                     For Each row In ramRows
-                        Using command As New MySqlCommand("INSERT INTO inventory_ram (inventory_id, ram_row_no, description, capacity_gb, quantity) VALUES (@inventory, @row, @description, @capacity, @quantity)", connection, transaction)
+                        Using command As New MySqlCommand("INSERT INTO inventory_ram (inventory_id, ram_row_no, ram_type, description, capacity_gb, quantity) VALUES (@inventory, @row, @ram_type, @description, @capacity, @quantity)", connection, transaction)
                             command.Parameters.Add("@inventory", MySqlDbType.UInt32).Value = InventoryId
                             command.Parameters.Add("@row", MySqlDbType.UByte).Value = row.RowNo
+                            command.Parameters.Add("@ram_type", MySqlDbType.VarChar, 20).Value = DbValue(row.RamType)
                             command.Parameters.Add("@description", MySqlDbType.VarChar, 255).Value = DbValue(row.Description)
                             command.Parameters.Add("@capacity", MySqlDbType.UInt32).Value = row.CapacityGb
                             command.Parameters.Add("@quantity", MySqlDbType.UByte).Value = row.Quantity
@@ -229,13 +277,18 @@ Public Class ZEdit
            Not SameText(record.Chassis, txtChassis.Text) OrElse
            Not SameText(record.Monitor, txtMonitor.Text) OrElse
            Not SameText(record.Keyboard, txtKeyboard.Text) OrElse
-           Not SameText(record.Mouse, txtMouse.Text) Then Return False
+           Not SameText(record.Mouse, txtMouse.Text) OrElse
+           Not SameText(record.Status, cbLifecycleStatus.Text) OrElse
+           Not SameNullableDate(record.PurchaseDate, dtPurchase) OrElse
+           Not SameNullableDate(record.WarrantyEndDate, dtWarranty) OrElse
+           Not SameNullableDate(record.LastMaintenanceDate, dtMaintenance) Then Return False
 
         If record.RamRows.Count <> ramRows.Count OrElse record.StorageRows.Count <> storageRows.Count Then Return False
         For i As Integer = 0 To ramRows.Count - 1
             Dim oldRow = record.RamRows(i)
             Dim newRow = ramRows(i)
             If oldRow.RowNo <> newRow.RowNo OrElse oldRow.CapacityGb <> newRow.CapacityGb OrElse
+               Not String.Equals(oldRow.RamType, newRow.RamType, StringComparison.OrdinalIgnoreCase) OrElse
                oldRow.Quantity <> newRow.Quantity OrElse Not SameText(oldRow.Description, newRow.Description) Then Return False
         Next
         For i As Integer = 0 To storageRows.Count - 1
@@ -253,20 +306,26 @@ Public Class ZEdit
         Return String.Equals(If(first, "").Trim(), If(second, "").Trim(), StringComparison.Ordinal)
     End Function
 
+    Private Shared Function SameNullableDate(value As DateTime?, picker As DateTimePicker) As Boolean
+        Return value.HasValue = picker.Checked AndAlso (Not value.HasValue OrElse value.Value.Date = picker.Value.Date)
+    End Function
+
     Private Function ReadRamRows() As List(Of InventoryRamRow)
         Dim rows As New List(Of InventoryRamRow)
         Dim descriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
+        Dim types As ComboBox() = {cbRamType1, cbRamType2, cbRamType3, cbRamType4}
         Dim capacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
         Dim quantities As ComboBox() = {ComboBox9, ComboBox5, ComboBox3, ComboBox1}
         For i = 0 To 3
             Dim description = descriptions(i).Text.Trim()
-            If description = "" AndAlso capacities(i).Text.Trim() = "" AndAlso quantities(i).Text.Trim() = "" Then Continue For
+            Dim ramType = types(i).Text.Trim()
+            If description = "" AndAlso ramType = "" AndAlso capacities(i).Text.Trim() = "" AndAlso quantities(i).Text.Trim() = "" Then Continue For
             Dim capacity As UInteger, quantity As Integer
-            If Not TryCapacity(capacities(i).Text, capacity) OrElse Not TryQuantity(quantities(i).Text, quantity) Then
-                MessageBox.Show($"RAM row {i + 1} needs a positive capacity and a quantity from 1 to 4.", "Invalid RAM information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            If ramType.Length > 20 OrElse Not TryCapacity(capacities(i).Text, capacity) OrElse Not TryQuantity(quantities(i).Text, quantity) Then
+                MessageBox.Show($"RAM row {i + 1} accepts a RAM type up to 20 characters, a positive capacity, and a quantity from 1 to 4.", "Invalid RAM information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
                 Return Nothing
             End If
-            rows.Add(New InventoryRamRow With {.RowNo = i + 1, .Description = description, .CapacityGb = capacity, .Quantity = quantity})
+            rows.Add(New InventoryRamRow With {.RowNo = i + 1, .RamType = ramType, .Description = description, .CapacityGb = capacity, .Quantity = quantity})
         Next
         If rows.Sum(Function(row) row.Quantity) > 4 Then
             MessageBox.Show("The total RAM quantity for one PC cannot exceed 4.", "RAM quantity limit", MessageBoxButtons.OK, MessageBoxIcon.Warning)
@@ -329,9 +388,14 @@ Public Class ZEdit
         For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse, txtRAM1, txtRAM2, txtRAM3, txtRAM4, txtStorage1, txtStorage2, txtStorage3, txtStorage4}
             field.Clear()
         Next
-        For Each choice As ComboBox In {ComboBox1, ComboBox2, ComboBox3, ComboBox5, ComboBox6, ComboBox7, ComboBox9, ComboBox10, cbCapacityStorage1, cbCapacityStorage2, cbCapacityStorage3, cbCapacityStorage4, cbQuantityStorage1, cbQuantityStorage2, cbQuantityStorage3, cbQuantityStorage4, cbDriveType1, cbDriveType2, cbDriveType3, cbDriveType4}
+        For Each choice As ComboBox In {ComboBox1, ComboBox2, ComboBox3, ComboBox5, ComboBox6, ComboBox7, ComboBox9, ComboBox10, cbRamType1, cbRamType2, cbRamType3, cbRamType4, cbCapacityStorage1, cbCapacityStorage2, cbCapacityStorage3, cbCapacityStorage4, cbQuantityStorage1, cbQuantityStorage2, cbQuantityStorage3, cbQuantityStorage4, cbDriveType1, cbDriveType2, cbDriveType3, cbDriveType4}
             choice.SelectedIndex = -1
             choice.Text = ""
         Next
+        cbLifecycleStatus.SelectedItem = "In Use"
+        dtPurchase.Checked = False
+        dtWarranty.Checked = False
+        dtMaintenance.Checked = False
+        lblDateValidation.Text = ""
     End Sub
 End Class

@@ -15,6 +15,10 @@ Public Class InventoryComputer
     Public Property LaboratoryId As Integer
     Public Property LabNumber As Integer
     Public Property PcNumber As Integer
+    Public Property Status As String = "In Use"
+    Public Property PurchaseDate As DateTime?
+    Public Property WarrantyEndDate As DateTime?
+    Public Property LastMaintenanceDate As DateTime?
     Public Property Motherboard As String
     Public Property Cpu As String
     Public Property Gpu As String
@@ -29,6 +33,7 @@ End Class
 
 Public Class InventoryRamRow
     Public Property RowNo As Integer
+    Public Property RamType As String
     Public Property Description As String
     Public Property CapacityGb As UInteger
     Public Property Quantity As Integer
@@ -62,8 +67,24 @@ Public Module InventoryDatabase
     Public Function LoadComputers(laboratoryId As Integer) As List(Of InventoryComputer)
         Dim result As New List(Of InventoryComputer)
         Using connection As New MySqlConnection(ConnectionString),
-              command As New MySqlCommand("SELECT i.inventory_id, i.laboratory_id, l.lab_number, i.pc_number, i.motherboard, i.cpu, i.gpu, i.psu, i.chassis, i.monitor, i.keyboard, i.mouse FROM inventory_tbl i INNER JOIN laboratory_tbl l ON l.laboratory_id = i.laboratory_id WHERE i.laboratory_id = @laboratory_id ORDER BY i.pc_number", connection)
+              command As New MySqlCommand("SELECT i.inventory_id, i.laboratory_id, l.lab_number, i.pc_number, i.status, i.purchase_date, i.warranty_end_date, i.last_maintenance_date, i.motherboard, i.cpu, i.gpu, i.psu, i.chassis, i.monitor, i.keyboard, i.mouse FROM inventory_tbl i INNER JOIN laboratory_tbl l ON l.laboratory_id = i.laboratory_id WHERE i.laboratory_id = @laboratory_id ORDER BY i.pc_number", connection)
             command.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = laboratoryId
+            connection.Open()
+            Using reader = command.ExecuteReader()
+                While reader.Read()
+                    result.Add(ReadComputer(reader))
+                End While
+            End Using
+        End Using
+        Return result
+    End Function
+
+    Public Function SearchComputers(componentTerm As String) As List(Of InventoryComputer)
+        Dim result As New List(Of InventoryComputer)
+        Const sql As String = "SELECT i.inventory_id, i.laboratory_id, l.lab_number, i.pc_number, i.status, i.purchase_date, i.warranty_end_date, i.last_maintenance_date, i.motherboard, i.cpu, i.gpu, i.psu, i.chassis, i.monitor, i.keyboard, i.mouse FROM inventory_tbl i INNER JOIN laboratory_tbl l ON l.laboratory_id = i.laboratory_id WHERE i.motherboard LIKE @term OR i.cpu LIKE @term OR i.gpu LIKE @term OR i.psu LIKE @term OR i.chassis LIKE @term OR i.monitor LIKE @term OR i.keyboard LIKE @term OR i.mouse LIKE @term OR EXISTS (SELECT 1 FROM inventory_ram r WHERE r.inventory_id = i.inventory_id AND (r.ram_type LIKE @term OR r.description LIKE @term)) OR EXISTS (SELECT 1 FROM inventory_storage s WHERE s.inventory_id = i.inventory_id AND (s.drive_type LIKE @term OR s.description LIKE @term)) ORDER BY l.lab_number, i.pc_number"
+        Using connection As New MySqlConnection(ConnectionString),
+              command As New MySqlCommand(sql, connection)
+            command.Parameters.Add("@term", MySqlDbType.VarChar, 255).Value = "%" & componentTerm.Trim() & "%"
             connection.Open()
             Using reader = command.ExecuteReader()
                 While reader.Read()
@@ -78,18 +99,18 @@ Public Module InventoryDatabase
         Dim record As InventoryComputer = Nothing
         Using connection As New MySqlConnection(ConnectionString)
             connection.Open()
-            Using command As New MySqlCommand("SELECT i.inventory_id, i.laboratory_id, l.lab_number, i.pc_number, i.motherboard, i.cpu, i.gpu, i.psu, i.chassis, i.monitor, i.keyboard, i.mouse FROM inventory_tbl i INNER JOIN laboratory_tbl l ON l.laboratory_id = i.laboratory_id WHERE i.inventory_id = @inventory_id", connection)
+            Using command As New MySqlCommand("SELECT i.inventory_id, i.laboratory_id, l.lab_number, i.pc_number, i.status, i.purchase_date, i.warranty_end_date, i.last_maintenance_date, i.motherboard, i.cpu, i.gpu, i.psu, i.chassis, i.monitor, i.keyboard, i.mouse FROM inventory_tbl i INNER JOIN laboratory_tbl l ON l.laboratory_id = i.laboratory_id WHERE i.inventory_id = @inventory_id", connection)
                 command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = inventoryId
                 Using reader = command.ExecuteReader()
                     If reader.Read() Then record = ReadComputer(reader)
                 End Using
             End Using
             If record Is Nothing Then Return Nothing
-            Using command As New MySqlCommand("SELECT ram_row_no, description, capacity_gb, quantity FROM inventory_ram WHERE inventory_id = @inventory_id ORDER BY ram_row_no", connection)
+            Using command As New MySqlCommand("SELECT ram_row_no, ram_type, description, capacity_gb, quantity FROM inventory_ram WHERE inventory_id = @inventory_id ORDER BY ram_row_no", connection)
                 command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = inventoryId
                 Using reader = command.ExecuteReader()
                     While reader.Read()
-                        record.RamRows.Add(New InventoryRamRow With {.RowNo = Convert.ToInt32(reader("ram_row_no")), .Description = DbString(reader("description")), .CapacityGb = Convert.ToUInt32(reader("capacity_gb")), .Quantity = Convert.ToInt32(reader("quantity"))})
+                        record.RamRows.Add(New InventoryRamRow With {.RowNo = Convert.ToInt32(reader("ram_row_no")), .RamType = DbString(reader("ram_type")), .Description = DbString(reader("description")), .CapacityGb = Convert.ToUInt32(reader("capacity_gb")), .Quantity = Convert.ToInt32(reader("quantity"))})
                     End While
                 End Using
             End Using
@@ -109,6 +130,8 @@ Public Module InventoryDatabase
         Return New InventoryComputer With {
             .InventoryId = Convert.ToInt32(reader("inventory_id")), .LaboratoryId = Convert.ToInt32(reader("laboratory_id")),
             .LabNumber = Convert.ToInt32(reader("lab_number")), .PcNumber = Convert.ToInt32(reader("pc_number")),
+            .Status = Convert.ToString(reader("status")), .PurchaseDate = DbDate(reader("purchase_date")),
+            .WarrantyEndDate = DbDate(reader("warranty_end_date")), .LastMaintenanceDate = DbDate(reader("last_maintenance_date")),
             .Motherboard = Convert.ToString(reader("motherboard")), .Cpu = Convert.ToString(reader("cpu")), .Gpu = Convert.ToString(reader("gpu")),
             .Psu = Convert.ToString(reader("psu")), .Chassis = Convert.ToString(reader("chassis")), .Monitor = DbString(reader("monitor")),
             .Keyboard = DbString(reader("keyboard")), .Mouse = DbString(reader("mouse"))
@@ -119,6 +142,20 @@ Public Module InventoryDatabase
         If value Is Nothing OrElse value Is DBNull.Value Then Return ""
         Return Convert.ToString(value)
     End Function
+
+    Private Function DbDate(value As Object) As DateTime?
+        If value Is Nothing OrElse value Is DBNull.Value Then Return Nothing
+        Return Convert.ToDateTime(value).Date
+    End Function
+
+    Public Sub RetireComputer(inventoryId As Integer)
+        Using connection As New MySqlConnection(ConnectionString),
+              command As New MySqlCommand("UPDATE inventory_tbl SET status = 'Retired' WHERE inventory_id = @inventory_id", connection)
+            command.Parameters.Add("@inventory_id", MySqlDbType.UInt32).Value = inventoryId
+            connection.Open()
+            If command.ExecuteNonQuery() = 0 Then Throw New InvalidOperationException("The computer no longer exists.")
+        End Using
+    End Sub
 
     Public Sub AddLaboratory(labNumber As Integer)
         Using connection As New MySqlConnection(ConnectionString),

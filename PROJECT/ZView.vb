@@ -23,7 +23,13 @@ Public Class ZView
                 Close()
                 Return
             End If
-            Text = $"Computer {record.PcNumber} — Laboratory {record.LabNumber}"
+            Text = $"Laboratory {record.LabNumber} / Computer {record.PcNumber}"
+            Label37.Text = $"LABORATORY {record.LabNumber} / COMPUTER {record.PcNumber}"
+            Label37.Width = 500
+            lblLifecycleStatus.Text = record.Status
+            lblPurchaseDate.Text = FormatDate(record.PurchaseDate)
+            lblWarrantyDate.Text = FormatDate(record.WarrantyEndDate)
+            lblMaintenanceDate.Text = FormatDate(record.LastMaintenanceDate)
             lblMotherboard.Text = record.Motherboard
             lblCPU.Text = record.Cpu
             lblGPU.Text = record.Gpu
@@ -33,14 +39,16 @@ Public Class ZView
             lblKeyboard.Text = record.Keyboard
             lblMouse.Text = record.Mouse
             Dim ramDescriptions As Label() = {lblRAM1, lblRAM2, lblRAM3, lblRAM4}
+            Dim ramTypes As Label() = {lblRamType1, lblRamType2, lblRamType3, lblRamType4}
             Dim ramCapacities As Label() = {lblCapacityRAM1, lblCapacityRAM2, lblCapacityRAM3, lblCapacityRAM4}
             Dim ramQuantities As Label() = {lblQuantityRAM1, lblQuantityRAM2, lblQuantityRAM3, lblQuantityRAM4}
-            For Each item As Label In ramDescriptions.Concat(ramCapacities).Concat(ramQuantities)
+            For Each item As Label In ramDescriptions.Concat(ramTypes).Concat(ramCapacities).Concat(ramQuantities)
                 item.Text = "—"
             Next
             For Each row In record.RamRows
                 Dim index = row.RowNo - 1
-                ramDescriptions(index).Text = If(String.IsNullOrWhiteSpace(row.Description), "RAM", row.Description)
+                ramDescriptions(index).Text = If(String.IsNullOrWhiteSpace(row.Description), "—", row.Description.Trim())
+                ramTypes(index).Text = If(String.IsNullOrWhiteSpace(row.RamType), "—", row.RamType.Trim())
                 ramCapacities(index).Text = row.CapacityGb.ToString() & " GB"
                 ramQuantities(index).Text = row.Quantity.ToString() & "x"
             Next
@@ -62,6 +70,10 @@ Public Class ZView
             MessageBox.Show("Could not load this computer: " & ex.Message, "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error)
         End Try
     End Sub
+
+    Private Shared Function FormatDate(value As DateTime?) As String
+        Return If(value.HasValue, value.Value.ToString("yyyy-MM-dd"), "Not recorded")
+    End Function
 
     Private Sub btnEdit_Click(sender As Object, e As EventArgs) Handles btnEdit.Click
         Using form As New ZEdit With {.InventoryId = InventoryId}
