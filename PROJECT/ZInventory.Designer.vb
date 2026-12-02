@@ -22,8 +22,10 @@ Partial Class ZInventory
         PictureBox22 = New PictureBox()
         PictureBox21 = New PictureBox()
         btnLogout = New Button()
+        PanelMain = New Panel()
         Panel2 = New Panel()
-        gbAdd = New GroupBox()
+        gbAdd = New Panel()
+        lblLabTitle = New Label()
         Label18 = New Label()
         cbLaboratory = New ComboBox()
         btnAddlaboratory = New Button()
@@ -31,12 +33,13 @@ Partial Class ZInventory
         Panel1.SuspendLayout()
         CType(PictureBox22, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox21, ComponentModel.ISupportInitialize).BeginInit()
+        PanelMain.SuspendLayout()
         gbAdd.SuspendLayout()
         SuspendLayout()
         ' 
         ' Panel1
         ' 
-        Panel1.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
+        Panel1.BackColor = Color.FromArgb(5, 10, 28)
         Panel1.Controls.Add(btnProfile)
         Panel1.Controls.Add(btnDashboard)
         Panel1.Controls.Add(btnInventory)
@@ -46,16 +49,17 @@ Partial Class ZInventory
         Panel1.Dock = DockStyle.Top
         Panel1.Location = New Point(0, 0)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(1448, 57)
+        Panel1.Size = New Size(1448, 56)
         Panel1.TabIndex = 2
         ' 
         ' btnProfile
         ' 
         btnProfile.BackColor = Color.White
-        btnProfile.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnProfile.Location = New Point(797, 11)
+        btnProfile.FlatStyle = FlatStyle.Flat
+        btnProfile.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold Or FontStyle.Italic)
+        btnProfile.Location = New Point(786, 12)
         btnProfile.Name = "btnProfile"
-        btnProfile.Size = New Size(148, 37)
+        btnProfile.Size = New Size(108, 32)
         btnProfile.TabIndex = 0
         btnProfile.Text = "PROFILE"
         btnProfile.UseVisualStyleBackColor = False
@@ -63,21 +67,23 @@ Partial Class ZInventory
         ' btnDashboard
         ' 
         btnDashboard.BackColor = Color.White
-        btnDashboard.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnDashboard.Location = New Point(493, 11)
+        btnDashboard.FlatStyle = FlatStyle.Flat
+        btnDashboard.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold Or FontStyle.Italic)
+        btnDashboard.Location = New Point(554, 12)
         btnDashboard.Name = "btnDashboard"
-        btnDashboard.Size = New Size(148, 37)
+        btnDashboard.Size = New Size(108, 32)
         btnDashboard.TabIndex = 1
         btnDashboard.Text = "DASHBOARD"
         btnDashboard.UseVisualStyleBackColor = False
         ' 
         ' btnInventory
         ' 
-        btnInventory.BackColor = Color.LightSkyBlue
-        btnInventory.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnInventory.Location = New Point(645, 11)
+        btnInventory.BackColor = Color.FromArgb(179, 221, 255)
+        btnInventory.FlatStyle = FlatStyle.Flat
+        btnInventory.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold Or FontStyle.Italic)
+        btnInventory.Location = New Point(670, 12)
         btnInventory.Name = "btnInventory"
-        btnInventory.Size = New Size(148, 37)
+        btnInventory.Size = New Size(108, 32)
         btnInventory.TabIndex = 2
         btnInventory.Text = "INVENTORY"
         btnInventory.UseVisualStyleBackColor = False
@@ -85,95 +91,115 @@ Partial Class ZInventory
         ' PictureBox22
         ' 
         PictureBox22.Image = My.Resources.Resources._1000008605
-        PictureBox22.Location = New Point(64, 8)
+        PictureBox22.Location = New Point(58, 11)
         PictureBox22.Name = "PictureBox22"
-        PictureBox22.Size = New Size(121, 40)
-        PictureBox22.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox22.Size = New Size(112, 34)
+        PictureBox22.SizeMode = PictureBoxSizeMode.Zoom
         PictureBox22.TabIndex = 3
         PictureBox22.TabStop = False
         ' 
         ' PictureBox21
         ' 
         PictureBox21.Image = My.Resources.Resources._1000008604
-        PictureBox21.Location = New Point(8, 3)
+        PictureBox21.Location = New Point(12, 9)
         PictureBox21.Name = "PictureBox21"
-        PictureBox21.Size = New Size(52, 50)
-        PictureBox21.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox21.Size = New Size(38, 38)
+        PictureBox21.SizeMode = PictureBoxSizeMode.Zoom
         PictureBox21.TabIndex = 4
         PictureBox21.TabStop = False
         ' 
         ' btnLogout
         ' 
-        btnLogout.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
-        btnLogout.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnLogout.Location = New Point(1276, 8)
+        btnLogout.BackColor = Color.FromArgb(249, 200, 200)
+        btnLogout.FlatStyle = FlatStyle.Flat
+        btnLogout.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold Or FontStyle.Italic)
+        btnLogout.Location = New Point(1336, 12)
         btnLogout.Name = "btnLogout"
-        btnLogout.Size = New Size(148, 37)
+        btnLogout.Size = New Size(98, 32)
         btnLogout.TabIndex = 5
         btnLogout.Text = "LOG OUT"
         btnLogout.UseVisualStyleBackColor = False
         ' 
+        ' PanelMain
+        ' 
+        PanelMain.BackColor = Color.FromArgb(8, 13, 36)
+        PanelMain.Controls.Add(Panel2)
+        PanelMain.Controls.Add(gbAdd)
+        PanelMain.Dock = DockStyle.Fill
+        PanelMain.Location = New Point(0, 56)
+        PanelMain.Name = "PanelMain"
+        PanelMain.Size = New Size(1448, 677)
+        PanelMain.TabIndex = 3
+        ' 
         ' Panel2
         ' 
-        Panel2.BackColor = Color.Silver
-        Panel2.Dock = DockStyle.Fill
-        Panel2.Location = New Point(245, 57)
+        Panel2.BackColor = Color.FromArgb(190, 195, 200)
+        Panel2.Location = New Point(468, 42)
         Panel2.Name = "Panel2"
-        Panel2.Size = New Size(1203, 676)
+        Panel2.Size = New Size(746, 520)
         Panel2.TabIndex = 0
         ' 
         ' gbAdd
         ' 
-        gbAdd.BackColor = Color.FromArgb(CByte(235), CByte(240), CByte(248))
+        gbAdd.BackColor = Color.FromArgb(236, 241, 246)
+        gbAdd.Controls.Add(lblLabTitle)
         gbAdd.Controls.Add(Label18)
         gbAdd.Controls.Add(cbLaboratory)
         gbAdd.Controls.Add(btnAddlaboratory)
         gbAdd.Controls.Add(btnDeleteLaboratory)
-        gbAdd.Dock = DockStyle.Left
-        gbAdd.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        gbAdd.Location = New Point(0, 57)
+        gbAdd.Location = New Point(234, 42)
         gbAdd.Name = "gbAdd"
-        gbAdd.Size = New Size(245, 676)
+        gbAdd.Size = New Size(220, 520)
         gbAdd.TabIndex = 1
-        gbAdd.TabStop = False
-        gbAdd.Text = "LABORATORY"
+        ' 
+        ' lblLabTitle
+        ' 
+        lblLabTitle.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
+        lblLabTitle.Location = New Point(16, 18)
+        lblLabTitle.Name = "lblLabTitle"
+        lblLabTitle.Size = New Size(188, 28)
+        lblLabTitle.TabIndex = 4
+        lblLabTitle.Text = "LABORATORY"
         ' 
         ' Label18
         ' 
-        Label18.Font = New Font("Segoe UI", 11F, FontStyle.Bold)
-        Label18.Location = New Point(12, 36)
+        Label18.Font = New Font("Segoe UI", 8.5F, FontStyle.Bold)
+        Label18.Location = New Point(16, 58)
         Label18.Name = "Label18"
-        Label18.Size = New Size(210, 30)
+        Label18.Size = New Size(188, 20)
         Label18.TabIndex = 0
         Label18.Text = "Select laboratory"
         ' 
         ' cbLaboratory
         ' 
+        cbLaboratory.BackColor = Color.White
         cbLaboratory.DropDownStyle = ComboBoxStyle.DropDownList
-        cbLaboratory.Font = New Font("Segoe UI", 14F, FontStyle.Bold)
-        cbLaboratory.Location = New Point(12, 70)
+        cbLaboratory.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
+        cbLaboratory.Location = New Point(16, 80)
         cbLaboratory.Name = "cbLaboratory"
-        cbLaboratory.Size = New Size(215, 33)
+        cbLaboratory.Size = New Size(188, 25)
         cbLaboratory.TabIndex = 1
         ' 
         ' btnAddlaboratory
         ' 
-        btnAddlaboratory.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
-        btnAddlaboratory.Font = New Font("Segoe UI", 9F, FontStyle.Bold)
-        btnAddlaboratory.Location = New Point(14, 117)
+        btnAddlaboratory.BackColor = Color.FromArgb(182, 246, 184)
+        btnAddlaboratory.FlatStyle = FlatStyle.Flat
+        btnAddlaboratory.Font = New Font("Segoe UI", 8.5F, FontStyle.Bold Or FontStyle.Italic)
+        btnAddlaboratory.Location = New Point(16, 120)
         btnAddlaboratory.Name = "btnAddlaboratory"
-        btnAddlaboratory.Size = New Size(103, 42)
+        btnAddlaboratory.Size = New Size(90, 32)
         btnAddlaboratory.TabIndex = 2
         btnAddlaboratory.Text = "ADD LAB"
         btnAddlaboratory.UseVisualStyleBackColor = False
         ' 
         ' btnDeleteLaboratory
         ' 
-        btnDeleteLaboratory.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
-        btnDeleteLaboratory.Font = New Font("Segoe UI", 9F, FontStyle.Bold)
-        btnDeleteLaboratory.Location = New Point(126, 117)
+        btnDeleteLaboratory.BackColor = Color.FromArgb(249, 200, 200)
+        btnDeleteLaboratory.FlatStyle = FlatStyle.Flat
+        btnDeleteLaboratory.Font = New Font("Segoe UI", 8.5F, FontStyle.Bold Or FontStyle.Italic)
+        btnDeleteLaboratory.Location = New Point(114, 120)
         btnDeleteLaboratory.Name = "btnDeleteLaboratory"
-        btnDeleteLaboratory.Size = New Size(103, 42)
+        btnDeleteLaboratory.Size = New Size(90, 32)
         btnDeleteLaboratory.TabIndex = 3
         btnDeleteLaboratory.Text = "DELETE LAB"
         btnDeleteLaboratory.UseVisualStyleBackColor = False
@@ -182,9 +208,9 @@ Partial Class ZInventory
         ' 
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
+        BackColor = Color.FromArgb(8, 13, 36)
         ClientSize = New Size(1448, 733)
-        Controls.Add(Panel2)
-        Controls.Add(gbAdd)
+        Controls.Add(PanelMain)
         Controls.Add(Panel1)
         FormBorderStyle = FormBorderStyle.None
         MaximumSize = New Size(1454, 903)
@@ -195,6 +221,7 @@ Partial Class ZInventory
         Panel1.ResumeLayout(False)
         CType(PictureBox22, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox21, ComponentModel.ISupportInitialize).EndInit()
+        PanelMain.ResumeLayout(False)
         gbAdd.ResumeLayout(False)
         ResumeLayout(False)
     End Sub
@@ -206,8 +233,10 @@ Partial Class ZInventory
     Friend WithEvents PictureBox22 As PictureBox
     Friend WithEvents PictureBox21 As PictureBox
     Friend WithEvents btnLogout As Button
+    Friend WithEvents PanelMain As Panel
     Friend WithEvents Panel2 As Panel
-    Friend WithEvents gbAdd As GroupBox
+    Friend WithEvents gbAdd As Panel
+    Friend WithEvents lblLabTitle As Label
     Friend WithEvents btnDeleteLaboratory As Button
     Friend WithEvents btnAddlaboratory As Button
     Friend WithEvents Label18 As Label

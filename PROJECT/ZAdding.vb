@@ -3,9 +3,42 @@ Imports MySql.Data.MySqlClient
 Public Class ZAdding
     <ComponentModel.DesignerSerializationVisibility(ComponentModel.DesignerSerializationVisibility.Hidden)>
     Public Property LaboratoryId As Integer
+    <ComponentModel.DesignerSerializationVisibility(ComponentModel.DesignerSerializationVisibility.Hidden)>
+    Public Property NavigationTarget As String = ""
 
     Private Sub ZAdding_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        ApplyTheme()
         ConfigureRowInteractions()
+    End Sub
+
+    Private Sub ApplyTheme()
+        UiTheme.AttachModalHeader(Me, AddressOf RequestNavigation, Sub()
+                                                                        DialogResult = DialogResult.Cancel
+                                                                        Close()
+                                                                    End Sub)
+        Panel2.BackColor = UiTheme.NavyBackground
+        UiTheme.StyleSectionCard(GroupBox1)
+        UiTheme.StyleSectionCard(GroupBox2)
+        UiTheme.StyleSectionCard(GroupBox3)
+        UiTheme.StyleFlatButton(btnCreate, UiTheme.GreenButtonBg, UiTheme.GreenButtonBorder, 9.5F)
+        UiTheme.StyleFlatButton(btnClear, UiTheme.PinkButtonBg, UiTheme.PinkButtonBorder, 9.5F)
+        UiTheme.StyleFlatButton(btnLogout, UiTheme.PinkButtonBg, UiTheme.PinkButtonBorder, 9.5F)
+
+        For Each lbl As Label In {Label1, Label2, Label3, Label4, Label5, Label7, Label9, Label10,
+                                  Label8, Label13, Label12, Label11, Label15, Label20, Label19, Label16}
+            UiTheme.StyleAccentLabel(lbl)
+        Next
+        UiTheme.CenterPanelInContainer(Panel2, contentPanel)
+    End Sub
+
+    Private Sub Panel2_Resize(sender As Object, e As EventArgs) Handles Panel2.Resize
+        UiTheme.CenterPanelInContainer(Panel2, contentPanel)
+    End Sub
+
+    Private Sub RequestNavigation(target As String)
+        NavigationTarget = target
+        DialogResult = DialogResult.Abort
+        Close()
     End Sub
 
     Private Sub ConfigureRowInteractions()

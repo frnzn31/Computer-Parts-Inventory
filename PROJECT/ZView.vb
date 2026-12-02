@@ -1,10 +1,42 @@
 Public Class ZView
     <ComponentModel.DesignerSerializationVisibility(ComponentModel.DesignerSerializationVisibility.Hidden)>
     Public Property InventoryId As Integer
+    <ComponentModel.DesignerSerializationVisibility(ComponentModel.DesignerSerializationVisibility.Hidden)>
+    Public Property NavigationTarget As String = ""
 
     Private Sub ZView_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        ApplyTheme()
         SetReadOnlyControls(Me)
         LoadRecord()
+    End Sub
+
+    Private Sub ApplyTheme()
+        UiTheme.AttachModalHeader(Me, AddressOf RequestNavigation, Sub()
+                                                                        If DialogResult <> DialogResult.OK Then DialogResult = DialogResult.Cancel
+                                                                        Close()
+                                                                    End Sub)
+        Panel2.BackColor = UiTheme.NavyBackground
+        UiTheme.StyleSectionCard(GroupBox1)
+        UiTheme.StyleSectionCard(GroupBox2)
+        UiTheme.StyleSectionCard(GroupBox3)
+        UiTheme.StyleFlatButton(btnEdit, UiTheme.NavActiveBlue, UiTheme.NeutralButtonBorder, 9.5F)
+        UiTheme.StyleFlatButton(btnBack, UiTheme.PinkButtonBg, UiTheme.PinkButtonBorder, 9.5F)
+
+        For Each lbl As Label In {Label4, Label8, Label7, Label6, Label5, Label3, Label10, Label9,
+                                  Label1, Label13, Label12, Label11, Label15, Label20, Label19, Label16}
+            UiTheme.StyleAccentLabel(lbl)
+        Next
+        UiTheme.CenterPanelInContainer(Panel2, contentPanel)
+    End Sub
+
+    Private Sub Panel2_Resize(sender As Object, e As EventArgs) Handles Panel2.Resize
+        UiTheme.CenterPanelInContainer(Panel2, contentPanel)
+    End Sub
+
+    Private Sub RequestNavigation(target As String)
+        NavigationTarget = target
+        DialogResult = DialogResult.Abort
+        Close()
     End Sub
 
     Private Sub SetReadOnlyControls(parent As Control)
@@ -41,7 +73,7 @@ Public Class ZView
             For Each row In record.RamRows
                 Dim index = row.RowNo - 1
                 ramDescriptions(index).Text = If(String.IsNullOrWhiteSpace(row.Description), "RAM", row.Description)
-                ramCapacities(index).Text = row.CapacityGb.ToString() & " GB"
+                ramCapacities(index).Text = UiTheme.FormatCapacityText(row.CapacityGb)
                 ramQuantities(index).Text = row.Quantity.ToString() & "x"
             Next
             Dim storageDescriptions As Label() = {lblStorage1, lblStorage2, lblStorage3, lblStorage4}
@@ -55,7 +87,7 @@ Public Class ZView
                 Dim index = row.RowNo - 1
                 storageDescriptions(index).Text = If(String.IsNullOrWhiteSpace(row.Description), "Storage", row.Description)
                 storageTypes(index).Text = row.DriveType
-                storageCapacities(index).Text = row.CapacityGb.ToString() & " GB"
+                storageCapacities(index).Text = UiTheme.FormatCapacityText(row.CapacityGb)
                 storageQuantities(index).Text = row.Quantity.ToString() & "x"
             Next
         Catch ex As Exception
@@ -65,9 +97,14 @@ Public Class ZView
 
     Private Sub btnEdit_Click(sender As Object, e As EventArgs) Handles btnEdit.Click
         Using form As New ZEdit With {.InventoryId = InventoryId}
-            If form.ShowDialog(Me) = DialogResult.OK Then
+            Dim result = form.ShowDialog(Me)
+            If result = DialogResult.OK Then
                 LoadRecord()
                 DialogResult = DialogResult.OK
+            ElseIf result = DialogResult.Abort Then
+                NavigationTarget = form.NavigationTarget
+                DialogResult = DialogResult.Abort
+                Close()
             End If
         End Using
     End Sub

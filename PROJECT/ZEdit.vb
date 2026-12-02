@@ -3,8 +3,11 @@ Imports MySql.Data.MySqlClient
 Public Class ZEdit
     <ComponentModel.DesignerSerializationVisibility(ComponentModel.DesignerSerializationVisibility.Hidden)>
     Public Property InventoryId As Integer
+    <ComponentModel.DesignerSerializationVisibility(ComponentModel.DesignerSerializationVisibility.Hidden)>
+    Public Property NavigationTarget As String = ""
 
     Private Sub ZEdit_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        ApplyTheme()
         Try
             Dim record = InventoryDatabase.LoadComputer(InventoryId)
             If record Is Nothing Then
@@ -23,6 +26,36 @@ Public Class ZEdit
         End Try
     End Sub
 
+    Private Sub ApplyTheme()
+        UiTheme.AttachModalHeader(Me, AddressOf RequestNavigation, Sub()
+                                                                        DialogResult = DialogResult.Cancel
+                                                                        Close()
+                                                                    End Sub)
+        Panel2.BackColor = UiTheme.NavyBackground
+        UiTheme.StyleSectionCard(GroupBox1)
+        UiTheme.StyleSectionCard(GroupBox2)
+        UiTheme.StyleSectionCard(GroupBox3)
+        UiTheme.StyleFlatButton(btnSave, UiTheme.GreenButtonBg, UiTheme.GreenButtonBorder, 9.5F)
+        UiTheme.StyleFlatButton(btnClear, UiTheme.PinkButtonBg, UiTheme.PinkButtonBorder, 9.5F)
+        UiTheme.StyleFlatButton(btnBack, UiTheme.PinkButtonBg, UiTheme.PinkButtonBorder, 9.5F)
+
+        For Each lbl As Label In {Label1, Label2, Label3, Label4, Label5, Label7, Label9, Label10,
+                                  Label8, Label13, Label12, Label11, Label15, Label20, Label19, Label16}
+            UiTheme.StyleAccentLabel(lbl)
+        Next
+        UiTheme.CenterPanelInContainer(Panel2, contentPanel)
+    End Sub
+
+    Private Sub Panel2_Resize(sender As Object, e As EventArgs) Handles Panel2.Resize
+        UiTheme.CenterPanelInContainer(Panel2, contentPanel)
+    End Sub
+
+    Private Sub RequestNavigation(target As String)
+        NavigationTarget = target
+        DialogResult = DialogResult.Abort
+        Close()
+    End Sub
+
     Private Sub PopulateForm(record As InventoryComputer)
         txtMotherboard.Text = record.Motherboard
         txtCPU.Text = record.Cpu
@@ -38,7 +71,7 @@ Public Class ZEdit
         For Each row In record.RamRows
             Dim index = row.RowNo - 1
             ramDescriptions(index).Text = row.Description
-            ramCapacities(index).Text = row.CapacityGb.ToString() & " GB"
+            ramCapacities(index).Text = UiTheme.FormatCapacityText(row.CapacityGb)
             ramQuantities(index).Text = row.Quantity.ToString() & "x"
         Next
         Dim storageDescriptions As TextBox() = {txtStorage1, txtStorage2, txtStorage3, txtStorage4}
@@ -49,7 +82,7 @@ Public Class ZEdit
             Dim index = row.RowNo - 1
             storageDescriptions(index).Text = row.Description
             storageTypes(index).Text = row.DriveType
-            storageCapacities(index).Text = row.CapacityGb.ToString() & " GB"
+            storageCapacities(index).Text = UiTheme.FormatCapacityText(row.CapacityGb)
             storageQuantities(index).Text = row.Quantity.ToString() & "x"
         Next
     End Sub

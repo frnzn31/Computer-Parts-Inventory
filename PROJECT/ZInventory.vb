@@ -1,9 +1,9 @@
 Imports MySql.Data.MySqlClient
 
 Public Class ZInventory
-    Private Const PcCardWidth As Integer = 240
-    Private Const PcCardHeight As Integer = 320
-    Private Const PcCardSpacing As Integer = 18
+    Private Const PcCardWidth As Integer = 160
+    Private Const PcCardHeight As Integer = 265
+    Private Const PcCardSpacing As Integer = 7
     Private ReadOnly cardsPanel As New FlowLayoutPanel()
     Private ReadOnly emptyState As New Label()
     Private selectedLaboratoryId As Integer?
@@ -11,23 +11,48 @@ Public Class ZInventory
     Private loadingLaboratories As Boolean
 
     Private Sub ZInventory_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        UiTheme.StyleHeaderBar(Panel1, PictureBox21, PictureBox22, btnDashboard, btnInventory, btnProfile, btnLogout, "INVENTORY")
+        PanelMain.BackColor = UiTheme.NavyBackground
+        gbAdd.BackColor = UiTheme.SidebarBg
+        UiTheme.ApplyBorder(gbAdd, UiTheme.CardBorder)
+        UiTheme.StyleSectionCard(Panel2)
+        UiTheme.StyleFlatButton(btnAddlaboratory, UiTheme.GreenButtonBg, UiTheme.GreenButtonBorder, 8.5F)
+        UiTheme.StyleFlatButton(btnDeleteLaboratory, UiTheme.PinkButtonBg, UiTheme.PinkButtonBorder, 8.5F)
+
         cardsPanel.Dock = DockStyle.Fill
         cardsPanel.AutoScroll = True
         cardsPanel.FlowDirection = FlowDirection.LeftToRight
         cardsPanel.WrapContents = True
         cardsPanel.AutoScrollMargin = New Size(PcCardSpacing, PcCardSpacing)
-        cardsPanel.Padding = New Padding(14)
-        cardsPanel.BackColor = Color.Silver
+        cardsPanel.Padding = New Padding(12)
+        cardsPanel.BackColor = UiTheme.CardGray
         Panel2.Controls.Clear()
         Panel2.Controls.Add(cardsPanel)
 
         emptyState.Text = "No computers in this laboratory."
         emptyState.AutoSize = True
-        emptyState.Margin = New Padding(20, 80, 20, 0)
+        emptyState.Margin = New Padding(16, 110, 16, 0)
         emptyState.TextAlign = ContentAlignment.MiddleLeft
-        emptyState.Font = New Font("Segoe UI", 16.0F, FontStyle.Italic)
+        emptyState.Font = New Font("Segoe UI", 12.0F, FontStyle.Italic)
         emptyState.ForeColor = Color.DimGray
+
+        CenterWorkspace()
         LoadLaboratories()
+    End Sub
+
+    Private Sub PanelMain_Resize(sender As Object, e As EventArgs) Handles PanelMain.Resize
+        CenterWorkspace()
+    End Sub
+
+    Private Sub CenterWorkspace()
+        Dim totalWidth = gbAdd.Width + 14 + Panel2.Width
+        Dim startX = Math.Max(16, (PanelMain.ClientSize.Width - totalWidth) \ 2)
+        Dim startY = 42
+        Dim cardHeight = Math.Max(420, PanelMain.ClientSize.Height - 110)
+        gbAdd.Location = New Point(startX, startY)
+        gbAdd.Height = cardHeight
+        Panel2.Location = New Point(startX + gbAdd.Width + 14, startY)
+        Panel2.Height = cardHeight
     End Sub
 
     Private Sub LoadLaboratories(Optional preferredLabId As Integer? = Nothing)
@@ -110,25 +135,31 @@ Public Class ZInventory
             .Width = PcCardWidth,
             .Height = PcCardHeight,
             .Margin = New Padding(PcCardSpacing),
-            .BackColor = Color.FromArgb(190, 190, 190),
+            .BackColor = UiTheme.PcCardBg,
             .Tag = record.InventoryId
         }
-        AddHandler card.Paint, Sub(sender, e) e.Graphics.DrawRectangle(New Pen(Color.FromArgb(225, 225, 225), 1.0F), 0, 0, card.Width - 2, card.Height - 2)
+        UiTheme.ApplyBorder(card, UiTheme.PcCardBorder)
+
         Dim title As New Label With {
-            .Text = "COMPUTER " & record.PcNumber.ToString(),
-            .Location = New Point(10, 5), .Size = New Size(220, 29),
-            .BackColor = Color.FromArgb(190, 190, 190), .ForeColor = Color.Black,
-            .Font = New Font("Segoe UI", 15.0F, FontStyle.Bold Or FontStyle.Italic),
-            .TextAlign = ContentAlignment.MiddleLeft
+            .Text = "PC " & record.PcNumber.ToString("00"),
+            .Location = New Point(8, 6),
+            .Size = New Size(144, 22),
+            .BackColor = Color.Transparent,
+            .ForeColor = Color.Black,
+            .Font = New Font("Segoe UI", 9.5F, FontStyle.Bold Or FontStyle.Italic),
+            .TextAlign = ContentAlignment.MiddleCenter
         }
         Dim pcImage As New PictureBox With {
             .Image = My.Resources.Resources.RGB_Gaming_PC_Tower_Showcase,
-            .Location = New Point(10, 35), .Size = New Size(220, 184),
-            .BackColor = Color.White, .SizeMode = PictureBoxSizeMode.Zoom
+            .Location = New Point(8, 32),
+            .Size = New Size(144, 152),
+            .BackColor = Color.White,
+            .SizeMode = PictureBoxSizeMode.Zoom
         }
-        Dim viewButton = MakeCardButton("VIEW", New Point(8, 224), New Size(105, 36), Color.White)
-        Dim editButton = MakeCardButton("EDIT", New Point(127, 224), New Size(105, 36), Color.White)
-        Dim deleteButton = MakeCardButton("DELETE", New Point(68, 269), New Size(105, 36), Color.FromArgb(255, 192, 192))
+        Dim viewButton = MakeCardButton("VIEW", New Point(8, 192), New Size(69, 26), Color.White, UiTheme.NeutralButtonBorder)
+        Dim editButton = MakeCardButton("EDIT", New Point(83, 192), New Size(69, 26), Color.White, UiTheme.NeutralButtonBorder)
+        Dim deleteButton = MakeCardButton("DELETE", New Point(8, 224), New Size(144, 26), UiTheme.PinkButtonBg, UiTheme.PinkButtonBorder)
+
         AddHandler viewButton.Click, Sub() OpenView(record.InventoryId)
         AddHandler editButton.Click, Sub() OpenEdit(record.InventoryId)
         AddHandler deleteButton.Click, Sub() DeleteComputer(record)
@@ -136,9 +167,10 @@ Public Class ZInventory
         Return card
     End Function
 
-    Private Shared Function MakeCardButton(caption As String, location As Point, size As Size, color As Color) As Button
-        Return New Button With {.Text = caption, .Location = location, .Size = size, .BackColor = color,
-                                .Font = New Font("Segoe UI", 13.0F, FontStyle.Bold Or FontStyle.Italic), .UseVisualStyleBackColor = False}
+    Private Shared Function MakeCardButton(caption As String, location As Point, size As Size, backColor As Color, borderColor As Color) As Button
+        Dim btn As New Button With {.Text = caption, .Location = location, .Size = size}
+        UiTheme.StyleFlatButton(btn, backColor, borderColor, 8.5F)
+        Return btn
     End Function
 
     Private Sub ShowEmptyState(message As String)
@@ -152,15 +184,24 @@ Public Class ZInventory
 
     Private Function CreateAddPcTile() As Control
         Dim tile As New Panel With {.Width = PcCardWidth, .Height = PcCardHeight, .Margin = New Padding(PcCardSpacing), .BackColor = Color.Transparent, .Cursor = Cursors.Hand}
-        Dim page As New Panel With {.Location = New Point(15, 0), .Size = New Size(210, 270), .BackColor = Color.White, .Cursor = Cursors.Hand}
-        AddHandler page.Paint, Sub(sender, e) e.Graphics.DrawRectangle(New Pen(Color.FromArgb(66, 133, 244), 1.5F), 0, 0, page.Width - 2, page.Height - 2)
-        Dim plusTop As New Panel With {.BackColor = Color.FromArgb(234, 67, 53), .Bounds = New Rectangle(101, 111, 8, 20), .Cursor = Cursors.Hand}
-        Dim plusLeft As New Panel With {.BackColor = Color.FromArgb(251, 188, 5), .Bounds = New Rectangle(81, 131, 20, 8), .Cursor = Cursors.Hand}
-        Dim plusRight As New Panel With {.BackColor = Color.FromArgb(66, 133, 244), .Bounds = New Rectangle(109, 131, 20, 8), .Cursor = Cursors.Hand}
-        Dim plusBottom As New Panel With {.BackColor = Color.FromArgb(52, 168, 83), .Bounds = New Rectangle(101, 139, 8, 20), .Cursor = Cursors.Hand}
+        Dim page As New Panel With {.Location = New Point(0, 0), .Size = New Size(PcCardWidth, 232), .BackColor = Color.White, .Cursor = Cursors.Hand}
+        UiTheme.ApplyBorder(page, UiTheme.PcCardBorder)
+
+        Dim plusTop As New Panel With {.BackColor = Color.FromArgb(234, 67, 53), .Bounds = New Rectangle(77, 94, 6, 16), .Cursor = Cursors.Hand}
+        Dim plusLeft As New Panel With {.BackColor = Color.FromArgb(251, 188, 5), .Bounds = New Rectangle(61, 110, 16, 6), .Cursor = Cursors.Hand}
+        Dim plusRight As New Panel With {.BackColor = Color.FromArgb(66, 133, 244), .Bounds = New Rectangle(83, 110, 16, 6), .Cursor = Cursors.Hand}
+        Dim plusBottom As New Panel With {.BackColor = Color.FromArgb(52, 168, 83), .Bounds = New Rectangle(77, 116, 6, 16), .Cursor = Cursors.Hand}
         page.Controls.AddRange(New Control() {plusTop, plusLeft, plusRight, plusBottom})
-        Dim caption As New Label With {.Text = "Add PC", .Location = New Point(15, 276), .Size = New Size(210, 30), .TextAlign = ContentAlignment.MiddleCenter,
-                                       .Font = New Font("Segoe UI", 11.0F), .ForeColor = Color.FromArgb(32, 33, 36), .Cursor = Cursors.Hand}
+
+        Dim caption As New Label With {
+            .Text = "Add PC",
+            .Location = New Point(0, 236),
+            .Size = New Size(PcCardWidth, 24),
+            .TextAlign = ContentAlignment.MiddleCenter,
+            .Font = New Font("Segoe UI", 9.0F, FontStyle.Bold),
+            .ForeColor = Color.Black,
+            .Cursor = Cursors.Hand
+        }
         tile.Controls.AddRange(New Control() {page, caption})
         AddHandler tile.Click, AddressOf AddPcTile_Click
         AddHandler page.Click, AddressOf AddPcTile_Click
@@ -176,22 +217,50 @@ Public Class ZInventory
             MessageBox.Show("Add a laboratory or select one before adding a computer.", "No laboratory selected", MessageBoxButtons.OK, MessageBoxIcon.Warning)
             Return
         End If
-        If Not selectedLaboratoryId.HasValue Then Return
         Using form As New ZAdding With {.LaboratoryId = selectedLaboratoryId.Value}
-            If form.ShowDialog(Me) = DialogResult.OK Then LoadComputersForSelectedLaboratory()
+            Dim result = form.ShowDialog(Me)
+            If result = DialogResult.OK Then
+                LoadComputersForSelectedLaboratory()
+            ElseIf result = DialogResult.Abort Then
+                HandleSubformNavigation(form.NavigationTarget)
+            End If
         End Using
     End Sub
 
     Private Sub OpenView(inventoryId As Integer)
         Using form As New ZView With {.InventoryId = inventoryId}
-            If form.ShowDialog(Me) = DialogResult.OK Then LoadComputersForSelectedLaboratory()
+            Dim result = form.ShowDialog(Me)
+            If result = DialogResult.OK Then
+                LoadComputersForSelectedLaboratory()
+            ElseIf result = DialogResult.Abort Then
+                HandleSubformNavigation(form.NavigationTarget)
+            End If
         End Using
     End Sub
 
     Private Sub OpenEdit(inventoryId As Integer)
         Using form As New ZEdit With {.InventoryId = inventoryId}
-            If form.ShowDialog(Me) = DialogResult.OK Then LoadComputersForSelectedLaboratory()
+            Dim result = form.ShowDialog(Me)
+            If result = DialogResult.OK Then
+                LoadComputersForSelectedLaboratory()
+            ElseIf result = DialogResult.Abort Then
+                HandleSubformNavigation(form.NavigationTarget)
+            End If
         End Using
+    End Sub
+
+    Private Sub HandleSubformNavigation(target As String)
+        Select Case target
+            Case "DASHBOARD"
+                ZDashboard.Show()
+                Me.Hide()
+            Case "PROFILE"
+                ZProfile.Show()
+                Me.Hide()
+            Case "LOGOUT"
+                ZLogIn.Show()
+                Me.Hide()
+        End Select
     End Sub
 
     Private Sub DeleteComputer(record As InventoryComputer)

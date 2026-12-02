@@ -20,8 +20,31 @@ Public Class ZProfile
     End Sub
 
     Private Sub ZProfile_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        UiTheme.StyleHeaderBar(Panel1, PictureBox21, PictureBox22, btnDashboard, btnInventory, btnProfile, btnLogout, "PROFILE")
+        Panel2.BackColor = UiTheme.NavyBackground
+        UiTheme.StyleSectionCard(cardProfile)
+        UiTheme.ApplyBorder(GroupBox1, UiTheme.CardBorder)
+        UiTheme.ApplyBorder(GroupBox2, UiTheme.CardBorder)
+        UiTheme.ApplyBorder(GroupBox3, UiTheme.CardBorder)
+        UiTheme.StyleFlatButton(btnSave, UiTheme.GreenButtonBg, UiTheme.GreenButtonBorder, 9.5F)
+
+        For Each lbl As Label In {Label1, Label2, Label3, Label4, Label5, Label6, Label7, Label8, Label9}
+            UiTheme.StyleAccentLabel(lbl)
+        Next
+
+        CenterCard()
         txtOldpassword.PasswordChar = "*"c
         txtNewpassword.PasswordChar = "*"c
+    End Sub
+
+    Private Sub Panel2_Resize(sender As Object, e As EventArgs) Handles Panel2.Resize
+        CenterCard()
+    End Sub
+
+    Private Sub CenterCard()
+        Dim x = Math.Max(20, (Panel2.ClientSize.Width - cardProfile.Width) \ 2)
+        Dim y = Math.Max(16, (Panel2.ClientSize.Height - cardProfile.Height) \ 2)
+        cardProfile.Location = New Point(x, y)
     End Sub
 
     Private Sub cbShowOld_CheckedChanged(sender As Object, e As EventArgs) Handles cbShowpassword1.CheckedChanged
