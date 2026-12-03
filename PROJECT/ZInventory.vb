@@ -19,6 +19,7 @@ Public Class ZInventory
         cardsPanel.AutoScrollMargin = New Size(PcCardSpacing, PcCardSpacing)
         cardsPanel.Padding = New Padding(14)
         cardsPanel.BackColor = Color.Silver
+        If cbStatusFilter.Items.Count > 0 Then cbStatusFilter.SelectedIndex = 0
         AddHandler cbStatusFilter.SelectedIndexChanged, AddressOf StatusFilterChanged
         AddHandler txtComputerSearch.TextChanged, AddressOf ComputerSearchChanged
         AddHandler pnlAddPcTile.Click, AddressOf AddPcTile_Click
@@ -131,9 +132,10 @@ Public Class ZInventory
         cardsPanel.Controls.Clear()
         pnlAddPcTile.Margin = New Padding(PcCardSpacing)
         cardsPanel.Controls.Add(pnlAddPcTile)
-        Dim visibleRecords = If(cbStatusFilter.SelectedItem?.ToString() = "All",
+        Dim selectedStatus = TryCast(cbStatusFilter.SelectedItem, String)
+        Dim visibleRecords = If(String.IsNullOrWhiteSpace(selectedStatus) OrElse selectedStatus = "All",
                                 currentRecords,
-                                currentRecords.Where(Function(record) record.Status = cbStatusFilter.SelectedItem?.ToString()).ToList())
+                                currentRecords.Where(Function(record) record.Status = selectedStatus).ToList())
         If visibleRecords.Count = 0 Then
             If currentRecords.Count = 0 Then
                 emptyState.Text = If(String.IsNullOrWhiteSpace(txtComputerSearch.Text), "No computers in this laboratory.", "No computers match this component search.")
@@ -289,6 +291,7 @@ Public Class ZInventory
     End Sub
 
     Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
+        AdminSession.Clear()
         ZLogIn.Show()
         Me.Hide()
     End Sub

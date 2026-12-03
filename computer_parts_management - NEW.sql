@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 02, 2026 at 07:08 AM
+-- Generation Time: Dec 03, 2026 at 02:35 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -30,6 +30,9 @@ SET time_zone = "+00:00";
 CREATE TABLE `admin_tbl` (
   `admin_id` int(11) NOT NULL,
   `username` varchar(100) NOT NULL,
+  `first_name` varchar(100) DEFAULT NULL,
+  `middle_name` varchar(100) DEFAULT NULL,
+  `last_name` varchar(100) DEFAULT NULL,
   `password` varchar(50) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
@@ -37,10 +40,10 @@ CREATE TABLE `admin_tbl` (
 -- Dumping data for table `admin_tbl`
 --
 
-INSERT INTO `admin_tbl` (`admin_id`, `username`, `password`) VALUES
-(1, 'admin', 'admin_1234'),
-(2, 'admin2', 'admin_12'),
-(3, '1', '2');
+INSERT INTO `admin_tbl` (`admin_id`, `username`, `first_name`, `middle_name`, `last_name`, `password`) VALUES
+(1, 'admin', NULL, NULL, NULL, 'admin_1234'),
+(2, 'admin2', NULL, NULL, NULL, 'admin_12'),
+(3, '1', NULL, NULL, NULL, '2');
 
 -- --------------------------------------------------------
 
@@ -63,9 +66,6 @@ CREATE TABLE `inventory_ram` (
 --
 
 INSERT INTO `inventory_ram` (`ram_id`, `inventory_id`, `ram_type`, `ram_row_no`, `description`, `capacity_gb`, `quantity`) VALUES
-(3, 2, NULL, 1, 'asdasdasd', 250, 2),
-(4, 1, NULL, 1, 'asdasdasdad', 250, 2),
-(5, 1, NULL, 2, 'asdasdasdad', 500, 1),
 (6, 3, NULL, 1, 'asdasdasd', 500, 2),
 (9, 4, NULL, 1, 'DDR4 3200 MHz', 8, 2),
 (10, 5, NULL, 1, 'DDR4 3200 MHz', 8, 2),
@@ -82,7 +82,14 @@ INSERT INTO `inventory_ram` (`ram_id`, `inventory_id`, `ram_type`, `ram_row_no`,
 (29, 17, NULL, 1, 'DDR4 3200 MHz', 16, 2),
 (31, 18, NULL, 1, 'DDR5 5600 MHz', 16, 2),
 (32, 19, NULL, 1, 'DDR5 5600 MHz', 16, 2),
-(33, 20, NULL, 1, 'DDR5 5600 MHz', 16, 2);
+(33, 20, NULL, 1, 'DDR5 5600 MHz', 16, 2),
+(34, 1, NULL, 1, 'asdasdasdad', 250, 2),
+(35, 1, NULL, 2, 'asdasdasdad', 500, 1),
+(36, 2, NULL, 1, 'asdasdasd', 250, 2),
+(39, 21, 'DDR2', 1, 'asfasff', 500, 2),
+(40, 21, 'DDR2', 2, 'asdasd', 1024, 2),
+(41, 22, 'DDR3', 1, 'asd', 8, 2),
+(42, 22, 'DDR3', 2, 'asd', 4, 1);
 
 -- --------------------------------------------------------
 
@@ -105,9 +112,6 @@ CREATE TABLE `inventory_storage` (
 --
 
 INSERT INTO `inventory_storage` (`storage_id`, `inventory_id`, `storage_row_no`, `drive_type`, `description`, `capacity_gb`, `quantity`) VALUES
-(3, 2, 1, 'SSD', 'asasdasd', 200, 1),
-(4, 1, 1, 'SSD', 'asdasdadd', 500, 2),
-(5, 1, 2, 'HDD', 'asdasdadad', 500, 1),
 (6, 3, 1, 'HDD', 'asdasdad', 200, 3),
 (7, 3, 2, 'SSD', 'asdasdasd', 500, 3),
 (10, 4, 1, 'SSD', 'NVMe SSD', 512, 1),
@@ -125,7 +129,13 @@ INSERT INTO `inventory_storage` (`storage_id`, `inventory_id`, `storage_row_no`,
 (22, 17, 1, 'SSD', 'NVMe SSD', 512, 1),
 (23, 18, 1, 'SSD', 'NVMe SSD', 512, 1),
 (24, 19, 1, 'SSD', 'NVMe SSD', 512, 1),
-(25, 20, 1, 'SSD', 'NVMe SSD', 512, 1);
+(25, 20, 1, 'SSD', 'NVMe SSD', 512, 1),
+(26, 1, 1, 'SSD', 'asdasdadd', 500, 2),
+(27, 1, 2, 'HDD', 'asdasdadad', 500, 1),
+(28, 2, 1, 'SSD', 'asasdasd', 200, 1),
+(30, 21, 1, 'SSD', 'asffssafsf', 1024, 2),
+(31, 22, 1, 'SSD', 'asd', 256, 1),
+(32, 22, 2, 'SSD', 'dsa', 128, 2);
 
 -- --------------------------------------------------------
 
@@ -156,8 +166,8 @@ CREATE TABLE `inventory_tbl` (
 --
 
 INSERT INTO `inventory_tbl` (`inventory_id`, `status`, `purchase_date`, `warranty_end_date`, `last_maintenance_date`, `laboratory_id`, `pc_number`, `motherboard`, `cpu`, `gpu`, `psu`, `chassis`, `monitor`, `keyboard`, `mouse`) VALUES
-(1, 'In Use', NULL, NULL, NULL, 1, 1, 'ASDASDASD', 'asdasdasd', 'asdasdasd', 'asdasdads', 'asasdads', 'asdasdasd', 'asdasdas', 'asdasdasd'),
-(2, 'In Use', NULL, NULL, NULL, 1, 2, 'asdasdasd', 'asdasdasd', 'asdasdasd', 'asdasdasd', 'asdasdasd', 'asdasdasd', 'adasdsad', 'asdasdasd'),
+(1, 'Spare', NULL, '2026-12-03', '2026-12-03', 1, 1, 'ASDASDASD', 'asdasdasd', 'asdasdasd', 'asdasdads', 'asasdads', 'asdasdasd', 'asdasdas', 'asdasdasd'),
+(2, 'Under Repair', NULL, NULL, '2026-12-03', 1, 2, 'asdasdasd', 'asdasdasd', 'asdasdasd', 'asdasdasd', 'asdasdasd', 'asdasdasd', 'adasdsad', 'asdasdasd'),
 (3, 'In Use', NULL, NULL, NULL, 2, 1, 'asdasdsad', 'asdasdasd', 'asdasdasd', 'asdasdasd', 'asdasdasd', 'asdasdad', 'asdasda', 'asasdasd'),
 (4, 'In Use', NULL, NULL, NULL, 1, 4, 'ASUS TUF B660M-PLUS', 'Intel Core i5-12400F', 'NVIDIA RTX 3060', '750W 80+ Gold', 'Mid Tower', 'ASUS VA24E', 'Redragon K552', 'Logitech G102'),
 (5, 'In Use', NULL, NULL, NULL, 1, 5, 'MSI MAG B760 TOMAHAWK', 'Intel Core i7-13700', 'NVIDIA RTX 4060', '750W 80+ Gold', 'Mid Tower', 'AOC 24G2', 'Logitech G213', 'Logitech G502'),
@@ -165,7 +175,7 @@ INSERT INTO `inventory_tbl` (`inventory_id`, `status`, `purchase_date`, `warrant
 (7, 'In Use', NULL, NULL, NULL, 1, 7, 'ASUS PRIME B550M-A', 'AMD Ryzen 5 5600', 'NVIDIA RTX 3060', '650W 80+ Bronze', 'Mid Tower', 'Dell P2422H', 'Logitech K120', 'Logitech B100'),
 (8, 'In Use', NULL, NULL, NULL, 1, 8, 'MSI B550M PRO-VDH', 'AMD Ryzen 7 5700X', 'NVIDIA RTX 4060', '750W 80+ Gold', 'Mid Tower', 'AOC 24G2', 'Redragon K552', 'Logitech G102'),
 (9, 'In Use', NULL, NULL, NULL, 1, 9, 'ASRock B660M Pro RS', 'Intel Core i5-12500', 'Intel UHD 770', '550W 80+ Bronze', 'Micro-ATX Tower', 'ASUS VA24E', 'Logitech K120', 'Logitech B100'),
-(10, 'In Use', NULL, NULL, NULL, 1, 10, 'ASUS PRIME H610M-K', 'Intel Core i3-12100', 'Intel UHD 730', '500W 80+ Bronze', 'Micro-ATX Tower', 'Dell P2422H', 'Logitech K120', 'Logitech B100'),
+(10, 'Retired', NULL, NULL, NULL, 1, 10, 'ASUS PRIME H610M-K', 'Intel Core i3-12100', 'Intel UHD 730', '500W 80+ Bronze', 'Micro-ATX Tower', 'Dell P2422H', 'Logitech K120', 'Logitech B100'),
 (12, 'In Use', NULL, NULL, NULL, 2, 2, 'Gigabyte B760 DS3H', 'Intel Core i7-12700', 'NVIDIA RTX 3060 Ti', '750W 80+ Gold', 'Mid Tower', 'ASUS VA24E', 'Redragon K552', 'Logitech G102'),
 (13, 'In Use', NULL, NULL, NULL, 2, 3, 'ASUS TUF B760M-PLUS', 'Intel Core i5-14400', 'NVIDIA RTX 4060', '750W 80+ Gold', 'Mid Tower', 'Dell P2422H', 'Logitech K120', 'Logitech B100'),
 (14, 'In Use', NULL, NULL, NULL, 2, 4, 'MSI MAG B660M MORTAR', 'Intel Core i5-12600K', 'NVIDIA RTX 3060', '750W 80+ Gold', 'Mid Tower', 'AOC 24G2', 'Redragon K552', 'Logitech G102'),
@@ -174,7 +184,9 @@ INSERT INTO `inventory_tbl` (`inventory_id`, `status`, `purchase_date`, `warrant
 (17, 'In Use', NULL, NULL, NULL, 2, 7, 'Gigabyte X570 AORUS ELITE', 'AMD Ryzen 7 5700G', 'Radeon Vega 8', '650W 80+ Bronze', 'Mid Tower', 'Dell P2422H', 'Logitech K120', 'Logitech B100'),
 (18, 'In Use', NULL, NULL, NULL, 2, 8, 'MSI PRO B650M-A WIFI', 'AMD Ryzen 5 7600', 'AMD Radeon RX 7600', '750W 80+ Gold', 'Mid Tower', 'AOC 24G2', 'Redragon K552', 'Logitech G102'),
 (19, 'In Use', NULL, NULL, NULL, 2, 9, 'ASUS PRIME B650-PLUS', 'AMD Ryzen 7 7700', 'NVIDIA RTX 4070', '850W 80+ Gold', 'Mid Tower', 'ASUS VA24E', 'Logitech G213', 'Logitech G502'),
-(20, 'In Use', NULL, NULL, NULL, 2, 10, 'ASRock A620M-HDV/M.2', 'AMD Ryzen 5 7500F', 'NVIDIA RTX 4060', '650W 80+ Bronze', 'Micro-ATX Tower', 'Dell P2422H', 'Logitech K120', 'Logitech B100');
+(20, 'In Use', NULL, NULL, NULL, 2, 10, 'ASRock A620M-HDV/M.2', 'AMD Ryzen 5 7500F', 'NVIDIA RTX 4060', '650W 80+ Bronze', 'Micro-ATX Tower', 'Dell P2422H', 'Logitech K120', 'Logitech B100'),
+(21, 'In Use', NULL, NULL, NULL, 1, 3, 'afafasf', 'safasfasf', 'dasdasd', 'asdsad', 'asdasd', 'asdasd', 'asdasdasd', 'asdasdd'),
+(22, 'Spare', NULL, '2026-12-03', NULL, 1, 11, 'asdasd', 'asdasdasds', 'asdsd', 'sad', 'sda', 'as', 'das', 'das');
 
 -- --------------------------------------------------------
 
@@ -194,7 +206,8 @@ CREATE TABLE `laboratory_tbl` (
 INSERT INTO `laboratory_tbl` (`laboratory_id`, `lab_number`) VALUES
 (1, 1),
 (2, 2),
-(3, 3);
+(3, 3),
+(8, 4);
 
 --
 -- Indexes for dumped tables
@@ -248,13 +261,13 @@ ALTER TABLE `admin_tbl`
 -- AUTO_INCREMENT for table `inventory_ram`
 --
 ALTER TABLE `inventory_ram`
-  MODIFY `ram_id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;
+  MODIFY `ram_id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=43;
 
 --
 -- AUTO_INCREMENT for table `inventory_storage`
 --
 ALTER TABLE `inventory_storage`
-  MODIFY `storage_id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;
+  MODIFY `storage_id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=33;
 
 --
 -- AUTO_INCREMENT for table `inventory_tbl`

@@ -1,13 +1,14 @@
 ﻿Imports MySql.Data.MySqlClient
 
 Module DB
+    Public Const ConnectionString As String = "server=localhost;user=root;password=;database=computer_parts_management;"
     Public con As New MySqlConnection
     Public cmd As New MySqlCommand
 
     Public Sub openCon()
         Try
             If con.State <> ConnectionState.Open Then
-                con.ConnectionString = "server=localhost;user=root;password=;database=computer_parts_management;"
+                con.ConnectionString = ConnectionString
                 con.Open()
             End If
         Catch ex As Exception

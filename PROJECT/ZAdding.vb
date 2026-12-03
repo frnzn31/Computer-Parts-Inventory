@@ -1,18 +1,165 @@
 Imports MySql.Data.MySqlClient
+Imports System.Text
 
 Public Class ZAdding
     <ComponentModel.DesignerSerializationVisibility(ComponentModel.DesignerSerializationVisibility.Hidden)>
     Public Property LaboratoryId As Integer
+    Private highestUnlockedTabIndex As Integer
 
     Private Sub ZAdding_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         ConfigureLifecycleControls()
         ConfigureRowInteractions()
+        ConfigureWizard()
     End Sub
+
+    Private Sub ConfigureWizard()
+        AddHandler btnPrevious.Click, AddressOf PreviousStep
+        AddHandler btnNext.Click, AddressOf NextStep
+        AddHandler tabMain.SelectedIndexChanged, AddressOf WizardTabChanged
+        AddHandler tabMain.Selecting, AddressOf WizardTabSelecting
+        highestUnlockedTabIndex = 0
+        tabComputer.Enabled = True
+        tabRamStorage.Enabled = False
+        tabLifecycle.Enabled = False
+        tabReview.Enabled = False
+        tabMain.SelectedIndex = 0
+        UpdateWizardNavigation()
+    End Sub
+
+    Private Sub WizardTabSelecting(sender As Object, e As TabControlCancelEventArgs)
+        If tabMain.TabPages.IndexOf(e.TabPage) > highestUnlockedTabIndex Then e.Cancel = True
+    End Sub
+
+    Private Sub WizardTabDrawItem(sender As Object, e As DrawItemEventArgs) Handles tabMain.DrawItem
+        Dim page = tabMain.TabPages(e.Index)
+        Dim isEnabled = page.Enabled
+        Dim isSelected = e.Index = tabMain.SelectedIndex
+        Dim backgroundColor = If(Not isEnabled, Color.Gainsboro, If(isSelected, Color.White, SystemColors.Control))
+        Dim foregroundColor = If(isEnabled, SystemColors.ControlText, SystemColors.GrayText)
+        Dim bounds = e.Bounds
+
+        Using background As New SolidBrush(backgroundColor)
+            e.Graphics.FillRectangle(background, bounds)
+        End Using
+        Using border As New Pen(If(isEnabled, SystemColors.ControlDark, Color.DarkGray))
+            e.Graphics.DrawRectangle(border, bounds.X, bounds.Y, bounds.Width - 1, bounds.Height - 1)
+        End Using
+
+        TextRenderer.DrawText(e.Graphics, page.Text, tabMain.Font, bounds, foregroundColor,
+                              TextFormatFlags.HorizontalCenter Or TextFormatFlags.VerticalCenter Or TextFormatFlags.SingleLine)
+        If isEnabled AndAlso isSelected AndAlso tabMain.Focused Then e.DrawFocusRectangle()
+    End Sub
+
+    Private Sub WizardTabChanged(sender As Object, e As EventArgs)
+        UpdateWizardNavigation()
+        If tabMain.SelectedIndex = 3 Then
+            If Not LifecycleStatusValid() Then Return
+            RefreshReviewSummary()
+        End If
+    End Sub
+
+    Private Sub UpdateWizardNavigation()
+        btnPrevious.Enabled = tabMain.SelectedIndex > 0
+        btnNext.Visible = tabMain.SelectedIndex < 3
+        btnCreate.Visible = tabMain.SelectedIndex = 3
+    End Sub
+
+    Private Sub PreviousStep(sender As Object, e As EventArgs)
+        If tabMain.SelectedIndex > 0 Then tabMain.SelectedIndex -= 1
+    End Sub
+
+    Private Sub NextStep(sender As Object, e As EventArgs)
+        If tabMain.SelectedIndex = 0 Then
+            For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse}
+                If String.IsNullOrWhiteSpace(field.Text) Then
+                    MessageBox.Show("Complete the System Unit and Peripheral information before continuing.", "Missing required information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                    field.Focus()
+                    Return
+                End If
+            Next
+        ElseIf tabMain.SelectedIndex = 1 Then
+            Dim ramRows = ReadRamRows()
+            If ramRows Is Nothing Then Return
+            If ramRows.Count = 0 Then
+                MessageBox.Show("Enter at least one complete RAM row before continuing.", "RAM required", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                txtRAM1.Focus()
+                Return
+            End If
+            Dim storageRows = ReadStorageRows()
+            If storageRows Is Nothing Then Return
+            If storageRows.Count = 0 Then
+                MessageBox.Show("Enter at least one complete Storage row before continuing.", "Storage required", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                txtStorage1.Focus()
+                Return
+            End If
+        ElseIf tabMain.SelectedIndex = 2 Then
+            If Not LifecycleStatusValid() OrElse Not LifecycleDatesValid() Then Return
+        End If
+        If tabMain.SelectedIndex < 3 Then
+            Dim nextIndex = tabMain.SelectedIndex + 1
+            If nextIndex > highestUnlockedTabIndex Then
+                highestUnlockedTabIndex = nextIndex
+                tabMain.TabPages(nextIndex).Enabled = True
+                tabMain.Invalidate()
+            End If
+            tabMain.SelectedIndex = nextIndex
+        End If
+    End Sub
+
+    Private Sub RefreshReviewSummary()
+        Dim labCaption = "Selected laboratory"
+        Try
+            Dim selectedLab = InventoryDatabase.LoadLaboratories().FirstOrDefault(Function(lab) lab.LaboratoryId = LaboratoryId)
+            If selectedLab IsNot Nothing Then labCaption = $"Laboratory #{selectedLab.LabNumber}"
+        Catch
+        End Try
+        lblReviewIdentifier.Text = $"{labCaption}  ·  Computer # will be assigned automatically when saved"
+        txtReviewSystem.Text = $"Motherboard: {ReviewValue(txtMotherboard.Text)}{Environment.NewLine}CPU: {ReviewValue(txtCPU.Text)}{Environment.NewLine}GPU: {ReviewValue(txtGPU.Text)}{Environment.NewLine}PSU: {ReviewValue(txtPSU.Text)}{Environment.NewLine}Chassis: {ReviewValue(txtChassis.Text)}"
+        txtReviewPeripherals.Text = $"Monitor: {ReviewValue(txtMonitor.Text)}{Environment.NewLine}Keyboard: {ReviewValue(txtKeyboard.Text)}{Environment.NewLine}Mouse: {ReviewValue(txtMouse.Text)}"
+        Dim ramSummary As New StringBuilder()
+        Dim ramDescriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
+        Dim ramTypes As ComboBox() = {cbRamType1, cbRamType2, cbRamType3, cbRamType4}
+        Dim ramCapacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
+        Dim ramQuantities As ComboBox() = {ComboBox9, ComboBox5, ComboBox3, ComboBox1}
+        For i = 0 To 3
+            If ramDescriptions(i).Text <> "" OrElse ramCapacities(i).Text <> "" Then ramSummary.AppendLine($"RAM {i + 1}: {ReviewValue(ramDescriptions(i).Text)}  ·  {ReviewValue(ramTypes(i).Text)}  ·  {ReviewValue(ramCapacities(i).Text)}  ·  {ReviewValue(ramQuantities(i).Text)}")
+        Next
+        Dim storageSummary As New StringBuilder()
+        Dim storageDescriptions As TextBox() = {txtStorage1, txtStorage2, txtStorage3, txtStorage4}
+        Dim storageTypes As ComboBox() = {cbDriveType1, cbDriveType2, cbDriveType3, cbDriveType4}
+        Dim storageCapacities As ComboBox() = {cbCapacityStorage1, cbCapacityStorage2, cbCapacityStorage3, cbCapacityStorage4}
+        Dim storageQuantities As ComboBox() = {cbQuantityStorage1, cbQuantityStorage2, cbQuantityStorage3, cbQuantityStorage4}
+        For i = 0 To 3
+            If storageDescriptions(i).Text <> "" OrElse storageCapacities(i).Text <> "" Then storageSummary.AppendLine($"Drive {i + 1}: {ReviewValue(storageDescriptions(i).Text)}  ·  {ReviewValue(storageTypes(i).Text)}  ·  {ReviewValue(storageCapacities(i).Text)}  ·  {ReviewValue(storageQuantities(i).Text)}")
+        Next
+        txtReviewRamStorage.Text = $"RAM{Environment.NewLine}{ramSummary}Storage{Environment.NewLine}{storageSummary}"
+        txtReviewLifecycle.Text = $"Status: {ReviewValue(cbLifecycleStatus.Text)}{Environment.NewLine}Purchase date: {ReviewDate(dtPurchase)}{Environment.NewLine}Warranty end date: {ReviewDate(dtWarranty)}{Environment.NewLine}Last maintenance: {ReviewDate(dtMaintenance)}"
+    End Sub
+
+    Private Shared Function ReviewValue(value As String) As String
+        Return If(String.IsNullOrWhiteSpace(value), "Not recorded", value.Trim())
+    End Function
+
+    Private Shared Function ReviewDate(picker As DateTimePicker) As String
+        Return If(picker.Checked, picker.Value.ToString("yyyy-MM-dd"), "Not recorded")
+    End Function
 
     Private Sub ConfigureLifecycleControls()
         AddHandler dtPurchase.ValueChanged, AddressOf ValidateLifecycleDates
         AddHandler dtWarranty.ValueChanged, AddressOf ValidateLifecycleDates
+        cbLifecycleStatus.SelectedItem = "In Use"
     End Sub
+
+    Private Function LifecycleStatusValid() As Boolean
+        If cbLifecycleStatus.SelectedIndex >= 0 AndAlso
+           cbLifecycleStatus.SelectedItem IsNot Nothing AndAlso
+           Not String.IsNullOrWhiteSpace(cbLifecycleStatus.SelectedItem.ToString()) Then Return True
+
+        If tabMain.SelectedIndex <> 2 Then tabMain.SelectedIndex = 2
+        MessageBox.Show("Select a Status before continuing.", "Status required", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+        cbLifecycleStatus.Focus()
+        Return False
+    End Function
 
     Private Sub ValidateLifecycleDates(sender As Object, e As EventArgs)
         Dim invalid = dtPurchase.Checked AndAlso dtWarranty.Checked AndAlso dtWarranty.Value.Date < dtPurchase.Value.Date
@@ -114,7 +261,7 @@ Public Class ZAdding
     End Sub
 
     Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
-        If Not LifecycleDatesValid() Then Return
+        If Not LifecycleStatusValid() OrElse Not LifecycleDatesValid() Then Return
         For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse}
             If String.IsNullOrWhiteSpace(field.Text) Then
                 MessageBox.Show("Complete every System Unit and Peripheral field before saving.", "Missing required information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
@@ -234,7 +381,11 @@ Public Class ZAdding
             Dim ramType = types(i).Text.Trim()
             If description = "" AndAlso ramType = "" AndAlso capacities(i).Text.Trim() = "" AndAlso quantities(i).Text.Trim() = "" Then Continue For
             Dim capacity As UInteger, quantity As Integer
-            If ramType.Length > 20 OrElse Not TryCapacity(capacities(i).Text, capacity) OrElse Not TryQuantity(quantities(i).Text, quantity) Then
+            If ramType.Length > 20 OrElse
+               (ramType <> "" AndAlso Not IsListedChoice(types(i), ramType)) OrElse
+               Not IsListedChoice(capacities(i), capacities(i).Text) OrElse
+               Not IsListedChoice(quantities(i), quantities(i).Text) OrElse
+               Not TryCapacity(capacities(i).Text, capacity) OrElse Not TryQuantity(quantities(i).Text, quantity) Then
                 MessageBox.Show($"RAM row {i + 1} accepts a RAM type up to 20 characters, a positive capacity, and a quantity from 1 to 4.", "Invalid RAM information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
                 Return Nothing
             End If
@@ -258,7 +409,11 @@ Public Class ZAdding
             If description = "" AndAlso types(i).Text.Trim() = "" AndAlso capacities(i).Text.Trim() = "" AndAlso quantities(i).Text.Trim() = "" Then Continue For
             Dim capacity As UInteger, quantity As Integer
             Dim driveType = types(i).Text.Trim().ToUpperInvariant()
-            If (driveType <> "SSD" AndAlso driveType <> "HDD") OrElse Not TryCapacity(capacities(i).Text, capacity) OrElse Not TryQuantity(quantities(i).Text, quantity) Then
+            If (driveType <> "SSD" AndAlso driveType <> "HDD") OrElse
+               Not IsListedChoice(types(i), driveType) OrElse
+               Not IsListedChoice(capacities(i), capacities(i).Text) OrElse
+               Not IsListedChoice(quantities(i), quantities(i).Text) OrElse
+               Not TryCapacity(capacities(i).Text, capacity) OrElse Not TryQuantity(quantities(i).Text, quantity) Then
                 MessageBox.Show($"Storage row {i + 1} needs SSD/HDD, a positive capacity, and a quantity from 1 to 4.", "Invalid storage information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
                 Return Nothing
             End If
@@ -291,6 +446,13 @@ Public Class ZAdding
         Return Integer.TryParse(value, quantity) AndAlso quantity >= 1 AndAlso quantity <= 4
     End Function
 
+    Private Shared Function IsListedChoice(combo As ComboBox, value As String) As Boolean
+        For Each item As Object In combo.Items
+            If String.Equals(Convert.ToString(item), value.Trim(), StringComparison.OrdinalIgnoreCase) Then Return True
+        Next
+        Return False
+    End Function
+
     Private Shared Function DbValue(value As String) As Object
         If String.IsNullOrWhiteSpace(value) Then Return DBNull.Value
         Return value.Trim()
@@ -309,6 +471,17 @@ Public Class ZAdding
         dtWarranty.Checked = False
         dtMaintenance.Checked = False
         lblDateValidation.Text = ""
+        ResetWizardProgress()
+    End Sub
+
+    Private Sub ResetWizardProgress()
+        tabMain.SelectedIndex = 0
+        highestUnlockedTabIndex = 0
+        tabRamStorage.Enabled = False
+        tabLifecycle.Enabled = False
+        tabReview.Enabled = False
+        tabMain.Invalidate()
+        UpdateWizardNavigation()
     End Sub
 
     Private Sub txtRAM1_TextChanged(sender As Object, e As EventArgs) Handles txtRAM1.TextChanged

@@ -47,8 +47,22 @@ Public Class InventoryStorageRow
     Public Property Quantity As Integer
 End Class
 
+Public Class InventoryDashboardSummary
+    Public Property TotalComputers As Integer
+    Public Property InUseComputers As Integer
+    Public Property SpareComputers As Integer
+    Public Property UnderRepairComputers As Integer
+    Public Property RetiredComputers As Integer
+    Public Property TotalSlots As Integer
+    Public Property AvailableSlots As Integer
+End Class
+
 Public Module InventoryDatabase
-    Public Const ConnectionString As String = "server=localhost;user=root;password=;database=computer_parts_management;"
+    Public ReadOnly Property ConnectionString As String
+        Get
+            Return DB.ConnectionString
+        End Get
+    End Property
 
     Public Function LoadLaboratories() As List(Of InventoryLaboratory)
         Dim result As New List(Of InventoryLaboratory)
@@ -62,6 +76,36 @@ Public Module InventoryDatabase
             End Using
         End Using
         Return result
+    End Function
+
+    Public Function LoadDashboardSummary(Optional laboratoryId As Integer? = Nothing) As InventoryDashboardSummary
+        Const sql As String = "SELECT COUNT(DISTINCT l.laboratory_id) * 25 AS total_slots, COUNT(i.inventory_id) AS total_computers, COALESCE(SUM(CASE WHEN i.status = 'In Use' THEN 1 ELSE 0 END), 0) AS in_use_count, COALESCE(SUM(CASE WHEN i.status = 'Spare' THEN 1 ELSE 0 END), 0) AS spare_count, COALESCE(SUM(CASE WHEN i.status = 'Under Repair' THEN 1 ELSE 0 END), 0) AS repair_count, COALESCE(SUM(CASE WHEN i.status = 'Retired' THEN 1 ELSE 0 END), 0) AS retired_count FROM laboratory_tbl l LEFT JOIN inventory_tbl i ON i.laboratory_id = l.laboratory_id WHERE (@laboratory_id IS NULL OR l.laboratory_id = @laboratory_id)"
+        Dim summary As New InventoryDashboardSummary()
+
+        Using connection As New MySqlConnection(ConnectionString),
+              command As New MySqlCommand(sql, connection)
+            Dim laboratoryParameter = command.Parameters.Add("@laboratory_id", MySqlDbType.UInt32)
+            If laboratoryId.HasValue Then
+                laboratoryParameter.Value = Convert.ToUInt32(laboratoryId.Value)
+            Else
+                laboratoryParameter.Value = DBNull.Value
+            End If
+
+            connection.Open()
+            Using reader = command.ExecuteReader()
+                If reader.Read() Then
+                    summary.TotalSlots = Convert.ToInt32(reader("total_slots"))
+                    summary.TotalComputers = Convert.ToInt32(reader("total_computers"))
+                    summary.InUseComputers = Convert.ToInt32(reader("in_use_count"))
+                    summary.SpareComputers = Convert.ToInt32(reader("spare_count"))
+                    summary.UnderRepairComputers = Convert.ToInt32(reader("repair_count"))
+                    summary.RetiredComputers = Convert.ToInt32(reader("retired_count"))
+                End If
+            End Using
+        End Using
+
+        summary.AvailableSlots = Math.Max(0, summary.TotalSlots - summary.TotalComputers)
+        Return summary
     End Function
 
     Public Function LoadComputers(laboratoryId As Integer) As List(Of InventoryComputer)

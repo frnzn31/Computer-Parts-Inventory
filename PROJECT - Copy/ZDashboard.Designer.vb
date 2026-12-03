@@ -1,26 +1,21 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
 Partial Class ZDashboard
     Inherits System.Windows.Forms.Form
 
-    'Form overrides dispose to clean up the component list.
     <System.Diagnostics.DebuggerNonUserCode()> _
+    ''' Purpose: Cleans up form resources when the form closes. Windows Forms calls it automatically.
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
-            If disposing AndAlso components IsNot Nothing Then
-                components.Dispose()
-            End If
+            If disposing AndAlso components IsNot Nothing Then components.Dispose()
         Finally
             MyBase.Dispose(disposing)
         End Try
     End Sub
 
-    'Required by the Windows Form Designer
     Private components As System.ComponentModel.IContainer
 
-    'NOTE: The following procedure is required by the Windows Form Designer
-    'It can be modified using the Windows Form Designer.  
-    'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
+    ''' Purpose: Builds the form's buttons, labels, boxes, and layout. Windows Forms calls it when the form is created.
     Private Sub InitializeComponent()
         Panel1 = New Panel()
         btnProfile = New Button()
@@ -30,28 +25,53 @@ Partial Class ZDashboard
         PictureBox21 = New PictureBox()
         btnLogout = New Button()
         Panel2 = New Panel()
-        GroupBox2 = New GroupBox()
-        Label13 = New Label()
-        Label2 = New Label()
-        Label1 = New Label()
-        ComboBox1 = New ComboBox()
-        Label12 = New Label()
-        Label11 = New Label()
-        Label4 = New Label()
-        Label3 = New Label()
-        GroupBox1 = New GroupBox()
-        Label8 = New Label()
-        Label10 = New Label()
-        Label9 = New Label()
-        Label7 = New Label()
-        Label5 = New Label()
-        Label6 = New Label()
+        pnlDashboardSummary = New Panel()
+        lblDashboardStatus = New Label()
+        pnlCapacity = New Panel()
+        lblAvailableSlotsCaption = New Label()
+        lblAvailableSlotsValue = New Label()
+        lblTotalSlotsCaption = New Label()
+        lblTotalSlotsValue = New Label()
+        lblCapacityTitle = New Label()
+        pnlRetired = New Panel()
+        barRetired = New Panel()
+        lblRetiredCount = New Label()
+        lblRetiredUnit = New Label()
+        lblRetiredTitle = New Label()
+        pnlUnderRepair = New Panel()
+        barUnderRepair = New Panel()
+        lblUnderRepairCount = New Label()
+        lblUnderRepairUnit = New Label()
+        lblUnderRepairTitle = New Label()
+        pnlSpare = New Panel()
+        barSpare = New Panel()
+        lblSpareCount = New Label()
+        lblSpareUnit = New Label()
+        lblSpareTitle = New Label()
+        pnlInUse = New Panel()
+        barInUse = New Panel()
+        lblInUseCount = New Label()
+        lblInUseUnit = New Label()
+        lblInUseTitle = New Label()
+        pnlAllComputers = New Panel()
+        barAllComputers = New Panel()
+        lblAllComputersCount = New Label()
+        lblAllComputersUnit = New Label()
+        lblAllComputersTitle = New Label()
+        cmbLaboratory = New ComboBox()
+        lblLaboratory = New Label()
+        lblDashboardTitle = New Label()
         Panel1.SuspendLayout()
         CType(PictureBox22, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox21, ComponentModel.ISupportInitialize).BeginInit()
         Panel2.SuspendLayout()
-        GroupBox2.SuspendLayout()
-        GroupBox1.SuspendLayout()
+        pnlDashboardSummary.SuspendLayout()
+        pnlCapacity.SuspendLayout()
+        pnlRetired.SuspendLayout()
+        pnlUnderRepair.SuspendLayout()
+        pnlSpare.SuspendLayout()
+        pnlInUse.SuspendLayout()
+        pnlAllComputers.SuspendLayout()
         SuspendLayout()
         ' 
         ' Panel1
@@ -67,7 +87,7 @@ Partial Class ZDashboard
         Panel1.Location = New Point(0, 0)
         Panel1.Margin = New Padding(2)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(1448, 57)
+        Panel1.Size = New Size(1438, 57)
         Panel1.TabIndex = 3
         ' 
         ' btnProfile
@@ -143,227 +163,404 @@ Partial Class ZDashboard
         ' Panel2
         ' 
         Panel2.BackColor = Color.Silver
-        Panel2.Controls.Add(GroupBox2)
-        Panel2.Controls.Add(GroupBox1)
+        Panel2.Controls.Add(pnlDashboardSummary)
         Panel2.Dock = DockStyle.Fill
         Panel2.Location = New Point(0, 57)
         Panel2.Margin = New Padding(2)
         Panel2.Name = "Panel2"
-        Panel2.Size = New Size(1448, 676)
+        Panel2.Size = New Size(1438, 676)
         Panel2.TabIndex = 4
         ' 
-        ' GroupBox2
+        ' pnlDashboardSummary
         ' 
-        GroupBox2.Controls.Add(Label13)
-        GroupBox2.Controls.Add(Label2)
-        GroupBox2.Controls.Add(Label1)
-        GroupBox2.Controls.Add(ComboBox1)
-        GroupBox2.Controls.Add(Label12)
-        GroupBox2.Controls.Add(Label11)
-        GroupBox2.Controls.Add(Label4)
-        GroupBox2.Controls.Add(Label3)
-        GroupBox2.Location = New Point(148, 303)
-        GroupBox2.Margin = New Padding(2)
-        GroupBox2.Name = "GroupBox2"
-        GroupBox2.Padding = New Padding(2)
-        GroupBox2.Size = New Size(1133, 320)
-        GroupBox2.TabIndex = 24
-        GroupBox2.TabStop = False
+        pnlDashboardSummary.BackColor = Color.Silver
+        pnlDashboardSummary.BorderStyle = BorderStyle.FixedSingle
+        pnlDashboardSummary.Controls.Add(lblDashboardStatus)
+        pnlDashboardSummary.Controls.Add(pnlCapacity)
+        pnlDashboardSummary.Controls.Add(pnlRetired)
+        pnlDashboardSummary.Controls.Add(pnlUnderRepair)
+        pnlDashboardSummary.Controls.Add(pnlSpare)
+        pnlDashboardSummary.Controls.Add(pnlInUse)
+        pnlDashboardSummary.Controls.Add(pnlAllComputers)
+        pnlDashboardSummary.Controls.Add(cmbLaboratory)
+        pnlDashboardSummary.Controls.Add(lblLaboratory)
+        pnlDashboardSummary.Controls.Add(lblDashboardTitle)
+        pnlDashboardSummary.Location = New Point(148, 28)
+        pnlDashboardSummary.Name = "pnlDashboardSummary"
+        pnlDashboardSummary.Size = New Size(1133, 535)
+        pnlDashboardSummary.TabIndex = 0
         ' 
-        ' Label13
+        ' lblDashboardStatus
         ' 
-        Label13.BackColor = Color.Transparent
-        Label13.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label13.Location = New Point(367, 261)
-        Label13.Margin = New Padding(2, 0, 2, 0)
-        Label13.Name = "Label13"
-        Label13.Size = New Size(198, 39)
-        Label13.TabIndex = 24
-        Label13.Text = "LABORATORY"
-        Label13.TextAlign = ContentAlignment.MiddleCenter
+        lblDashboardStatus.Font = New Font("Segoe UI", 10F)
+        lblDashboardStatus.ForeColor = Color.DarkRed
+        lblDashboardStatus.Location = New Point(24, 487)
+        lblDashboardStatus.Name = "lblDashboardStatus"
+        lblDashboardStatus.Size = New Size(1086, 28)
+        lblDashboardStatus.TabIndex = 9
+        lblDashboardStatus.Visible = False
         ' 
-        ' Label2
+        ' pnlCapacity
         ' 
-        Label2.BackColor = Color.White
-        Label2.Font = New Font("Segoe UI", 72F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label2.Location = New Point(851, 81)
-        Label2.Margin = New Padding(2, 0, 2, 0)
-        Label2.Name = "Label2"
-        Label2.Size = New Size(266, 159)
-        Label2.TabIndex = 23
-        Label2.Text = "#"
-        Label2.TextAlign = ContentAlignment.MiddleCenter
+        pnlCapacity.BackColor = Color.FromArgb(CByte(230), CByte(230), CByte(230))
+        pnlCapacity.Controls.Add(lblAvailableSlotsCaption)
+        pnlCapacity.Controls.Add(lblAvailableSlotsValue)
+        pnlCapacity.Controls.Add(lblTotalSlotsCaption)
+        pnlCapacity.Controls.Add(lblTotalSlotsValue)
+        pnlCapacity.Controls.Add(lblCapacityTitle)
+        pnlCapacity.Location = New Point(24, 420)
+        pnlCapacity.Name = "pnlCapacity"
+        pnlCapacity.Size = New Size(1086, 58)
+        pnlCapacity.TabIndex = 8
         ' 
-        ' Label1
+        ' lblAvailableSlotsCaption
         ' 
-        Label1.BackColor = Color.White
-        Label1.Font = New Font("Segoe UI", 72F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(287, 81)
-        Label1.Margin = New Padding(2, 0, 2, 0)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(266, 159)
-        Label1.TabIndex = 21
-        Label1.Text = "#"
-        Label1.TextAlign = ContentAlignment.MiddleCenter
+        lblAvailableSlotsCaption.Font = New Font("Segoe UI", 12F)
+        lblAvailableSlotsCaption.Location = New Point(884, 7)
+        lblAvailableSlotsCaption.Name = "lblAvailableSlotsCaption"
+        lblAvailableSlotsCaption.Size = New Size(180, 44)
+        lblAvailableSlotsCaption.TabIndex = 4
+        lblAvailableSlotsCaption.Text = "available slots"
+        lblAvailableSlotsCaption.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' ComboBox1
+        ' lblAvailableSlotsValue
         ' 
-        ComboBox1.BackColor = Color.White
-        ComboBox1.DropDownStyle = ComboBoxStyle.DropDownList
-        ComboBox1.Font = New Font("Segoe UI", 19F, FontStyle.Bold Or FontStyle.Italic)
-        ComboBox1.FormattingEnabled = True
-        ComboBox1.Items.AddRange(New Object() {"LABORATORY 1", "LABORATORY 2", "LABORATORY 3"})
-        ComboBox1.Location = New Point(569, 261)
-        ComboBox1.Margin = New Padding(2)
-        ComboBox1.Name = "ComboBox1"
-        ComboBox1.Size = New Size(217, 43)
-        ComboBox1.TabIndex = 9
+        lblAvailableSlotsValue.Font = New Font("Segoe UI", 16F, FontStyle.Bold)
+        lblAvailableSlotsValue.Location = New Point(804, 7)
+        lblAvailableSlotsValue.Name = "lblAvailableSlotsValue"
+        lblAvailableSlotsValue.Size = New Size(72, 44)
+        lblAvailableSlotsValue.TabIndex = 3
+        lblAvailableSlotsValue.Text = "0"
+        lblAvailableSlotsValue.TextAlign = ContentAlignment.MiddleRight
         ' 
-        ' Label12
+        ' lblTotalSlotsCaption
         ' 
-        Label12.BackColor = Color.White
-        Label12.Font = New Font("Segoe UI", 72F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label12.Location = New Point(581, 81)
-        Label12.Margin = New Padding(2, 0, 2, 0)
-        Label12.Name = "Label12"
-        Label12.Size = New Size(266, 159)
-        Label12.TabIndex = 22
-        Label12.Text = "PC "
-        Label12.TextAlign = ContentAlignment.MiddleCenter
+        lblTotalSlotsCaption.Font = New Font("Segoe UI", 12F)
+        lblTotalSlotsCaption.Location = New Point(635, 7)
+        lblTotalSlotsCaption.Name = "lblTotalSlotsCaption"
+        lblTotalSlotsCaption.Size = New Size(138, 44)
+        lblTotalSlotsCaption.TabIndex = 2
+        lblTotalSlotsCaption.Text = "total slots"
+        lblTotalSlotsCaption.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label11
+        ' lblTotalSlotsValue
         ' 
-        Label11.BackColor = Color.White
-        Label11.Font = New Font("Segoe UI", 72F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label11.Location = New Point(17, 81)
-        Label11.Margin = New Padding(2, 0, 2, 0)
-        Label11.Name = "Label11"
-        Label11.Size = New Size(266, 159)
-        Label11.TabIndex = 20
-        Label11.Text = "PC "
-        Label11.TextAlign = ContentAlignment.MiddleCenter
+        lblTotalSlotsValue.Font = New Font("Segoe UI", 16F, FontStyle.Bold)
+        lblTotalSlotsValue.Location = New Point(555, 7)
+        lblTotalSlotsValue.Name = "lblTotalSlotsValue"
+        lblTotalSlotsValue.Size = New Size(72, 44)
+        lblTotalSlotsValue.TabIndex = 1
+        lblTotalSlotsValue.Text = "0"
+        lblTotalSlotsValue.TextAlign = ContentAlignment.MiddleRight
         ' 
-        ' Label4
+        ' lblCapacityTitle
         ' 
-        Label4.BackColor = Color.Transparent
-        Label4.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label4.Location = New Point(661, 19)
-        Label4.Margin = New Padding(2, 0, 2, 0)
-        Label4.Name = "Label4"
-        Label4.Size = New Size(384, 61)
-        Label4.TabIndex = 12
-        Label4.Text = "COMPUTER SLOT AVAILABLE"
-        Label4.TextAlign = ContentAlignment.MiddleCenter
+        lblCapacityTitle.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
+        lblCapacityTitle.Location = New Point(16, 7)
+        lblCapacityTitle.Name = "lblCapacityTitle"
+        lblCapacityTitle.Size = New Size(400, 44)
+        lblCapacityTitle.TabIndex = 0
+        lblCapacityTitle.Text = "LABORATORY CAPACITY"
+        lblCapacityTitle.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label3
+        ' pnlRetired
         ' 
-        Label3.BackColor = Color.Transparent
-        Label3.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label3.Location = New Point(128, 19)
-        Label3.Margin = New Padding(2, 0, 2, 0)
-        Label3.Name = "Label3"
-        Label3.Size = New Size(321, 61)
-        Label3.TabIndex = 11
-        Label3.Text = "COMPUTER DEPLOYED"
-        Label3.TextAlign = ContentAlignment.MiddleCenter
+        pnlRetired.BackColor = Color.FromArgb(CByte(239), CByte(235), CByte(235))
+        pnlRetired.BorderStyle = BorderStyle.FixedSingle
+        pnlRetired.Controls.Add(barRetired)
+        pnlRetired.Controls.Add(lblRetiredCount)
+        pnlRetired.Controls.Add(lblRetiredUnit)
+        pnlRetired.Controls.Add(lblRetiredTitle)
+        pnlRetired.Location = New Point(576, 251)
+        pnlRetired.Name = "pnlRetired"
+        pnlRetired.Size = New Size(350, 146)
+        pnlRetired.TabIndex = 7
         ' 
-        ' GroupBox1
+        ' barRetired
         ' 
-        GroupBox1.BackColor = Color.Transparent
-        GroupBox1.Controls.Add(Label8)
-        GroupBox1.Controls.Add(Label10)
-        GroupBox1.Controls.Add(Label9)
-        GroupBox1.Controls.Add(Label7)
-        GroupBox1.Controls.Add(Label5)
-        GroupBox1.Controls.Add(Label6)
-        GroupBox1.Location = New Point(148, 17)
-        GroupBox1.Margin = New Padding(2)
-        GroupBox1.Name = "GroupBox1"
-        GroupBox1.Padding = New Padding(2)
-        GroupBox1.Size = New Size(1133, 282)
-        GroupBox1.TabIndex = 13
-        GroupBox1.TabStop = False
+        barRetired.BackColor = Color.FromArgb(CByte(139), CByte(89), CByte(96))
+        barRetired.Dock = DockStyle.Top
+        barRetired.Location = New Point(0, 0)
+        barRetired.Name = "barRetired"
+        barRetired.Size = New Size(348, 5)
+        barRetired.TabIndex = 0
         ' 
-        ' Label8
+        ' lblRetiredCount
         ' 
-        Label8.BackColor = Color.White
-        Label8.Font = New Font("Segoe UI", 72F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label8.Location = New Point(851, 81)
-        Label8.Margin = New Padding(2, 0, 2, 0)
-        Label8.Name = "Label8"
-        Label8.Size = New Size(266, 159)
-        Label8.TabIndex = 19
-        Label8.Text = "#"
-        Label8.TextAlign = ContentAlignment.MiddleCenter
+        lblRetiredCount.Font = New Font("Segoe UI", 42F, FontStyle.Bold)
+        lblRetiredCount.Location = New Point(17, 65)
+        lblRetiredCount.Name = "lblRetiredCount"
+        lblRetiredCount.Size = New Size(240, 67)
+        lblRetiredCount.TabIndex = 2
+        lblRetiredCount.Text = "0"
+        lblRetiredCount.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label10
+        ' lblRetiredUnit
         ' 
-        Label10.BackColor = Color.White
-        Label10.Font = New Font("Segoe UI", 72F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label10.Location = New Point(581, 81)
-        Label10.Margin = New Padding(2, 0, 2, 0)
-        Label10.Name = "Label10"
-        Label10.Size = New Size(266, 159)
-        Label10.TabIndex = 18
-        Label10.Text = "PC "
-        Label10.TextAlign = ContentAlignment.MiddleCenter
+        lblRetiredUnit.Font = New Font("Segoe UI", 12F)
+        lblRetiredUnit.Location = New Point(260, 99)
+        lblRetiredUnit.Name = "lblRetiredUnit"
+        lblRetiredUnit.Size = New Size(54, 27)
+        lblRetiredUnit.TabIndex = 3
+        lblRetiredUnit.Text = "PCs"
+        lblRetiredUnit.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label9
+        ' lblRetiredTitle
         ' 
-        Label9.BackColor = Color.White
-        Label9.Font = New Font("Segoe UI", 72F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label9.Location = New Point(287, 81)
-        Label9.Margin = New Padding(2, 0, 2, 0)
-        Label9.Name = "Label9"
-        Label9.Size = New Size(266, 159)
-        Label9.TabIndex = 17
-        Label9.Text = "#"
-        Label9.TextAlign = ContentAlignment.MiddleCenter
+        lblRetiredTitle.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic)
+        lblRetiredTitle.Location = New Point(17, 21)
+        lblRetiredTitle.Name = "lblRetiredTitle"
+        lblRetiredTitle.Size = New Size(315, 34)
+        lblRetiredTitle.TabIndex = 1
+        lblRetiredTitle.Text = "RETIRED"
+        lblRetiredTitle.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label7
+        ' pnlUnderRepair
         ' 
-        Label7.BackColor = Color.Transparent
-        Label7.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label7.Location = New Point(614, 19)
-        Label7.Margin = New Padding(2, 0, 2, 0)
-        Label7.Name = "Label7"
-        Label7.Size = New Size(469, 61)
-        Label7.TabIndex = 16
-        Label7.Text = "TOTAL COMPUTER SLOT AVAILABLE"
-        Label7.TextAlign = ContentAlignment.MiddleCenter
+        pnlUnderRepair.BackColor = Color.White
+        pnlUnderRepair.BorderStyle = BorderStyle.FixedSingle
+        pnlUnderRepair.Controls.Add(barUnderRepair)
+        pnlUnderRepair.Controls.Add(lblUnderRepairCount)
+        pnlUnderRepair.Controls.Add(lblUnderRepairUnit)
+        pnlUnderRepair.Controls.Add(lblUnderRepairTitle)
+        pnlUnderRepair.Location = New Point(208, 251)
+        pnlUnderRepair.Name = "pnlUnderRepair"
+        pnlUnderRepair.Size = New Size(350, 146)
+        pnlUnderRepair.TabIndex = 6
         ' 
-        ' Label5
+        ' barUnderRepair
         ' 
-        Label5.BackColor = Color.White
-        Label5.Font = New Font("Segoe UI", 72F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label5.Location = New Point(17, 81)
-        Label5.Margin = New Padding(2, 0, 2, 0)
-        Label5.Name = "Label5"
-        Label5.Size = New Size(266, 159)
-        Label5.TabIndex = 13
-        Label5.Text = "PC "
-        Label5.TextAlign = ContentAlignment.MiddleCenter
+        barUnderRepair.BackColor = Color.DarkGoldenrod
+        barUnderRepair.Dock = DockStyle.Top
+        barUnderRepair.Location = New Point(0, 0)
+        barUnderRepair.Name = "barUnderRepair"
+        barUnderRepair.Size = New Size(348, 5)
+        barUnderRepair.TabIndex = 0
         ' 
-        ' Label6
+        ' lblUnderRepairCount
         ' 
-        Label6.BackColor = Color.Transparent
-        Label6.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
-        Label6.Location = New Point(83, 19)
-        Label6.Margin = New Padding(2, 0, 2, 0)
-        Label6.Name = "Label6"
-        Label6.Size = New Size(401, 61)
-        Label6.TabIndex = 14
-        Label6.Text = "TOTAL COMPUTER DEPLOYED"
-        Label6.TextAlign = ContentAlignment.MiddleCenter
+        lblUnderRepairCount.Font = New Font("Segoe UI", 42F, FontStyle.Bold)
+        lblUnderRepairCount.Location = New Point(17, 65)
+        lblUnderRepairCount.Name = "lblUnderRepairCount"
+        lblUnderRepairCount.Size = New Size(240, 67)
+        lblUnderRepairCount.TabIndex = 2
+        lblUnderRepairCount.Text = "0"
+        lblUnderRepairCount.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblUnderRepairUnit
+        ' 
+        lblUnderRepairUnit.Font = New Font("Segoe UI", 12F)
+        lblUnderRepairUnit.Location = New Point(260, 99)
+        lblUnderRepairUnit.Name = "lblUnderRepairUnit"
+        lblUnderRepairUnit.Size = New Size(54, 27)
+        lblUnderRepairUnit.TabIndex = 3
+        lblUnderRepairUnit.Text = "PCs"
+        lblUnderRepairUnit.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblUnderRepairTitle
+        ' 
+        lblUnderRepairTitle.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic)
+        lblUnderRepairTitle.Location = New Point(17, 21)
+        lblUnderRepairTitle.Name = "lblUnderRepairTitle"
+        lblUnderRepairTitle.Size = New Size(315, 34)
+        lblUnderRepairTitle.TabIndex = 1
+        lblUnderRepairTitle.Text = "UNDER REPAIR"
+        lblUnderRepairTitle.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' pnlSpare
+        ' 
+        pnlSpare.BackColor = Color.White
+        pnlSpare.BorderStyle = BorderStyle.FixedSingle
+        pnlSpare.Controls.Add(barSpare)
+        pnlSpare.Controls.Add(lblSpareCount)
+        pnlSpare.Controls.Add(lblSpareUnit)
+        pnlSpare.Controls.Add(lblSpareTitle)
+        pnlSpare.Location = New Point(760, 88)
+        pnlSpare.Name = "pnlSpare"
+        pnlSpare.Size = New Size(350, 146)
+        pnlSpare.TabIndex = 5
+        ' 
+        ' barSpare
+        ' 
+        barSpare.BackColor = Color.DodgerBlue
+        barSpare.Dock = DockStyle.Top
+        barSpare.Location = New Point(0, 0)
+        barSpare.Name = "barSpare"
+        barSpare.Size = New Size(348, 5)
+        barSpare.TabIndex = 0
+        ' 
+        ' lblSpareCount
+        ' 
+        lblSpareCount.Font = New Font("Segoe UI", 42F, FontStyle.Bold)
+        lblSpareCount.Location = New Point(17, 65)
+        lblSpareCount.Name = "lblSpareCount"
+        lblSpareCount.Size = New Size(240, 67)
+        lblSpareCount.TabIndex = 2
+        lblSpareCount.Text = "0"
+        lblSpareCount.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblSpareUnit
+        ' 
+        lblSpareUnit.Font = New Font("Segoe UI", 12F)
+        lblSpareUnit.Location = New Point(260, 99)
+        lblSpareUnit.Name = "lblSpareUnit"
+        lblSpareUnit.Size = New Size(54, 27)
+        lblSpareUnit.TabIndex = 3
+        lblSpareUnit.Text = "PCs"
+        lblSpareUnit.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblSpareTitle
+        ' 
+        lblSpareTitle.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic)
+        lblSpareTitle.Location = New Point(17, 21)
+        lblSpareTitle.Name = "lblSpareTitle"
+        lblSpareTitle.Size = New Size(315, 34)
+        lblSpareTitle.TabIndex = 1
+        lblSpareTitle.Text = "SPARE"
+        lblSpareTitle.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' pnlInUse
+        ' 
+        pnlInUse.BackColor = Color.White
+        pnlInUse.BorderStyle = BorderStyle.FixedSingle
+        pnlInUse.Controls.Add(barInUse)
+        pnlInUse.Controls.Add(lblInUseCount)
+        pnlInUse.Controls.Add(lblInUseUnit)
+        pnlInUse.Controls.Add(lblInUseTitle)
+        pnlInUse.Location = New Point(392, 88)
+        pnlInUse.Name = "pnlInUse"
+        pnlInUse.Size = New Size(350, 146)
+        pnlInUse.TabIndex = 4
+        ' 
+        ' barInUse
+        ' 
+        barInUse.BackColor = Color.SeaGreen
+        barInUse.Dock = DockStyle.Top
+        barInUse.Location = New Point(0, 0)
+        barInUse.Name = "barInUse"
+        barInUse.Size = New Size(348, 5)
+        barInUse.TabIndex = 0
+        ' 
+        ' lblInUseCount
+        ' 
+        lblInUseCount.Font = New Font("Segoe UI", 42F, FontStyle.Bold)
+        lblInUseCount.Location = New Point(17, 65)
+        lblInUseCount.Name = "lblInUseCount"
+        lblInUseCount.Size = New Size(240, 67)
+        lblInUseCount.TabIndex = 2
+        lblInUseCount.Text = "0"
+        lblInUseCount.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblInUseUnit
+        ' 
+        lblInUseUnit.Font = New Font("Segoe UI", 12F)
+        lblInUseUnit.Location = New Point(260, 99)
+        lblInUseUnit.Name = "lblInUseUnit"
+        lblInUseUnit.Size = New Size(54, 27)
+        lblInUseUnit.TabIndex = 3
+        lblInUseUnit.Text = "PCs"
+        lblInUseUnit.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblInUseTitle
+        ' 
+        lblInUseTitle.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic)
+        lblInUseTitle.Location = New Point(17, 21)
+        lblInUseTitle.Name = "lblInUseTitle"
+        lblInUseTitle.Size = New Size(315, 34)
+        lblInUseTitle.TabIndex = 1
+        lblInUseTitle.Text = "IN USE"
+        lblInUseTitle.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' pnlAllComputers
+        ' 
+        pnlAllComputers.BackColor = Color.White
+        pnlAllComputers.BorderStyle = BorderStyle.FixedSingle
+        pnlAllComputers.Controls.Add(barAllComputers)
+        pnlAllComputers.Controls.Add(lblAllComputersCount)
+        pnlAllComputers.Controls.Add(lblAllComputersUnit)
+        pnlAllComputers.Controls.Add(lblAllComputersTitle)
+        pnlAllComputers.Location = New Point(24, 88)
+        pnlAllComputers.Name = "pnlAllComputers"
+        pnlAllComputers.Size = New Size(350, 146)
+        pnlAllComputers.TabIndex = 3
+        ' 
+        ' barAllComputers
+        ' 
+        barAllComputers.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
+        barAllComputers.Dock = DockStyle.Top
+        barAllComputers.Location = New Point(0, 0)
+        barAllComputers.Name = "barAllComputers"
+        barAllComputers.Size = New Size(348, 5)
+        barAllComputers.TabIndex = 0
+        ' 
+        ' lblAllComputersCount
+        ' 
+        lblAllComputersCount.Font = New Font("Segoe UI", 42F, FontStyle.Bold)
+        lblAllComputersCount.Location = New Point(17, 65)
+        lblAllComputersCount.Name = "lblAllComputersCount"
+        lblAllComputersCount.Size = New Size(240, 67)
+        lblAllComputersCount.TabIndex = 2
+        lblAllComputersCount.Text = "0"
+        lblAllComputersCount.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblAllComputersUnit
+        ' 
+        lblAllComputersUnit.Font = New Font("Segoe UI", 12F)
+        lblAllComputersUnit.Location = New Point(260, 99)
+        lblAllComputersUnit.Name = "lblAllComputersUnit"
+        lblAllComputersUnit.Size = New Size(54, 27)
+        lblAllComputersUnit.TabIndex = 3
+        lblAllComputersUnit.Text = "PCs"
+        lblAllComputersUnit.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblAllComputersTitle
+        ' 
+        lblAllComputersTitle.Font = New Font("Segoe UI", 15F, FontStyle.Bold Or FontStyle.Italic)
+        lblAllComputersTitle.Location = New Point(17, 21)
+        lblAllComputersTitle.Name = "lblAllComputersTitle"
+        lblAllComputersTitle.Size = New Size(315, 34)
+        lblAllComputersTitle.TabIndex = 1
+        lblAllComputersTitle.Text = "ALL COMPUTERS"
+        lblAllComputersTitle.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' cmbLaboratory
+        ' 
+        cmbLaboratory.BackColor = Color.White
+        cmbLaboratory.DropDownStyle = ComboBoxStyle.DropDownList
+        cmbLaboratory.Font = New Font("Segoe UI", 14F)
+        cmbLaboratory.FormattingEnabled = True
+        cmbLaboratory.Location = New Point(802, 20)
+        cmbLaboratory.Name = "cmbLaboratory"
+        cmbLaboratory.Size = New Size(300, 33)
+        cmbLaboratory.TabIndex = 2
+        ' 
+        ' lblLaboratory
+        ' 
+        lblLaboratory.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
+        lblLaboratory.Location = New Point(645, 19)
+        lblLaboratory.Name = "lblLaboratory"
+        lblLaboratory.Size = New Size(165, 38)
+        lblLaboratory.TabIndex = 1
+        lblLaboratory.Text = "LABORATORY"
+        lblLaboratory.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblDashboardTitle
+        ' 
+        lblDashboardTitle.Font = New Font("Segoe UI", 20F, FontStyle.Bold Or FontStyle.Italic)
+        lblDashboardTitle.Location = New Point(22, 14)
+        lblDashboardTitle.Name = "lblDashboardTitle"
+        lblDashboardTitle.Size = New Size(440, 54)
+        lblDashboardTitle.TabIndex = 0
+        lblDashboardTitle.Text = "COMPUTER INVENTORY SUMMARY"
+        lblDashboardTitle.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' ZDashboard
         ' 
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
-        ClientSize = New Size(1448, 733)
+        ClientSize = New Size(1438, 733)
         Controls.Add(Panel2)
         Controls.Add(Panel1)
-        FormBorderStyle = FormBorderStyle.None
         Margin = New Padding(2)
         MaximumSize = New Size(1454, 903)
         MinimumSize = New Size(1279, 687)
@@ -374,33 +571,58 @@ Partial Class ZDashboard
         CType(PictureBox22, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox21, ComponentModel.ISupportInitialize).EndInit()
         Panel2.ResumeLayout(False)
-        GroupBox2.ResumeLayout(False)
-        GroupBox1.ResumeLayout(False)
+        pnlDashboardSummary.ResumeLayout(False)
+        pnlCapacity.ResumeLayout(False)
+        pnlRetired.ResumeLayout(False)
+        pnlUnderRepair.ResumeLayout(False)
+        pnlSpare.ResumeLayout(False)
+        pnlInUse.ResumeLayout(False)
+        pnlAllComputers.ResumeLayout(False)
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents Panel1 As Panel
-    Friend WithEvents btnLogout As Button
     Friend WithEvents Panel2 As Panel
-    Friend WithEvents PictureBox22 As PictureBox
     Friend WithEvents PictureBox21 As PictureBox
-    Friend WithEvents ComboBox1 As ComboBox
-    Friend WithEvents Label3 As Label
-    Friend WithEvents GroupBox1 As GroupBox
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Label6 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label12 As Label
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label11 As Label
-    Friend WithEvents Label8 As Label
-    Friend WithEvents Label10 As Label
-    Friend WithEvents Label9 As Label
-    Friend WithEvents GroupBox2 As GroupBox
-    Friend WithEvents Label13 As Label
+    Friend WithEvents PictureBox22 As PictureBox
+    Friend WithEvents btnDashboard As Button
     Friend WithEvents btnInventory As Button
     Friend WithEvents btnProfile As Button
-    Friend WithEvents btnDashboard As Button
+    Friend WithEvents btnLogout As Button
+    Friend WithEvents pnlDashboardSummary As Panel
+    Friend WithEvents lblDashboardTitle As Label
+    Friend WithEvents lblLaboratory As Label
+    Friend WithEvents cmbLaboratory As ComboBox
+    Friend WithEvents pnlAllComputers As Panel
+    Friend WithEvents barAllComputers As Panel
+    Friend WithEvents lblAllComputersTitle As Label
+    Friend WithEvents lblAllComputersCount As Label
+    Friend WithEvents lblAllComputersUnit As Label
+    Friend WithEvents pnlInUse As Panel
+    Friend WithEvents barInUse As Panel
+    Friend WithEvents lblInUseTitle As Label
+    Friend WithEvents lblInUseCount As Label
+    Friend WithEvents lblInUseUnit As Label
+    Friend WithEvents pnlSpare As Panel
+    Friend WithEvents barSpare As Panel
+    Friend WithEvents lblSpareTitle As Label
+    Friend WithEvents lblSpareCount As Label
+    Friend WithEvents lblSpareUnit As Label
+    Friend WithEvents pnlUnderRepair As Panel
+    Friend WithEvents barUnderRepair As Panel
+    Friend WithEvents lblUnderRepairTitle As Label
+    Friend WithEvents lblUnderRepairCount As Label
+    Friend WithEvents lblUnderRepairUnit As Label
+    Friend WithEvents pnlRetired As Panel
+    Friend WithEvents barRetired As Panel
+    Friend WithEvents lblRetiredTitle As Label
+    Friend WithEvents lblRetiredCount As Label
+    Friend WithEvents lblRetiredUnit As Label
+    Friend WithEvents pnlCapacity As Panel
+    Friend WithEvents lblCapacityTitle As Label
+    Friend WithEvents lblTotalSlotsValue As Label
+    Friend WithEvents lblTotalSlotsCaption As Label
+    Friend WithEvents lblAvailableSlotsValue As Label
+    Friend WithEvents lblAvailableSlotsCaption As Label
+    Friend WithEvents lblDashboardStatus As Label
 End Class

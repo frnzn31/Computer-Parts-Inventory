@@ -20,38 +20,37 @@ Public Class ZLogIn
             Return
         End If
 
-        Dim query As String = "SELECT password FROM admin_tbl WHERE username = @username LIMIT 1"
-
         Try
-            openCon()
+            Dim authenticatedAdminId As Integer? = Nothing
+            Using connection As New MySqlConnection(DB.ConnectionString),
+                  command As New MySqlCommand(
+                      "SELECT admin_id, password FROM admin_tbl WHERE username = @username ORDER BY admin_id LIMIT 1",
+                      connection)
+                command.Parameters.Add("@username", MySqlDbType.VarChar, 100).Value = uname
+                connection.Open()
 
-            cmd = New MySqlCommand(query, con)
-            cmd.Parameters.Add("@username", MySqlDbType.VarChar).Value = txtusername.Text.Trim()
+                Using reader = command.ExecuteReader()
+                    If reader.Read() AndAlso reader.GetString("password") = pword Then
+                        authenticatedAdminId = reader.GetInt32("admin_id")
+                    End If
+                End Using
+            End Using
 
-            Dim result = cmd.ExecuteScalar()
-
-            If result Is Nothing Then
-                MessageBox.Show("Invalid Username")
-                txtpassword.Clear()
-                txtusername.Focus()
-
-            ElseIf result.ToString() = pword Then
-                ZDashboard.Show()
-                Me.Hide()
-                txtusername.Clear()
-                txtpassword.Clear()
-                Cbshowpass.Checked = False
-
-            Else
-                MessageBox.Show("Invalid Password")
+            If Not authenticatedAdminId.HasValue Then
+                MessageBox.Show("Invalid username or password.")
                 txtpassword.Clear()
                 txtpassword.Focus()
+                Return
             End If
 
+            AdminSession.CurrentAdminId = authenticatedAdminId.Value
+            ZDashboard.Show()
+            Me.Hide()
+            txtusername.Clear()
+            txtpassword.Clear()
+            Cbshowpass.Checked = False
         Catch ex As Exception
-            MessageBox.Show("Error: " & ex.Message)
-        Finally
-            closeCon()
+            MessageBox.Show("Unable to sign in. Check the database connection and try again.", "Sign In Error", MessageBoxButtons.OK, MessageBoxIcon.Error)
         End Try
     End Sub
 

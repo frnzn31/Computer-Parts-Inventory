@@ -1,105 +1,93 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
 Partial Class ZProfile
     Inherits System.Windows.Forms.Form
 
-    'Form overrides dispose to clean up the component list.
     <System.Diagnostics.DebuggerNonUserCode()> _
+    ''' Purpose: Cleans up form resources when the form closes. Windows Forms calls it automatically.
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
-            If disposing AndAlso components IsNot Nothing Then
-                components.Dispose()
-            End If
+            If disposing AndAlso components IsNot Nothing Then components.Dispose()
         Finally
             MyBase.Dispose(disposing)
         End Try
     End Sub
 
-    'Required by the Windows Form Designer
     Private components As System.ComponentModel.IContainer
 
-    'NOTE: The following procedure is required by the Windows Form Designer
-    'It can be modified using the Windows Form Designer.  
-    'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
+    ''' Purpose: Builds the form's buttons, labels, boxes, and layout. Windows Forms calls it when the form is created.
     Private Sub InitializeComponent()
+        components = New System.ComponentModel.Container()
         Panel1 = New Panel()
-        btnProfile = New Button()
+        PictureBox21 = New PictureBox()
+        PictureBox22 = New PictureBox()
         btnDashboard = New Button()
         btnInventory = New Button()
-        PictureBox22 = New PictureBox()
-        PictureBox21 = New PictureBox()
+        btnProfile = New Button()
         btnLogout = New Button()
         Panel2 = New Panel()
-        btnSave = New Button()
-        GroupBox3 = New GroupBox()
-        Label8 = New Label()
-        txtNewusername = New TextBox()
-        Label9 = New Label()
-        txtOldusername = New TextBox()
-        GroupBox2 = New GroupBox()
-        cbShowpassword2 = New CheckBox()
-        cbShowpassword1 = New CheckBox()
-        Label7 = New Label()
-        txtNewpassword = New TextBox()
-        Label6 = New Label()
-        txtOldpassword = New TextBox()
-        GroupBox1 = New GroupBox()
-        lblIDNumber = New Label()
-        lblRole = New Label()
-        Label5 = New Label()
-        txtLastname = New TextBox()
-        Label1 = New Label()
-        Label4 = New Label()
-        txtMiddlename = New TextBox()
-        txtFirstname = New TextBox()
-        Label3 = New Label()
-        Label2 = New Label()
+        lblTitle = New Label()
+        gbAdministrator = New GroupBox()
+        PictureBoxUser = New PictureBox()
+        lblNameCaption = New Label()
+        lblNameValue = New Label()
+        lblUsernameCaption = New Label()
+        lblUsernameValue = New Label()
+        lblAdminIdCaption = New Label()
+        lblAdminIdValue = New Label()
+        btnUpdateProfile = New Button()
+        btnCreateAdmin = New Button()
         Panel1.SuspendLayout()
-        CType(PictureBox22, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox21, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox22, ComponentModel.ISupportInitialize).BeginInit()
         Panel2.SuspendLayout()
-        GroupBox3.SuspendLayout()
-        GroupBox2.SuspendLayout()
-        GroupBox1.SuspendLayout()
+        gbAdministrator.SuspendLayout()
+        CType(PictureBoxUser, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
         ' Panel1
         ' 
         Panel1.BackColor = Color.FromArgb(CByte(0), CByte(0), CByte(64))
         Panel1.Controls.Add(btnProfile)
-        Panel1.Controls.Add(btnDashboard)
         Panel1.Controls.Add(btnInventory)
+        Panel1.Controls.Add(btnDashboard)
         Panel1.Controls.Add(PictureBox22)
         Panel1.Controls.Add(PictureBox21)
         Panel1.Controls.Add(btnLogout)
         Panel1.Dock = DockStyle.Top
         Panel1.Location = New Point(0, 0)
-        Panel1.Margin = New Padding(2)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(1447, 57)
-        Panel1.TabIndex = 3
+        Panel1.Size = New Size(1448, 57)
+        Panel1.TabIndex = 0
         ' 
-        ' btnProfile
+        ' PictureBox21
         ' 
-        btnProfile.BackColor = Color.LightSkyBlue
-        btnProfile.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnProfile.Location = New Point(799, 10)
-        btnProfile.Margin = New Padding(2)
-        btnProfile.Name = "btnProfile"
-        btnProfile.Size = New Size(148, 37)
-        btnProfile.TabIndex = 17
-        btnProfile.Text = "PROFILE"
-        btnProfile.UseVisualStyleBackColor = False
+        PictureBox21.Image = My.Resources.Resources._1000008604
+        PictureBox21.Location = New Point(8, 3)
+        PictureBox21.Name = "PictureBox21"
+        PictureBox21.Size = New Size(52, 50)
+        PictureBox21.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox21.TabIndex = 0
+        PictureBox21.TabStop = False
+        ' 
+        ' PictureBox22
+        ' 
+        PictureBox22.Image = My.Resources.Resources._1000008605
+        PictureBox22.Location = New Point(64, 8)
+        PictureBox22.Name = "PictureBox22"
+        PictureBox22.Size = New Size(121, 40)
+        PictureBox22.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox22.TabIndex = 1
+        PictureBox22.TabStop = False
         ' 
         ' btnDashboard
         ' 
         btnDashboard.BackColor = Color.White
         btnDashboard.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnDashboard.Location = New Point(495, 10)
-        btnDashboard.Margin = New Padding(2)
+        btnDashboard.Location = New Point(493, 10)
         btnDashboard.Name = "btnDashboard"
         btnDashboard.Size = New Size(148, 37)
-        btnDashboard.TabIndex = 16
+        btnDashboard.TabIndex = 2
         btnDashboard.Text = "DASHBOARD"
         btnDashboard.UseVisualStyleBackColor = False
         ' 
@@ -107,411 +95,220 @@ Partial Class ZProfile
         ' 
         btnInventory.BackColor = Color.White
         btnInventory.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnInventory.Location = New Point(647, 10)
-        btnInventory.Margin = New Padding(2)
+        btnInventory.Location = New Point(645, 10)
         btnInventory.Name = "btnInventory"
         btnInventory.Size = New Size(148, 37)
-        btnInventory.TabIndex = 15
+        btnInventory.TabIndex = 3
         btnInventory.Text = "INVENTORY"
         btnInventory.UseVisualStyleBackColor = False
         ' 
-        ' PictureBox22
+        ' btnProfile
         ' 
-        PictureBox22.Image = My.Resources.Resources._1000008605
-        PictureBox22.Location = New Point(64, 8)
-        PictureBox22.Margin = New Padding(2)
-        PictureBox22.Name = "PictureBox22"
-        PictureBox22.Size = New Size(121, 40)
-        PictureBox22.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox22.TabIndex = 14
-        PictureBox22.TabStop = False
-        ' 
-        ' PictureBox21
-        ' 
-        PictureBox21.Image = My.Resources.Resources._1000008604
-        PictureBox21.Location = New Point(8, 3)
-        PictureBox21.Margin = New Padding(2)
-        PictureBox21.Name = "PictureBox21"
-        PictureBox21.Size = New Size(52, 50)
-        PictureBox21.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox21.TabIndex = 13
-        PictureBox21.TabStop = False
+        btnProfile.BackColor = Color.LightSkyBlue
+        btnProfile.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
+        btnProfile.Location = New Point(797, 10)
+        btnProfile.Name = "btnProfile"
+        btnProfile.Size = New Size(148, 37)
+        btnProfile.TabIndex = 4
+        btnProfile.Text = "PROFILE"
+        btnProfile.UseVisualStyleBackColor = False
         ' 
         ' btnLogout
         ' 
         btnLogout.BackColor = Color.FromArgb(CByte(255), CByte(192), CByte(192))
         btnLogout.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         btnLogout.Location = New Point(1276, 8)
-        btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(148, 37)
-        btnLogout.TabIndex = 2
+        btnLogout.TabIndex = 5
         btnLogout.Text = "LOG OUT"
         btnLogout.UseVisualStyleBackColor = False
         ' 
         ' Panel2
         ' 
         Panel2.BackColor = Color.Silver
-        Panel2.Controls.Add(btnSave)
-        Panel2.Controls.Add(GroupBox3)
-        Panel2.Controls.Add(GroupBox2)
-        Panel2.Controls.Add(GroupBox1)
+        Panel2.Controls.Add(btnCreateAdmin)
+        Panel2.Controls.Add(btnUpdateProfile)
+        Panel2.Controls.Add(gbAdministrator)
+        Panel2.Controls.Add(lblTitle)
         Panel2.Dock = DockStyle.Fill
         Panel2.Location = New Point(0, 57)
-        Panel2.Margin = New Padding(2)
         Panel2.Name = "Panel2"
-        Panel2.Size = New Size(1447, 726)
-        Panel2.TabIndex = 4
+        Panel2.Size = New Size(1448, 676)
+        Panel2.TabIndex = 1
         ' 
-        ' btnSave
+        ' lblTitle
         ' 
-        btnSave.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
-        btnSave.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnSave.Location = New Point(605, 675)
-        btnSave.Margin = New Padding(2)
-        btnSave.Name = "btnSave"
-        btnSave.Size = New Size(170, 37)
-        btnSave.TabIndex = 18
-        btnSave.Text = "SAVE"
-        btnSave.UseVisualStyleBackColor = False
+        lblTitle.AutoSize = True
+        lblTitle.Font = New Font("Segoe UI", 24F, FontStyle.Bold Or FontStyle.Italic)
+        lblTitle.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
+        lblTitle.Location = New Point(44, 28)
+        lblTitle.Name = "lblTitle"
+        lblTitle.Size = New Size(175, 45)
+        lblTitle.TabIndex = 0
+        lblTitle.Text = "My Profile"
         ' 
-        ' GroupBox3
+        ' gbAdministrator
         ' 
-        GroupBox3.Controls.Add(Label8)
-        GroupBox3.Controls.Add(txtNewusername)
-        GroupBox3.Controls.Add(Label9)
-        GroupBox3.Controls.Add(txtOldusername)
-        GroupBox3.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
-        GroupBox3.Location = New Point(186, 353)
-        GroupBox3.Margin = New Padding(2)
-        GroupBox3.Name = "GroupBox3"
-        GroupBox3.Padding = New Padding(2)
-        GroupBox3.Size = New Size(1065, 147)
-        GroupBox3.TabIndex = 33
-        GroupBox3.TabStop = False
-        GroupBox3.Text = "USERNAME"
+        gbAdministrator.BackColor = Color.Silver
+        gbAdministrator.Controls.Add(lblAdminIdValue)
+        gbAdministrator.Controls.Add(lblAdminIdCaption)
+        gbAdministrator.Controls.Add(lblUsernameValue)
+        gbAdministrator.Controls.Add(lblUsernameCaption)
+        gbAdministrator.Controls.Add(lblNameValue)
+        gbAdministrator.Controls.Add(lblNameCaption)
+        gbAdministrator.Controls.Add(PictureBoxUser)
+        gbAdministrator.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
+        gbAdministrator.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
+        gbAdministrator.Location = New Point(44, 92)
+        gbAdministrator.Name = "gbAdministrator"
+        gbAdministrator.Padding = New Padding(20)
+        gbAdministrator.Size = New Size(940, 310)
+        gbAdministrator.TabIndex = 1
+        gbAdministrator.TabStop = False
+        gbAdministrator.Text = "Administrator"
         ' 
-        ' Label8
+        ' PictureBoxUser
         ' 
-        Label8.BackColor = Color.DodgerBlue
-        Label8.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label8.Location = New Point(189, 89)
-        Label8.Margin = New Padding(2, 0, 2, 0)
-        Label8.Name = "Label8"
-        Label8.Size = New Size(283, 41)
-        Label8.TabIndex = 30
-        Label8.Text = "NEW USERNAME"
-        Label8.TextAlign = ContentAlignment.MiddleCenter
+        PictureBoxUser.BackColor = Color.White
+        PictureBoxUser.Image = My.Resources.Resources.user
+        PictureBoxUser.Location = New Point(40, 52)
+        PictureBoxUser.Name = "PictureBoxUser"
+        PictureBoxUser.Size = New Size(210, 210)
+        PictureBoxUser.SizeMode = PictureBoxSizeMode.Zoom
+        PictureBoxUser.TabIndex = 0
+        PictureBoxUser.TabStop = False
         ' 
-        ' txtNewusername
+        ' lblNameCaption
         ' 
-        txtNewusername.Font = New Font("Segoe UI", 18F)
-        txtNewusername.Location = New Point(537, 89)
-        txtNewusername.Margin = New Padding(2)
-        txtNewusername.Multiline = True
-        txtNewusername.Name = "txtNewusername"
-        txtNewusername.Size = New Size(329, 43)
-        txtNewusername.TabIndex = 29
+        lblNameCaption.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblNameCaption.ForeColor = Color.FromArgb(CByte(51), CByte(65), CByte(85))
+        lblNameCaption.Location = New Point(320, 92)
+        lblNameCaption.Name = "lblNameCaption"
+        lblNameCaption.Size = New Size(150, 36)
+        lblNameCaption.TabIndex = 1
+        lblNameCaption.Text = "Name"
+        lblNameCaption.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label9
+        ' lblNameValue
         ' 
-        Label9.BackColor = Color.DodgerBlue
-        Label9.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label9.Location = New Point(189, 43)
-        Label9.Margin = New Padding(2, 0, 2, 0)
-        Label9.Name = "Label9"
-        Label9.Size = New Size(283, 41)
-        Label9.TabIndex = 28
-        Label9.Text = "CURRENT USERNAME"
-        Label9.TextAlign = ContentAlignment.MiddleCenter
+        lblNameValue.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
+        lblNameValue.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
+        lblNameValue.Location = New Point(475, 90)
+        lblNameValue.Name = "lblNameValue"
+        lblNameValue.Size = New Size(390, 40)
+        lblNameValue.TabIndex = 2
+        lblNameValue.Text = "N/A"
+        lblNameValue.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' txtOldusername
+        ' lblUsernameCaption
         ' 
-        txtOldusername.Font = New Font("Segoe UI", 18F)
-        txtOldusername.Location = New Point(537, 43)
-        txtOldusername.Margin = New Padding(2)
-        txtOldusername.Multiline = True
-        txtOldusername.Name = "txtOldusername"
-        txtOldusername.Size = New Size(329, 43)
-        txtOldusername.TabIndex = 27
+        lblUsernameCaption.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblUsernameCaption.ForeColor = Color.FromArgb(CByte(51), CByte(65), CByte(85))
+        lblUsernameCaption.Location = New Point(320, 162)
+        lblUsernameCaption.Name = "lblUsernameCaption"
+        lblUsernameCaption.Size = New Size(150, 36)
+        lblUsernameCaption.TabIndex = 3
+        lblUsernameCaption.Text = "Username"
+        lblUsernameCaption.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' GroupBox2
+        ' lblUsernameValue
         ' 
-        GroupBox2.Controls.Add(cbShowpassword2)
-        GroupBox2.Controls.Add(cbShowpassword1)
-        GroupBox2.Controls.Add(Label7)
-        GroupBox2.Controls.Add(txtNewpassword)
-        GroupBox2.Controls.Add(Label6)
-        GroupBox2.Controls.Add(txtOldpassword)
-        GroupBox2.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
-        GroupBox2.Location = New Point(186, 503)
-        GroupBox2.Margin = New Padding(2)
-        GroupBox2.Name = "GroupBox2"
-        GroupBox2.Padding = New Padding(2)
-        GroupBox2.Size = New Size(1065, 147)
-        GroupBox2.TabIndex = 1
-        GroupBox2.TabStop = False
-        GroupBox2.Text = "PASSWORD"
+        lblUsernameValue.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
+        lblUsernameValue.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
+        lblUsernameValue.Location = New Point(475, 160)
+        lblUsernameValue.Name = "lblUsernameValue"
+        lblUsernameValue.Size = New Size(390, 40)
+        lblUsernameValue.TabIndex = 4
+        lblUsernameValue.Text = "N/A"
+        lblUsernameValue.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' cbShowpassword2
+        ' lblAdminIdCaption
         ' 
-        cbShowpassword2.Font = New Font("Verdana", 12F)
-        cbShowpassword2.ForeColor = Color.WhiteSmoke
-        cbShowpassword2.Location = New Point(879, 99)
-        cbShowpassword2.Margin = New Padding(1)
-        cbShowpassword2.Name = "cbShowpassword2"
-        cbShowpassword2.Size = New Size(171, 22)
-        cbShowpassword2.TabIndex = 32
-        cbShowpassword2.Text = "Show password"
-        cbShowpassword2.UseVisualStyleBackColor = True
+        lblAdminIdCaption.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblAdminIdCaption.ForeColor = Color.FromArgb(CByte(51), CByte(65), CByte(85))
+        lblAdminIdCaption.Location = New Point(320, 232)
+        lblAdminIdCaption.Name = "lblAdminIdCaption"
+        lblAdminIdCaption.Size = New Size(150, 36)
+        lblAdminIdCaption.TabIndex = 5
+        lblAdminIdCaption.Text = "Admin ID:"
+        lblAdminIdCaption.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' cbShowpassword1
+        ' lblAdminIdValue
         ' 
-        cbShowpassword1.Font = New Font("Verdana", 12F)
-        cbShowpassword1.ForeColor = Color.WhiteSmoke
-        cbShowpassword1.Location = New Point(879, 54)
-        cbShowpassword1.Margin = New Padding(1)
-        cbShowpassword1.Name = "cbShowpassword1"
-        cbShowpassword1.Size = New Size(171, 22)
-        cbShowpassword1.TabIndex = 31
-        cbShowpassword1.Text = "Show password"
-        cbShowpassword1.UseVisualStyleBackColor = True
+        lblAdminIdValue.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
+        lblAdminIdValue.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
+        lblAdminIdValue.Location = New Point(475, 230)
+        lblAdminIdValue.Name = "lblAdminIdValue"
+        lblAdminIdValue.Size = New Size(390, 40)
+        lblAdminIdValue.TabIndex = 6
+        lblAdminIdValue.Text = "N/A"
+        lblAdminIdValue.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' Label7
+        ' btnUpdateProfile
         ' 
-        Label7.BackColor = Color.DodgerBlue
-        Label7.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label7.Location = New Point(189, 89)
-        Label7.Margin = New Padding(2, 0, 2, 0)
-        Label7.Name = "Label7"
-        Label7.Size = New Size(283, 41)
-        Label7.TabIndex = 30
-        Label7.Text = "NEW PASSWORD"
-        Label7.TextAlign = ContentAlignment.MiddleCenter
+        btnUpdateProfile.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
+        btnUpdateProfile.FlatStyle = FlatStyle.Flat
+        btnUpdateProfile.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        btnUpdateProfile.Location = New Point(586, 430)
+        btnUpdateProfile.Name = "btnUpdateProfile"
+        btnUpdateProfile.Size = New Size(190, 46)
+        btnUpdateProfile.TabIndex = 2
+        btnUpdateProfile.Text = "UPDATE PROFILE"
+        btnUpdateProfile.UseVisualStyleBackColor = False
         ' 
-        ' txtNewpassword
+        ' btnCreateAdmin
         ' 
-        txtNewpassword.Font = New Font("Segoe UI", 18F)
-        txtNewpassword.Location = New Point(537, 89)
-        txtNewpassword.Margin = New Padding(2)
-        txtNewpassword.Multiline = True
-        txtNewpassword.Name = "txtNewpassword"
-        txtNewpassword.Size = New Size(329, 43)
-        txtNewpassword.TabIndex = 29
-        ' 
-        ' Label6
-        ' 
-        Label6.BackColor = Color.DodgerBlue
-        Label6.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label6.Location = New Point(189, 43)
-        Label6.Margin = New Padding(2, 0, 2, 0)
-        Label6.Name = "Label6"
-        Label6.Size = New Size(283, 41)
-        Label6.TabIndex = 28
-        Label6.Text = "CURRENT PASSWORD"
-        Label6.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' txtOldpassword
-        ' 
-        txtOldpassword.Font = New Font("Segoe UI", 18F)
-        txtOldpassword.Location = New Point(537, 43)
-        txtOldpassword.Margin = New Padding(2)
-        txtOldpassword.Multiline = True
-        txtOldpassword.Name = "txtOldpassword"
-        txtOldpassword.Size = New Size(329, 43)
-        txtOldpassword.TabIndex = 27
-        ' 
-        ' GroupBox1
-        ' 
-        GroupBox1.Controls.Add(lblIDNumber)
-        GroupBox1.Controls.Add(lblRole)
-        GroupBox1.Controls.Add(Label5)
-        GroupBox1.Controls.Add(txtLastname)
-        GroupBox1.Controls.Add(Label1)
-        GroupBox1.Controls.Add(Label4)
-        GroupBox1.Controls.Add(txtMiddlename)
-        GroupBox1.Controls.Add(txtFirstname)
-        GroupBox1.Controls.Add(Label3)
-        GroupBox1.Controls.Add(Label2)
-        GroupBox1.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
-        GroupBox1.Location = New Point(186, 11)
-        GroupBox1.Margin = New Padding(2)
-        GroupBox1.Name = "GroupBox1"
-        GroupBox1.Padding = New Padding(2)
-        GroupBox1.Size = New Size(1065, 337)
-        GroupBox1.TabIndex = 0
-        GroupBox1.TabStop = False
-        GroupBox1.Text = "INFORMATION"
-        ' 
-        ' lblIDNumber
-        ' 
-        lblIDNumber.BackColor = SystemColors.Window
-        lblIDNumber.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        lblIDNumber.Location = New Point(538, 110)
-        lblIDNumber.Margin = New Padding(2, 0, 2, 0)
-        lblIDNumber.Name = "lblIDNumber"
-        lblIDNumber.Size = New Size(327, 41)
-        lblIDNumber.TabIndex = 28
-        lblIDNumber.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' lblRole
-        ' 
-        lblRole.BackColor = SystemColors.Window
-        lblRole.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        lblRole.Location = New Point(538, 65)
-        lblRole.Margin = New Padding(2, 0, 2, 0)
-        lblRole.Name = "lblRole"
-        lblRole.Size = New Size(327, 41)
-        lblRole.TabIndex = 27
-        lblRole.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label5
-        ' 
-        Label5.BackColor = Color.DodgerBlue
-        Label5.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label5.Location = New Point(196, 244)
-        Label5.Margin = New Padding(2, 0, 2, 0)
-        Label5.Name = "Label5"
-        Label5.Size = New Size(283, 41)
-        Label5.TabIndex = 26
-        Label5.Text = "LAST NAME"
-        Label5.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' txtLastname
-        ' 
-        txtLastname.Font = New Font("Segoe UI", 18F)
-        txtLastname.Location = New Point(538, 244)
-        txtLastname.Margin = New Padding(2)
-        txtLastname.Multiline = True
-        txtLastname.Name = "txtLastname"
-        txtLastname.Size = New Size(328, 42)
-        txtLastname.TabIndex = 25
-        ' 
-        ' Label1
-        ' 
-        Label1.BackColor = Color.DodgerBlue
-        Label1.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label1.Location = New Point(196, 65)
-        Label1.Margin = New Padding(2, 0, 2, 0)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(283, 41)
-        Label1.TabIndex = 17
-        Label1.Text = "ROLE"
-        Label1.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label4
-        ' 
-        Label4.BackColor = Color.DodgerBlue
-        Label4.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label4.Location = New Point(196, 199)
-        Label4.Margin = New Padding(2, 0, 2, 0)
-        Label4.Name = "Label4"
-        Label4.Size = New Size(283, 41)
-        Label4.TabIndex = 24
-        Label4.Text = "MIDDLE NAME"
-        Label4.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' txtMiddlename
-        ' 
-        txtMiddlename.Font = New Font("Segoe UI", 18F)
-        txtMiddlename.Location = New Point(538, 199)
-        txtMiddlename.Margin = New Padding(2)
-        txtMiddlename.Multiline = True
-        txtMiddlename.Name = "txtMiddlename"
-        txtMiddlename.Size = New Size(328, 42)
-        txtMiddlename.TabIndex = 23
-        ' 
-        ' txtFirstname
-        ' 
-        txtFirstname.Font = New Font("Segoe UI", 18F)
-        txtFirstname.Location = New Point(538, 155)
-        txtFirstname.Margin = New Padding(2)
-        txtFirstname.Multiline = True
-        txtFirstname.Name = "txtFirstname"
-        txtFirstname.Size = New Size(328, 42)
-        txtFirstname.TabIndex = 20
-        ' 
-        ' Label3
-        ' 
-        Label3.BackColor = Color.DodgerBlue
-        Label3.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label3.Location = New Point(196, 155)
-        Label3.Margin = New Padding(2, 0, 2, 0)
-        Label3.Name = "Label3"
-        Label3.Size = New Size(283, 41)
-        Label3.TabIndex = 22
-        Label3.Text = "FIRST NAME"
-        Label3.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label2
-        ' 
-        Label2.BackColor = Color.DodgerBlue
-        Label2.Font = New Font("Segoe UI", 13F, FontStyle.Bold Or FontStyle.Italic)
-        Label2.Location = New Point(196, 110)
-        Label2.Margin = New Padding(2, 0, 2, 0)
-        Label2.Name = "Label2"
-        Label2.Size = New Size(283, 41)
-        Label2.TabIndex = 21
-        Label2.Text = "ID NUMBER"
-        Label2.TextAlign = ContentAlignment.MiddleCenter
+        btnCreateAdmin.BackColor = Color.FromArgb(CByte(190), CByte(218), CByte(255))
+        btnCreateAdmin.FlatStyle = FlatStyle.Flat
+        btnCreateAdmin.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        btnCreateAdmin.Location = New Point(786, 430)
+        btnCreateAdmin.Name = "btnCreateAdmin"
+        btnCreateAdmin.Size = New Size(190, 46)
+        btnCreateAdmin.TabIndex = 3
+        btnCreateAdmin.Text = "CREATE ADMIN"
+        btnCreateAdmin.UseVisualStyleBackColor = False
         ' 
         ' ZProfile
         ' 
-        AutoScaleDimensions = New SizeF(96F, 96F)
-        AutoScaleMode = AutoScaleMode.Dpi
-        ClientSize = New Size(1447, 783)
+        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Silver
+        ClientSize = New Size(1448, 733)
         Controls.Add(Panel2)
         Controls.Add(Panel1)
-        FormBorderStyle = FormBorderStyle.None
-        Margin = New Padding(2)
-        MaximumSize = New Size(1454, 903)
-        MinimumSize = New Size(1279, 687)
+        FormBorderStyle = FormBorderStyle.FixedSingle
+        MaximizeBox = False
         Name = "ZProfile"
         StartPosition = FormStartPosition.CenterScreen
-        Text = "ZProfile"
+        Text = "Profile"
         Panel1.ResumeLayout(False)
-        CType(PictureBox22, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox21, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox22, ComponentModel.ISupportInitialize).EndInit()
         Panel2.ResumeLayout(False)
-        GroupBox3.ResumeLayout(False)
-        GroupBox3.PerformLayout()
-        GroupBox2.ResumeLayout(False)
-        GroupBox2.PerformLayout()
-        GroupBox1.ResumeLayout(False)
-        GroupBox1.PerformLayout()
+        Panel2.PerformLayout()
+        gbAdministrator.ResumeLayout(False)
+        CType(PictureBoxUser, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents Panel1 As Panel
-    Friend WithEvents btnLogout As Button
-    Friend WithEvents Panel2 As Panel
-    Friend WithEvents btnProfile As Button
+    Friend WithEvents PictureBox21 As PictureBox
+    Friend WithEvents PictureBox22 As PictureBox
     Friend WithEvents btnDashboard As Button
     Friend WithEvents btnInventory As Button
-    Friend WithEvents PictureBox22 As PictureBox
-    Friend WithEvents PictureBox21 As PictureBox
-    Friend WithEvents GroupBox2 As GroupBox
-    Friend WithEvents GroupBox1 As GroupBox
-    Friend WithEvents Label5 As Label
-    Friend WithEvents txtLastname As TextBox
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents txtMiddlename As TextBox
-    Friend WithEvents txtFirstname As TextBox
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label6 As Label
-    Friend WithEvents txtOldpassword As TextBox
-    Friend WithEvents Label7 As Label
-    Friend WithEvents txtNewpassword As TextBox
-    Friend WithEvents cbShowpassword2 As CheckBox
-    Friend WithEvents cbShowpassword1 As CheckBox
-    Friend WithEvents lblIDNumber As Label
-    Friend WithEvents lblRole As Label
-    Friend WithEvents GroupBox3 As GroupBox
-    Friend WithEvents Label8 As Label
-    Friend WithEvents txtNewusername As TextBox
-    Friend WithEvents Label9 As Label
-    Friend WithEvents txtOldusername As TextBox
-    Friend WithEvents btnSave As Button
+    Friend WithEvents btnProfile As Button
+    Friend WithEvents btnLogout As Button
+    Friend WithEvents Panel2 As Panel
+    Friend WithEvents lblTitle As Label
+    Friend WithEvents gbAdministrator As GroupBox
+    Friend WithEvents PictureBoxUser As PictureBox
+    Friend WithEvents lblNameCaption As Label
+    Friend WithEvents lblNameValue As Label
+    Friend WithEvents lblUsernameCaption As Label
+    Friend WithEvents lblUsernameValue As Label
+    Friend WithEvents lblAdminIdCaption As Label
+    Friend WithEvents lblAdminIdValue As Label
+    Friend WithEvents btnUpdateProfile As Button
+    Friend WithEvents btnCreateAdmin As Button
 End Class
