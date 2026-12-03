@@ -22,7 +22,7 @@ Partial Public Class ZCreateAdmin
         Dim middleName = txtMiddleName.Text.Trim()
         Dim lastName = txtLastName.Text.Trim()
         Dim username = txtUsername.Text.Trim()
-        Dim password = txtPassword.Text
+        Dim password = txtPassword.Text.Trim()
 
         If firstName = "" Then
             ShowRequired("First name is required.", txtFirstName)

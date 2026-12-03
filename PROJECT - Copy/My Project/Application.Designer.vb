@@ -20,9 +20,8 @@ Namespace My
     ' Solution Explorer), and make changes on the Application tab.
     '
     Partial Friend Class MyApplication
-        
-        <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _
-    ''' Purpose: Sets up this object when it is created. The app calls this automatically before using Application.
+
+        ''' Purpose: Sets up this object when it is created. The app calls this automatically before using Application.
         Public Sub New()
             MyBase.New(Global.Microsoft.VisualBasic.ApplicationServices.AuthenticationMode.Windows)
             Me.IsSingleInstance = false
@@ -31,15 +30,13 @@ Namespace My
             Me.ShutDownStyle = Global.Microsoft.VisualBasic.ApplicationServices.ShutdownMode.AfterMainFormCloses
             Me.HighDpiMode = HighDpiMode.DpiUnaware
         End Sub
-        
-        <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _
-    ''' Purpose: Chooses the first window the app opens. The Visual Basic app startup code calls this.
+
+        ''' Purpose: Chooses the first window the app opens. The Visual Basic app startup code calls this.
         Protected Overrides Sub OnCreateMainForm()
             Me.MainForm = Global.PROJECT.ZLogIn
         End Sub
-        
-        <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _
-    ''' Purpose: Runs startup setup for the app. The Visual Basic app framework calls this while starting.
+               _
+        ''' Purpose: Runs startup setup for the app. The Visual Basic app framework calls this while starting.
         Protected Overrides Function OnInitialize(ByVal commandLineArgs As System.Collections.ObjectModel.ReadOnlyCollection(Of String)) As Boolean
             Me.MinimumSplashScreenDisplayTime = 0
             Return MyBase.OnInitialize(commandLineArgs)

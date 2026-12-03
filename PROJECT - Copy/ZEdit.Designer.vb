@@ -3,7 +3,6 @@ Partial Class ZEdit
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
     ''' Purpose: Cleans up form resources when the form closes. Windows Forms calls it automatically.
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
@@ -21,7 +20,6 @@ Partial Class ZEdit
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
     ''' Purpose: Builds the form's buttons, labels, boxes, and layout. Windows Forms calls it when the form is created.
     Private Sub InitializeComponent()
         btnBack = New Button()

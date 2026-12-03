@@ -25,9 +25,7 @@ Public Class ZLogIn
         Try
             Dim authenticatedAdminId As Integer? = Nothing
             Using connection As New MySqlConnection(DB.ConnectionString),
-                  command As New MySqlCommand(
-                      "SELECT admin_id, password FROM admin_tbl WHERE username = @username ORDER BY admin_id LIMIT 1",
-                      connection)
+                  command As New MySqlCommand("SELECT admin_id, password FROM admin_tbl WHERE username = @username ORDER BY admin_id LIMIT 1", connection)
                 command.Parameters.Add("@username", MySqlDbType.VarChar, 100).Value = uname
                 connection.Open()
 
@@ -63,10 +61,5 @@ Public Class ZLogIn
         Else
             txtpassword.PasswordChar = "*"
         End If
-    End Sub
-
-    ''' Purpose: Runs when Panel1.Paint happens. Windows Forms calls this event handler automatically in ZLogIn.
-    Private Sub Panel1_Paint(sender As Object, e As PaintEventArgs) Handles Panel1.Paint
-
     End Sub
 End Class

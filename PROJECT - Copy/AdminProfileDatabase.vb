@@ -9,9 +9,7 @@ Public NotInheritable Class AdminProfileDatabase
     ''' Purpose: Reads one admin account from MariaDB. ZProfile and ZUpdateProfile use it to show account details.
     Public Shared Function LoadAdmin(adminId As Integer) As AdminProfileRecord
         Using connection As New MySqlConnection(DB.ConnectionString),
-              command As New MySqlCommand(
-                  "SELECT admin_id, username, first_name, middle_name, last_name FROM admin_tbl WHERE admin_id = @adminId LIMIT 1",
-                  connection)
+              command As New MySqlCommand("SELECT admin_id, username, first_name, middle_name, last_name FROM admin_tbl WHERE admin_id = @adminId LIMIT 1", connection)
             command.Parameters.Add("@adminId", MySqlDbType.Int32).Value = adminId
             connection.Open()
 
@@ -35,8 +33,7 @@ Public NotInheritable Class AdminProfileDatabase
             connection.Open()
 
             Using transaction = connection.BeginTransaction()
-                Using verifyCommand As New MySqlCommand(
-                    "SELECT password FROM admin_tbl WHERE admin_id = @adminId LIMIT 1", connection, transaction)
+                Using verifyCommand As New MySqlCommand("SELECT password FROM admin_tbl WHERE admin_id = @adminId LIMIT 1", connection, transaction)
                     verifyCommand.Parameters.Add("@adminId", MySqlDbType.Int32).Value = adminId
                     Dim storedPassword = TryCast(verifyCommand.ExecuteScalar(), String)
                     If storedPassword Is Nothing Then Return "The current admin account could not be found."
@@ -77,8 +74,7 @@ Public NotInheritable Class AdminProfileDatabase
             connection.Open()
 
             Using transaction = connection.BeginTransaction()
-                Using duplicateCommand As New MySqlCommand(
-                    "SELECT COUNT(*) FROM admin_tbl WHERE username = @username", connection, transaction)
+                Using duplicateCommand As New MySqlCommand("SELECT COUNT(*) FROM admin_tbl WHERE username = @username", connection, transaction)
                     duplicateCommand.Parameters.Add("@username", MySqlDbType.VarChar, 100).Value = username
                     If Convert.ToInt32(duplicateCommand.ExecuteScalar()) > 0 Then
                         Return "That username is already in use."
@@ -113,9 +109,7 @@ Public NotInheritable Class AdminProfileRecord
 
     Public ReadOnly Property DisplayName As String
         Get
-            If String.IsNullOrWhiteSpace(FirstName) OrElse
-               String.IsNullOrWhiteSpace(MiddleName) OrElse
-               String.IsNullOrWhiteSpace(LastName) Then Return "N/A"
+            If String.IsNullOrWhiteSpace(FirstName) OrElse String.IsNullOrWhiteSpace(MiddleName) OrElse String.IsNullOrWhiteSpace(LastName) Then Return "N/A"
 
             Return $"{FirstName.Trim()} {MiddleName.Trim()} {LastName.Trim()}"
         End Get

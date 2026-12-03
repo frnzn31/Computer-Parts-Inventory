@@ -63,19 +63,19 @@ Partial Public Class ZProfile
     ''' Purpose: Runs when btnDashboard.Click happens. Windows Forms calls this event handler automatically in ZProfile.
     Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
         ZDashboard.Show()
-        Hide()
+        Me.Hide()
     End Sub
 
     ''' Purpose: Runs when btnInventory.Click happens. Windows Forms calls this event handler automatically in ZProfile.
     Private Sub btnInventory_Click(sender As Object, e As EventArgs) Handles btnInventory.Click
         ZInventory.Show()
-        Hide()
+        Me.Hide()
     End Sub
 
     ''' Purpose: Runs when btnLogout.Click happens. Windows Forms calls this event handler automatically in ZProfile.
     Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
         AdminSession.Clear()
         ZLogIn.Show()
-        Hide()
+        Me.Hide()
     End Sub
 End Class

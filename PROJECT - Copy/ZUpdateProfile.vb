@@ -79,10 +79,6 @@ Partial Public Class ZUpdateProfile
             ShowRequired("Enter your current password to save profile changes.", txtCurrentPassword)
             Return
         End If
-        If newPassword.Length > 50 Then
-            ShowRequired("Password must be 50 characters or fewer.", txtNewPassword)
-            Return
-        End If
         If Not AdminSession.CurrentAdminId.HasValue Then
             MessageBox.Show("Please sign in again before updating a profile.", "Profile", MessageBoxButtons.OK, MessageBoxIcon.Warning)
             Close()
@@ -90,14 +86,7 @@ Partial Public Class ZUpdateProfile
         End If
 
         Try
-            Dim errorMessage = AdminProfileDatabase.UpdateAdmin(
-                AdminSession.CurrentAdminId.Value,
-                currentPassword,
-                username,
-                newPassword,
-                firstName,
-                middleName,
-                lastName)
+            Dim errorMessage = AdminProfileDatabase.UpdateAdmin(AdminSession.CurrentAdminId.Value, currentPassword, username, newPassword, firstName, middleName, lastName)
 
             If errorMessage IsNot Nothing Then
                 MessageBox.Show(errorMessage, "Profile", MessageBoxButtons.OK, MessageBoxIcon.Warning)

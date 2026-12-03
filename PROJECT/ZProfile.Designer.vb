@@ -139,7 +139,7 @@ Partial Class ZProfile
         btnCreateAdmin.BackColor = Color.FromArgb(CByte(190), CByte(218), CByte(255))
         btnCreateAdmin.FlatStyle = FlatStyle.Flat
         btnCreateAdmin.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        btnCreateAdmin.Location = New Point(786, 430)
+        btnCreateAdmin.Location = New Point(970, 501)
         btnCreateAdmin.Name = "btnCreateAdmin"
         btnCreateAdmin.Size = New Size(190, 46)
         btnCreateAdmin.TabIndex = 3
@@ -151,7 +151,7 @@ Partial Class ZProfile
         btnUpdateProfile.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
         btnUpdateProfile.FlatStyle = FlatStyle.Flat
         btnUpdateProfile.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        btnUpdateProfile.Location = New Point(586, 430)
+        btnUpdateProfile.Location = New Point(770, 501)
         btnUpdateProfile.Name = "btnUpdateProfile"
         btnUpdateProfile.Size = New Size(190, 46)
         btnUpdateProfile.TabIndex = 2
@@ -170,7 +170,7 @@ Partial Class ZProfile
         gbAdministrator.Controls.Add(PictureBoxUser)
         gbAdministrator.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
         gbAdministrator.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
-        gbAdministrator.Location = New Point(44, 92)
+        gbAdministrator.Location = New Point(228, 163)
         gbAdministrator.Name = "gbAdministrator"
         gbAdministrator.Padding = New Padding(20)
         gbAdministrator.Size = New Size(940, 310)
@@ -260,11 +260,11 @@ Partial Class ZProfile
         lblTitle.AutoSize = True
         lblTitle.Font = New Font("Segoe UI", 24F, FontStyle.Bold Or FontStyle.Italic)
         lblTitle.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
-        lblTitle.Location = New Point(44, 28)
+        lblTitle.Location = New Point(228, 99)
         lblTitle.Name = "lblTitle"
-        lblTitle.Size = New Size(174, 45)
+        lblTitle.Size = New Size(120, 45)
         lblTitle.TabIndex = 0
-        lblTitle.Text = "My Profile"
+        lblTitle.Text = "Profile"
         ' 
         ' ZProfile
         ' 

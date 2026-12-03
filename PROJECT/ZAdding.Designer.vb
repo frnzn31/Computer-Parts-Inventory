@@ -102,6 +102,8 @@ Partial Class ZAdding
         Label21 = New Label()
         lblDateValidation = New Label()
         dtMaintenance = New DateTimePicker()
+        lblChangeLaboratory = New Label()
+        cbChangeLaboratory = New ComboBox()
         dtWarranty = New DateTimePicker()
         dtPurchase = New DateTimePicker()
         lblMaintenanceDateCaption = New Label()
@@ -1093,6 +1095,8 @@ Partial Class ZAdding
         GroupBox4.Controls.Add(Label21)
         GroupBox4.Controls.Add(lblDateValidation)
         GroupBox4.Controls.Add(dtMaintenance)
+        GroupBox4.Controls.Add(lblChangeLaboratory)
+        GroupBox4.Controls.Add(cbChangeLaboratory)
         GroupBox4.Controls.Add(dtWarranty)
         GroupBox4.Controls.Add(dtPurchase)
         GroupBox4.Controls.Add(lblMaintenanceDateCaption)
@@ -1106,7 +1110,7 @@ Partial Class ZAdding
         GroupBox4.Margin = New Padding(2)
         GroupBox4.Name = "GroupBox4"
         GroupBox4.Padding = New Padding(2)
-        GroupBox4.Size = New Size(465, 439)
+        GroupBox4.Size = New Size(465, 474)
         GroupBox4.TabIndex = 55
         GroupBox4.TabStop = False
         GroupBox4.Text = "LIFECYCLE INFORMATION"
@@ -1115,7 +1119,7 @@ Partial Class ZAdding
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 9.75F, FontStyle.Italic, GraphicsUnit.Point, CByte(0))
-        Label21.Location = New Point(78, 379)
+        Label21.Location = New Point(78, 447)
         Label21.Name = "Label21"
         Label21.Size = New Size(321, 17)
         Label21.TabIndex = 65
@@ -1142,6 +1146,26 @@ Partial Class ZAdding
         dtMaintenance.Size = New Size(320, 25)
         dtMaintenance.TabIndex = 63
         ' 
+        ' lblChangeLaboratory
+        '
+        lblChangeLaboratory.AutoSize = True
+        lblChangeLaboratory.Font = New Font("Segoe UI", 12F, FontStyle.Bold Or FontStyle.Italic)
+        lblChangeLaboratory.Location = New Point(40, 378)
+        lblChangeLaboratory.Name = "lblChangeLaboratory"
+        lblChangeLaboratory.Size = New Size(177, 21)
+        lblChangeLaboratory.TabIndex = 66
+        lblChangeLaboratory.Text = "CHANGE LABORATORIES"
+        '
+        ' cbChangeLaboratory
+        '
+        cbChangeLaboratory.DropDownStyle = ComboBoxStyle.DropDownList
+        cbChangeLaboratory.Font = New Font("Segoe UI", 10F, FontStyle.Bold Or FontStyle.Italic)
+        cbChangeLaboratory.FormattingEnabled = True
+        cbChangeLaboratory.Location = New Point(78, 407)
+        cbChangeLaboratory.Name = "cbChangeLaboratory"
+        cbChangeLaboratory.Size = New Size(320, 25)
+        cbChangeLaboratory.TabIndex = 67
+        '
         ' dtWarranty
         ' 
         dtWarranty.Checked = False
@@ -1470,6 +1494,8 @@ Partial Class ZAdding
     Friend WithEvents lblWarrantyDateCaption As Label
     Friend WithEvents lblMaintenanceDateCaption As Label
     Friend WithEvents lblDateValidation As Label
+    Friend WithEvents lblChangeLaboratory As Label
+    Friend WithEvents cbChangeLaboratory As ComboBox
     Friend WithEvents txtStorage1 As TextBox
     Friend WithEvents Label8 As Label
     Friend WithEvents Label11 As Label

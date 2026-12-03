@@ -113,6 +113,8 @@ Public Class ZAdding
             If selectedLab IsNot Nothing Then labCaption = $"Laboratory #{selectedLab.LabNumber}"
         Catch
         End Try
+        Dim destinationLab = TryCast(cbChangeLaboratory.SelectedItem, InventoryLaboratory)
+        If destinationLab IsNot Nothing Then labCaption = $"Laboratory #{destinationLab.LabNumber}"
         lblReviewIdentifier.Text = $"{labCaption}  ·  Computer # will be assigned automatically when saved"
         txtReviewSystem.Text = $"Motherboard: {ReviewValue(txtMotherboard.Text)}{Environment.NewLine}CPU: {ReviewValue(txtCPU.Text)}{Environment.NewLine}GPU: {ReviewValue(txtGPU.Text)}{Environment.NewLine}PSU: {ReviewValue(txtPSU.Text)}{Environment.NewLine}Chassis: {ReviewValue(txtChassis.Text)}"
         txtReviewPeripherals.Text = $"Monitor: {ReviewValue(txtMonitor.Text)}{Environment.NewLine}Keyboard: {ReviewValue(txtKeyboard.Text)}{Environment.NewLine}Mouse: {ReviewValue(txtMouse.Text)}"
@@ -133,7 +135,8 @@ Public Class ZAdding
             If storageDescriptions(i).Text <> "" OrElse storageCapacities(i).Text <> "" Then storageSummary.AppendLine($"Drive {i + 1}: {ReviewValue(storageDescriptions(i).Text)}  ·  {ReviewValue(storageTypes(i).Text)}  ·  {ReviewValue(storageCapacities(i).Text)}  ·  {ReviewValue(storageQuantities(i).Text)}")
         Next
         txtReviewRamStorage.Text = $"RAM{Environment.NewLine}{ramSummary}Storage{Environment.NewLine}{storageSummary}"
-        txtReviewLifecycle.Text = $"Status: {ReviewValue(cbLifecycleStatus.Text)}{Environment.NewLine}Purchase date: {ReviewDate(dtPurchase)}{Environment.NewLine}Warranty end date: {ReviewDate(dtWarranty)}{Environment.NewLine}Last maintenance: {ReviewDate(dtMaintenance)}"
+        Dim destinationLabText = If(destinationLab Is Nothing, "Not selected", $"Laboratory #{destinationLab.LabNumber}")
+        txtReviewLifecycle.Text = $"Status: {ReviewValue(cbLifecycleStatus.Text)}{Environment.NewLine}Purchase date: {ReviewDate(dtPurchase)}{Environment.NewLine}Warranty end date: {ReviewDate(dtWarranty)}{Environment.NewLine}Last maintenance: {ReviewDate(dtMaintenance)}{Environment.NewLine}Change laboratories: {destinationLabText}"
     End Sub
 
     Private Shared Function ReviewValue(value As String) As String
@@ -148,7 +151,17 @@ Public Class ZAdding
         AddHandler dtPurchase.ValueChanged, AddressOf ValidateLifecycleDates
         AddHandler dtWarranty.ValueChanged, AddressOf ValidateLifecycleDates
         cbLifecycleStatus.SelectedItem = "In Use"
+        Dim laboratories = InventoryDatabase.LoadLaboratories()
+        cbChangeLaboratory.DisplayMember = NameOf(InventoryLaboratory.DisplayName)
+        cbChangeLaboratory.ValueMember = NameOf(InventoryLaboratory.LaboratoryId)
+        cbChangeLaboratory.DataSource = laboratories
+        If laboratories.Any(Function(lab) lab.LaboratoryId = LaboratoryId) Then cbChangeLaboratory.SelectedValue = LaboratoryId
     End Sub
+
+    Private Function SelectedLaboratoryId() As Integer?
+        If cbChangeLaboratory.SelectedValue Is Nothing OrElse Not TypeOf cbChangeLaboratory.SelectedValue Is Integer Then Return Nothing
+        Return CInt(cbChangeLaboratory.SelectedValue)
+    End Function
 
     Private Function LifecycleStatusValid() As Boolean
         If cbLifecycleStatus.SelectedIndex >= 0 AndAlso
@@ -262,6 +275,12 @@ Public Class ZAdding
 
     Private Sub btnCreate_Click(sender As Object, e As EventArgs) Handles btnCreate.Click
         If Not LifecycleStatusValid() OrElse Not LifecycleDatesValid() Then Return
+        Dim destinationLaboratoryId As Integer? = Me.SelectedLaboratoryId()
+        If Not destinationLaboratoryId.HasValue Then
+            MessageBox.Show("Select a laboratory before saving this computer.", "Laboratory required", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            cbChangeLaboratory.Focus()
+            Return
+        End If
         For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse}
             If String.IsNullOrWhiteSpace(field.Text) Then
                 MessageBox.Show("Complete every System Unit and Peripheral field before saving.", "Missing required information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
@@ -292,14 +311,14 @@ Public Class ZAdding
                 connection.Open()
                 Using transaction = connection.BeginTransaction()
                     Using labCommand As New MySqlCommand("SELECT lab_number FROM laboratory_tbl WHERE laboratory_id = @laboratory_id", connection, transaction)
-                        labCommand.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = LaboratoryId
+                        labCommand.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = destinationLaboratoryId.Value
                         Dim labResult = labCommand.ExecuteScalar()
                         If labResult Is Nothing OrElse labResult Is DBNull.Value Then Throw New InvalidOperationException("The selected laboratory no longer exists.")
                         labNumber = Convert.ToInt32(labResult)
                     End Using
                     Dim usedNumbers As New HashSet(Of Integer)
                     Using command As New MySqlCommand("SELECT pc_number FROM inventory_tbl WHERE laboratory_id = @laboratory_id FOR UPDATE", connection, transaction)
-                        command.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = LaboratoryId
+                        command.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = destinationLaboratoryId.Value
                         Using reader = command.ExecuteReader()
                             While reader.Read()
                                 usedNumbers.Add(Convert.ToInt32(reader("pc_number")))
@@ -317,7 +336,7 @@ Public Class ZAdding
                     Dim inventoryId As Integer
                     Dim sql = "INSERT INTO inventory_tbl (laboratory_id, pc_number, status, purchase_date, warranty_end_date, last_maintenance_date, motherboard, cpu, gpu, psu, chassis, monitor, keyboard, mouse) VALUES (@lab, @pc, @status, @purchase_date, @warranty_end_date, @last_maintenance_date, @motherboard, @cpu, @gpu, @psu, @chassis, @monitor, @keyboard, @mouse)"
                     Using command As New MySqlCommand(sql, connection, transaction)
-                        command.Parameters.Add("@lab", MySqlDbType.UInt32).Value = LaboratoryId
+                        command.Parameters.Add("@lab", MySqlDbType.UInt32).Value = destinationLaboratoryId.Value
                         command.Parameters.Add("@pc", MySqlDbType.UByte).Value = pcNumber
                         command.Parameters.Add("@status", MySqlDbType.Enum).Value = cbLifecycleStatus.Text
                         command.Parameters.Add("@purchase_date", MySqlDbType.Date).Value = NullableDate(dtPurchase)
@@ -466,6 +485,7 @@ Public Class ZAdding
             choice.SelectedIndex = -1
             choice.Text = ""
         Next
+        If cbChangeLaboratory.DataSource IsNot Nothing Then cbChangeLaboratory.SelectedValue = LaboratoryId
         cbLifecycleStatus.SelectedItem = "In Use"
         dtPurchase.Checked = False
         dtWarranty.Checked = False
@@ -482,9 +502,5 @@ Public Class ZAdding
         tabReview.Enabled = False
         tabMain.Invalidate()
         UpdateWizardNavigation()
-    End Sub
-
-    Private Sub txtRAM1_TextChanged(sender As Object, e As EventArgs) Handles txtRAM1.TextChanged
-
     End Sub
 End Class

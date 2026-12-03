@@ -2,7 +2,6 @@
 Partial Class ZView
     Inherits System.Windows.Forms.Form
 
-    <System.Diagnostics.DebuggerNonUserCode()> _
     ''' Purpose: Cleans up form resources when the form closes. Windows Forms calls it automatically.
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
@@ -14,7 +13,6 @@ Partial Class ZView
 
     Private components As System.ComponentModel.IContainer
 
-    <System.Diagnostics.DebuggerStepThrough()> _
     ''' Purpose: Builds the form's buttons, labels, boxes, and layout. Windows Forms calls it when the form is created.
     Private Sub InitializeComponent()
         btnBack = New Button()

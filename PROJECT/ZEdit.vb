@@ -107,7 +107,9 @@ Public Class ZEdit
             If storageDescriptions(i).Text <> "" OrElse storageCapacities(i).Text <> "" Then storageSummary.AppendLine($"Drive {i + 1}: {ReviewValue(storageDescriptions(i).Text)}  ·  {ReviewValue(storageTypes(i).Text)}  ·  {ReviewValue(storageCapacities(i).Text)}  ·  {ReviewValue(storageQuantities(i).Text)}")
         Next
         txtReviewRamStorage.Text = $"RAM{Environment.NewLine}{ramSummary}Storage{Environment.NewLine}{storageSummary}"
-        txtReviewLifecycle.Text = $"Status: {ReviewValue(cbLifecycleStatus.Text)}{Environment.NewLine}Purchase date: {ReviewDate(dtPurchase)}{Environment.NewLine}Warranty end date: {ReviewDate(dtWarranty)}{Environment.NewLine}Last maintenance: {ReviewDate(dtMaintenance)}"
+        Dim destinationLab = TryCast(cbChangeLaboratory.SelectedItem, InventoryLaboratory)
+        Dim destinationLabText = If(destinationLab Is Nothing, "Not selected", $"Laboratory #{destinationLab.LabNumber}")
+        txtReviewLifecycle.Text = $"Status: {ReviewValue(cbLifecycleStatus.Text)}{Environment.NewLine}Purchase date: {ReviewDate(dtPurchase)}{Environment.NewLine}Warranty end date: {ReviewDate(dtWarranty)}{Environment.NewLine}Last maintenance: {ReviewDate(dtMaintenance)}{Environment.NewLine}Change laboratories: {destinationLabText}"
     End Sub
 
     Private Shared Function ReviewValue(value As String) As String
@@ -131,6 +133,11 @@ Public Class ZEdit
         SetPickerDate(dtPurchase, record.PurchaseDate)
         SetPickerDate(dtWarranty, record.WarrantyEndDate)
         SetPickerDate(dtMaintenance, record.LastMaintenanceDate)
+        Dim laboratories = InventoryDatabase.LoadLaboratories()
+        cbChangeLaboratory.DisplayMember = NameOf(InventoryLaboratory.DisplayName)
+        cbChangeLaboratory.ValueMember = NameOf(InventoryLaboratory.LaboratoryId)
+        cbChangeLaboratory.DataSource = laboratories
+        If laboratories.Any(Function(lab) lab.LaboratoryId = record.LaboratoryId) Then cbChangeLaboratory.SelectedValue = record.LaboratoryId
         Dim ramDescriptions As TextBox() = {txtRAM1, txtRAM2, txtRAM3, txtRAM4}
         Dim ramTypes As ComboBox() = {cbRamType1, cbRamType2, cbRamType3, cbRamType4}
         Dim ramCapacities As ComboBox() = {ComboBox10, ComboBox7, ComboBox6, ComboBox2}
@@ -159,6 +166,11 @@ Public Class ZEdit
         AddHandler dtPurchase.ValueChanged, AddressOf ValidateLifecycleDates
         AddHandler dtWarranty.ValueChanged, AddressOf ValidateLifecycleDates
     End Sub
+
+    Private Function SelectedLaboratoryId() As Integer?
+        If cbChangeLaboratory.SelectedValue Is Nothing OrElse Not TypeOf cbChangeLaboratory.SelectedValue Is Integer Then Return Nothing
+        Return CInt(cbChangeLaboratory.SelectedValue)
+    End Function
 
     Private Shared Sub SetPickerDate(picker As DateTimePicker, value As DateTime?)
         picker.Checked = value.HasValue
@@ -264,6 +276,12 @@ Public Class ZEdit
 
     Private Sub btnSave_Click(sender As Object, e As EventArgs) Handles btnSave.Click
         If Not LifecycleStatusValid() OrElse Not LifecycleDatesValid() Then Return
+        Dim destinationLaboratoryId As Integer? = Me.SelectedLaboratoryId()
+        If Not destinationLaboratoryId.HasValue Then
+            MessageBox.Show("Select a laboratory before saving this computer.", "Laboratory required", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            cbChangeLaboratory.Focus()
+            Return
+        End If
         For Each field As TextBox In {txtMotherboard, txtCPU, txtGPU, txtPSU, txtChassis, txtMonitor, txtKeyboard, txtMouse}
             If String.IsNullOrWhiteSpace(field.Text) Then
                 MessageBox.Show("Complete every System Unit and Peripheral field before saving.", "Missing required information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
@@ -300,7 +318,7 @@ Public Class ZEdit
             MessageBox.Show("This computer no longer exists. The changes were not saved.", "Computer not found", MessageBoxButtons.OK, MessageBoxIcon.Warning)
             Return
         End If
-        If FormMatchesRecord(original, ramRows, storageRows) Then
+        If FormMatchesRecord(original, ramRows, storageRows, destinationLaboratoryId.Value) Then
             MessageBox.Show("No changes have been made to this computer.", "No changes", MessageBoxButtons.OK, MessageBoxIcon.Information)
             Return
         End If
@@ -309,8 +327,20 @@ Public Class ZEdit
             Using connection As New MySqlConnection(InventoryDatabase.ConnectionString)
                 connection.Open()
                 Using transaction = connection.BeginTransaction()
-                    Dim sql = "UPDATE inventory_tbl SET status=@status, purchase_date=@purchase_date, warranty_end_date=@warranty_end_date, last_maintenance_date=@last_maintenance_date, motherboard=@motherboard, cpu=@cpu, gpu=@gpu, psu=@psu, chassis=@chassis, monitor=@monitor, keyboard=@keyboard, mouse=@mouse WHERE inventory_id=@inventory_id"
+                    If destinationLaboratoryId.Value <> original.LaboratoryId Then
+                        Using countCommand As New MySqlCommand("SELECT COUNT(*) FROM inventory_tbl WHERE laboratory_id=@laboratory_id FOR UPDATE", connection, transaction)
+                            countCommand.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = destinationLaboratoryId.Value
+                            If Convert.ToInt32(countCommand.ExecuteScalar()) >= 25 Then Throw New InvalidOperationException("The selected laboratory already has the maximum of 25 PCs.")
+                        End Using
+                        Using duplicateCommand As New MySqlCommand("SELECT COUNT(*) FROM inventory_tbl WHERE laboratory_id=@laboratory_id AND pc_number=@pc_number", connection, transaction)
+                            duplicateCommand.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = destinationLaboratoryId.Value
+                            duplicateCommand.Parameters.Add("@pc_number", MySqlDbType.UByte).Value = original.PcNumber
+                            If Convert.ToInt32(duplicateCommand.ExecuteScalar()) > 0 Then Throw New InvalidOperationException($"Computer #{original.PcNumber} already exists in the selected laboratory. Choose another laboratory.")
+                        End Using
+                    End If
+                    Dim sql = "UPDATE inventory_tbl SET laboratory_id=@laboratory_id, status=@status, purchase_date=@purchase_date, warranty_end_date=@warranty_end_date, last_maintenance_date=@last_maintenance_date, motherboard=@motherboard, cpu=@cpu, gpu=@gpu, psu=@psu, chassis=@chassis, monitor=@monitor, keyboard=@keyboard, mouse=@mouse WHERE inventory_id=@inventory_id"
                     Using command As New MySqlCommand(sql, connection, transaction)
+                        command.Parameters.Add("@laboratory_id", MySqlDbType.UInt32).Value = destinationLaboratoryId.Value
                         command.Parameters.Add("@status", MySqlDbType.Enum).Value = cbLifecycleStatus.Text
                         command.Parameters.Add("@purchase_date", MySqlDbType.Date).Value = NullableDate(dtPurchase)
                         command.Parameters.Add("@warranty_end_date", MySqlDbType.Date).Value = NullableDate(dtWarranty)
@@ -369,7 +399,7 @@ Public Class ZEdit
         End Try
     End Sub
 
-    Private Function FormMatchesRecord(record As InventoryComputer, ramRows As List(Of InventoryRamRow), storageRows As List(Of InventoryStorageRow)) As Boolean
+    Private Function FormMatchesRecord(record As InventoryComputer, ramRows As List(Of InventoryRamRow), storageRows As List(Of InventoryStorageRow), laboratoryId As Integer) As Boolean
         If Not SameText(record.Motherboard, txtMotherboard.Text) OrElse
            Not SameText(record.Cpu, txtCPU.Text) OrElse
            Not SameText(record.Gpu, txtGPU.Text) OrElse
@@ -378,6 +408,7 @@ Public Class ZEdit
            Not SameText(record.Monitor, txtMonitor.Text) OrElse
            Not SameText(record.Keyboard, txtKeyboard.Text) OrElse
            Not SameText(record.Mouse, txtMouse.Text) OrElse
+           record.LaboratoryId <> laboratoryId OrElse
            Not SameText(record.Status, cbLifecycleStatus.Text) OrElse
            Not SameNullableDate(record.PurchaseDate, dtPurchase) OrElse
            Not SameNullableDate(record.WarrantyEndDate, dtWarranty) OrElse
@@ -521,6 +552,7 @@ Public Class ZEdit
             choice.SelectedIndex = -1
             choice.Text = ""
         Next
+        If currentRecord IsNot Nothing AndAlso cbChangeLaboratory.DataSource IsNot Nothing Then cbChangeLaboratory.SelectedValue = currentRecord.LaboratoryId
         cbLifecycleStatus.SelectedItem = "In Use"
         dtPurchase.Checked = False
         dtWarranty.Checked = False
