@@ -1364,6 +1364,7 @@ Partial Class ZEdit
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
         ClientSize = New Size(1513, 784)
+        MaximizeBox = False
         Controls.Add(Panel2)
         FormBorderStyle = FormBorderStyle.None
         Margin = New Padding(2)

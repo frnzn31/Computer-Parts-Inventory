@@ -559,6 +559,8 @@ Partial Class ZDashboard
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
         ClientSize = New Size(1438, 733)
+        MaximizeBox = False
+FormBorderStyle = FormBorderStyle.FixedSingle
         Controls.Add(Panel2)
         Controls.Add(Panel1)
         Margin = New Padding(2)

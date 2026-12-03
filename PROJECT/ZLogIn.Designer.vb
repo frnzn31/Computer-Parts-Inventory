@@ -1,4 +1,4 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class ZLogIn
     Inherits System.Windows.Forms.Form
 
@@ -132,6 +132,7 @@ Partial Class ZLogIn
         AutoSizeMode = AutoSizeMode.GrowAndShrink
         BackColor = Color.Silver
         ClientSize = New Size(877, 546)
+        MaximizeBox = False
         Controls.Add(Panel1)
         Controls.Add(Cbshowpass)
         Controls.Add(PictureBox2)
