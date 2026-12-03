@@ -15,29 +15,28 @@ Partial Class ZProfile
 
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        components = New System.ComponentModel.Container()
         Panel1 = New Panel()
-        PictureBox21 = New PictureBox()
-        PictureBox22 = New PictureBox()
-        btnDashboard = New Button()
-        btnInventory = New Button()
         btnProfile = New Button()
+        btnInventory = New Button()
+        btnDashboard = New Button()
+        PictureBox22 = New PictureBox()
+        PictureBox21 = New PictureBox()
         btnLogout = New Button()
         Panel2 = New Panel()
-        lblTitle = New Label()
-        gbAdministrator = New GroupBox()
-        PictureBoxUser = New PictureBox()
-        lblNameCaption = New Label()
-        lblNameValue = New Label()
-        lblUsernameCaption = New Label()
-        lblUsernameValue = New Label()
-        lblAdminIdCaption = New Label()
-        lblAdminIdValue = New Label()
-        btnUpdateProfile = New Button()
         btnCreateAdmin = New Button()
+        btnUpdateProfile = New Button()
+        gbAdministrator = New GroupBox()
+        lblAdminIdValue = New Label()
+        lblAdminIdCaption = New Label()
+        lblUsernameValue = New Label()
+        lblUsernameCaption = New Label()
+        lblNameValue = New Label()
+        lblNameCaption = New Label()
+        PictureBoxUser = New PictureBox()
+        lblTitle = New Label()
         Panel1.SuspendLayout()
-        CType(PictureBox21, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox22, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox21, ComponentModel.ISupportInitialize).BeginInit()
         Panel2.SuspendLayout()
         gbAdministrator.SuspendLayout()
         CType(PictureBoxUser, ComponentModel.ISupportInitialize).BeginInit()
@@ -58,36 +57,16 @@ Partial Class ZProfile
         Panel1.Size = New Size(1448, 57)
         Panel1.TabIndex = 0
         ' 
-        ' PictureBox21
+        ' btnProfile
         ' 
-        PictureBox21.Image = My.Resources.Resources._1000008604
-        PictureBox21.Location = New Point(8, 3)
-        PictureBox21.Name = "PictureBox21"
-        PictureBox21.Size = New Size(52, 50)
-        PictureBox21.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox21.TabIndex = 0
-        PictureBox21.TabStop = False
-        ' 
-        ' PictureBox22
-        ' 
-        PictureBox22.Image = My.Resources.Resources._1000008605
-        PictureBox22.Location = New Point(64, 8)
-        PictureBox22.Name = "PictureBox22"
-        PictureBox22.Size = New Size(121, 40)
-        PictureBox22.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox22.TabIndex = 1
-        PictureBox22.TabStop = False
-        ' 
-        ' btnDashboard
-        ' 
-        btnDashboard.BackColor = Color.White
-        btnDashboard.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnDashboard.Location = New Point(493, 10)
-        btnDashboard.Name = "btnDashboard"
-        btnDashboard.Size = New Size(148, 37)
-        btnDashboard.TabIndex = 2
-        btnDashboard.Text = "DASHBOARD"
-        btnDashboard.UseVisualStyleBackColor = False
+        btnProfile.BackColor = Color.LightSkyBlue
+        btnProfile.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
+        btnProfile.Location = New Point(797, 10)
+        btnProfile.Name = "btnProfile"
+        btnProfile.Size = New Size(148, 37)
+        btnProfile.TabIndex = 4
+        btnProfile.Text = "PROFILE"
+        btnProfile.UseVisualStyleBackColor = False
         ' 
         ' btnInventory
         ' 
@@ -100,16 +79,36 @@ Partial Class ZProfile
         btnInventory.Text = "INVENTORY"
         btnInventory.UseVisualStyleBackColor = False
         ' 
-        ' btnProfile
+        ' btnDashboard
         ' 
-        btnProfile.BackColor = Color.LightSkyBlue
-        btnProfile.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
-        btnProfile.Location = New Point(797, 10)
-        btnProfile.Name = "btnProfile"
-        btnProfile.Size = New Size(148, 37)
-        btnProfile.TabIndex = 4
-        btnProfile.Text = "PROFILE"
-        btnProfile.UseVisualStyleBackColor = False
+        btnDashboard.BackColor = Color.White
+        btnDashboard.Font = New Font("Segoe UI", 14F, FontStyle.Bold Or FontStyle.Italic)
+        btnDashboard.Location = New Point(493, 10)
+        btnDashboard.Name = "btnDashboard"
+        btnDashboard.Size = New Size(148, 37)
+        btnDashboard.TabIndex = 2
+        btnDashboard.Text = "DASHBOARD"
+        btnDashboard.UseVisualStyleBackColor = False
+        ' 
+        ' PictureBox22
+        ' 
+        PictureBox22.Image = My.Resources.Resources._1000008605
+        PictureBox22.Location = New Point(64, 8)
+        PictureBox22.Name = "PictureBox22"
+        PictureBox22.Size = New Size(121, 40)
+        PictureBox22.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox22.TabIndex = 1
+        PictureBox22.TabStop = False
+        ' 
+        ' PictureBox21
+        ' 
+        PictureBox21.Image = My.Resources.Resources._1000008604
+        PictureBox21.Location = New Point(8, 3)
+        PictureBox21.Name = "PictureBox21"
+        PictureBox21.Size = New Size(52, 50)
+        PictureBox21.SizeMode = PictureBoxSizeMode.StretchImage
+        PictureBox21.TabIndex = 0
+        PictureBox21.TabStop = False
         ' 
         ' btnLogout
         ' 
@@ -135,16 +134,29 @@ Partial Class ZProfile
         Panel2.Size = New Size(1448, 676)
         Panel2.TabIndex = 1
         ' 
-        ' lblTitle
+        ' btnCreateAdmin
         ' 
-        lblTitle.AutoSize = True
-        lblTitle.Font = New Font("Segoe UI", 24F, FontStyle.Bold Or FontStyle.Italic)
-        lblTitle.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
-        lblTitle.Location = New Point(44, 28)
-        lblTitle.Name = "lblTitle"
-        lblTitle.Size = New Size(175, 45)
-        lblTitle.TabIndex = 0
-        lblTitle.Text = "My Profile"
+        btnCreateAdmin.BackColor = Color.FromArgb(CByte(190), CByte(218), CByte(255))
+        btnCreateAdmin.FlatStyle = FlatStyle.Flat
+        btnCreateAdmin.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        btnCreateAdmin.Location = New Point(786, 430)
+        btnCreateAdmin.Name = "btnCreateAdmin"
+        btnCreateAdmin.Size = New Size(190, 46)
+        btnCreateAdmin.TabIndex = 3
+        btnCreateAdmin.Text = "CREATE ADMIN"
+        btnCreateAdmin.UseVisualStyleBackColor = False
+        ' 
+        ' btnUpdateProfile
+        ' 
+        btnUpdateProfile.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
+        btnUpdateProfile.FlatStyle = FlatStyle.Flat
+        btnUpdateProfile.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
+        btnUpdateProfile.Location = New Point(586, 430)
+        btnUpdateProfile.Name = "btnUpdateProfile"
+        btnUpdateProfile.Size = New Size(190, 46)
+        btnUpdateProfile.TabIndex = 2
+        btnUpdateProfile.Text = "UPDATE PROFILE"
+        btnUpdateProfile.UseVisualStyleBackColor = False
         ' 
         ' gbAdministrator
         ' 
@@ -166,60 +178,16 @@ Partial Class ZProfile
         gbAdministrator.TabStop = False
         gbAdministrator.Text = "Administrator"
         ' 
-        ' PictureBoxUser
+        ' lblAdminIdValue
         ' 
-        PictureBoxUser.BackColor = Color.White
-        PictureBoxUser.Image = My.Resources.Resources.user
-        PictureBoxUser.Location = New Point(40, 52)
-        PictureBoxUser.Name = "PictureBoxUser"
-        PictureBoxUser.Size = New Size(210, 210)
-        PictureBoxUser.SizeMode = PictureBoxSizeMode.Zoom
-        PictureBoxUser.TabIndex = 0
-        PictureBoxUser.TabStop = False
-        ' 
-        ' lblNameCaption
-        ' 
-        lblNameCaption.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblNameCaption.ForeColor = Color.FromArgb(CByte(51), CByte(65), CByte(85))
-        lblNameCaption.Location = New Point(320, 92)
-        lblNameCaption.Name = "lblNameCaption"
-        lblNameCaption.Size = New Size(150, 36)
-        lblNameCaption.TabIndex = 1
-        lblNameCaption.Text = "Name"
-        lblNameCaption.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblNameValue
-        ' 
-        lblNameValue.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
-        lblNameValue.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
-        lblNameValue.Location = New Point(475, 90)
-        lblNameValue.Name = "lblNameValue"
-        lblNameValue.Size = New Size(390, 40)
-        lblNameValue.TabIndex = 2
-        lblNameValue.Text = "N/A"
-        lblNameValue.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblUsernameCaption
-        ' 
-        lblUsernameCaption.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
-        lblUsernameCaption.ForeColor = Color.FromArgb(CByte(51), CByte(65), CByte(85))
-        lblUsernameCaption.Location = New Point(320, 162)
-        lblUsernameCaption.Name = "lblUsernameCaption"
-        lblUsernameCaption.Size = New Size(150, 36)
-        lblUsernameCaption.TabIndex = 3
-        lblUsernameCaption.Text = "Username"
-        lblUsernameCaption.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' lblUsernameValue
-        ' 
-        lblUsernameValue.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
-        lblUsernameValue.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
-        lblUsernameValue.Location = New Point(475, 160)
-        lblUsernameValue.Name = "lblUsernameValue"
-        lblUsernameValue.Size = New Size(390, 40)
-        lblUsernameValue.TabIndex = 4
-        lblUsernameValue.Text = "N/A"
-        lblUsernameValue.TextAlign = ContentAlignment.MiddleLeft
+        lblAdminIdValue.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
+        lblAdminIdValue.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
+        lblAdminIdValue.Location = New Point(475, 230)
+        lblAdminIdValue.Name = "lblAdminIdValue"
+        lblAdminIdValue.Size = New Size(390, 40)
+        lblAdminIdValue.TabIndex = 6
+        lblAdminIdValue.Text = "N/A"
+        lblAdminIdValue.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' lblAdminIdCaption
         ' 
@@ -232,40 +200,71 @@ Partial Class ZProfile
         lblAdminIdCaption.Text = "Admin ID:"
         lblAdminIdCaption.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' lblAdminIdValue
+        ' lblUsernameValue
         ' 
-        lblAdminIdValue.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
-        lblAdminIdValue.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
-        lblAdminIdValue.Location = New Point(475, 230)
-        lblAdminIdValue.Name = "lblAdminIdValue"
-        lblAdminIdValue.Size = New Size(390, 40)
-        lblAdminIdValue.TabIndex = 6
-        lblAdminIdValue.Text = "N/A"
-        lblAdminIdValue.TextAlign = ContentAlignment.MiddleLeft
+        lblUsernameValue.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
+        lblUsernameValue.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
+        lblUsernameValue.Location = New Point(475, 160)
+        lblUsernameValue.Name = "lblUsernameValue"
+        lblUsernameValue.Size = New Size(390, 40)
+        lblUsernameValue.TabIndex = 4
+        lblUsernameValue.Text = "N/A"
+        lblUsernameValue.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' btnUpdateProfile
+        ' lblUsernameCaption
         ' 
-        btnUpdateProfile.BackColor = Color.FromArgb(CByte(192), CByte(255), CByte(192))
-        btnUpdateProfile.FlatStyle = FlatStyle.Flat
-        btnUpdateProfile.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        btnUpdateProfile.Location = New Point(586, 430)
-        btnUpdateProfile.Name = "btnUpdateProfile"
-        btnUpdateProfile.Size = New Size(190, 46)
-        btnUpdateProfile.TabIndex = 2
-        btnUpdateProfile.Text = "UPDATE PROFILE"
-        btnUpdateProfile.UseVisualStyleBackColor = False
+        lblUsernameCaption.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblUsernameCaption.ForeColor = Color.FromArgb(CByte(51), CByte(65), CByte(85))
+        lblUsernameCaption.Location = New Point(320, 162)
+        lblUsernameCaption.Name = "lblUsernameCaption"
+        lblUsernameCaption.Size = New Size(150, 36)
+        lblUsernameCaption.TabIndex = 3
+        lblUsernameCaption.Text = "Username"
+        lblUsernameCaption.TextAlign = ContentAlignment.MiddleLeft
         ' 
-        ' btnCreateAdmin
+        ' lblNameValue
         ' 
-        btnCreateAdmin.BackColor = Color.FromArgb(CByte(190), CByte(218), CByte(255))
-        btnCreateAdmin.FlatStyle = FlatStyle.Flat
-        btnCreateAdmin.Font = New Font("Segoe UI", 11F, FontStyle.Bold Or FontStyle.Italic)
-        btnCreateAdmin.Location = New Point(786, 430)
-        btnCreateAdmin.Name = "btnCreateAdmin"
-        btnCreateAdmin.Size = New Size(190, 46)
-        btnCreateAdmin.TabIndex = 3
-        btnCreateAdmin.Text = "CREATE ADMIN"
-        btnCreateAdmin.UseVisualStyleBackColor = False
+        lblNameValue.Font = New Font("Segoe UI", 18F, FontStyle.Bold Or FontStyle.Italic)
+        lblNameValue.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
+        lblNameValue.Location = New Point(475, 90)
+        lblNameValue.Name = "lblNameValue"
+        lblNameValue.Size = New Size(390, 40)
+        lblNameValue.TabIndex = 2
+        lblNameValue.Text = "N/A"
+        lblNameValue.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' lblNameCaption
+        ' 
+        lblNameCaption.Font = New Font("Segoe UI", 16F, FontStyle.Bold Or FontStyle.Italic)
+        lblNameCaption.ForeColor = Color.FromArgb(CByte(51), CByte(65), CByte(85))
+        lblNameCaption.Location = New Point(320, 92)
+        lblNameCaption.Name = "lblNameCaption"
+        lblNameCaption.Size = New Size(150, 36)
+        lblNameCaption.TabIndex = 1
+        lblNameCaption.Text = "Name"
+        lblNameCaption.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' PictureBoxUser
+        ' 
+        PictureBoxUser.BackColor = Color.White
+        PictureBoxUser.Image = My.Resources.Resources.user
+        PictureBoxUser.Location = New Point(40, 52)
+        PictureBoxUser.Name = "PictureBoxUser"
+        PictureBoxUser.Size = New Size(210, 210)
+        PictureBoxUser.SizeMode = PictureBoxSizeMode.Zoom
+        PictureBoxUser.TabIndex = 0
+        PictureBoxUser.TabStop = False
+        ' 
+        ' lblTitle
+        ' 
+        lblTitle.AutoSize = True
+        lblTitle.Font = New Font("Segoe UI", 24F, FontStyle.Bold Or FontStyle.Italic)
+        lblTitle.ForeColor = Color.FromArgb(CByte(30), CByte(41), CByte(59))
+        lblTitle.Location = New Point(44, 28)
+        lblTitle.Name = "lblTitle"
+        lblTitle.Size = New Size(174, 45)
+        lblTitle.TabIndex = 0
+        lblTitle.Text = "My Profile"
         ' 
         ' ZProfile
         ' 
@@ -278,11 +277,12 @@ Partial Class ZProfile
         FormBorderStyle = FormBorderStyle.FixedSingle
         MaximizeBox = False
         Name = "ZProfile"
+        ShowIcon = False
         StartPosition = FormStartPosition.CenterScreen
         Text = "Profile"
         Panel1.ResumeLayout(False)
-        CType(PictureBox21, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox22, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox21, ComponentModel.ISupportInitialize).EndInit()
         Panel2.ResumeLayout(False)
         Panel2.PerformLayout()
         gbAdministrator.ResumeLayout(False)

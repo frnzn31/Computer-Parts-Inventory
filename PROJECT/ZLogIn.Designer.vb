@@ -132,7 +132,6 @@ Partial Class ZLogIn
         AutoSizeMode = AutoSizeMode.GrowAndShrink
         BackColor = Color.Silver
         ClientSize = New Size(877, 546)
-        MaximizeBox = False
         Controls.Add(Panel1)
         Controls.Add(Cbshowpass)
         Controls.Add(PictureBox2)
@@ -144,9 +143,11 @@ Partial Class ZLogIn
         ForeColor = SystemColors.InfoText
         FormBorderStyle = FormBorderStyle.Fixed3D
         Margin = New Padding(2)
+        MaximizeBox = False
         Name = "ZLogIn"
+        ShowIcon = False
         StartPosition = FormStartPosition.CenterScreen
-        Text = "Universal University Computers Management - LOG IN"
+        Text = "Log In"
         CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()

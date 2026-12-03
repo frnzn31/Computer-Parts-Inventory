@@ -304,16 +304,17 @@ Partial Class ZInventory
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
         ClientSize = New Size(1438, 733)
-        MaximizeBox = False
-FormBorderStyle = FormBorderStyle.FixedSingle
         Controls.Add(Panel2)
         Controls.Add(gbAdd)
         Controls.Add(Panel1)
+        FormBorderStyle = FormBorderStyle.FixedSingle
+        MaximizeBox = False
         MaximumSize = New Size(1454, 903)
         MinimumSize = New Size(1279, 687)
         Name = "ZInventory"
+        ShowIcon = False
         StartPosition = FormStartPosition.CenterScreen
-        Text = "Computer Parts Inventory"
+        Text = "Inventory"
         Panel1.ResumeLayout(False)
         CType(PictureBox22, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox21, ComponentModel.ISupportInitialize).EndInit()
